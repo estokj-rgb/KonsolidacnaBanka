@@ -1,0 +1,168 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                   >
+
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="Colors.xaml"></ResourceDictionary>
+    </ResourceDictionary.MergedDictionaries>
+    
+    <!-- brushes defined by _blank -->
+
+    <SolidColorBrush x:Key="DarkProductColorBrush"
+                     Color="{StaticResource DarkProductColor}" />
+
+    <SolidColorBrush x:Key="ProductColorBrush"
+                     Color="{StaticResource ProductColor}" />
+
+    <SolidColorBrush x:Key="LightProductColorHoverBrush"
+                     Color="{StaticResource LightProductColorHover}" />
+
+    <SolidColorBrush x:Key="LightProductColorActiveBrush"
+                     Color="{StaticResource LightProductColorActive}" />
+
+    <SolidColorBrush x:Key="LightProductColorBrush"
+                     Color="{StaticResource LightProductColor}" />
+
+    <SolidColorBrush x:Key="ExtraLightProductColorBrush"
+                     Color="{StaticResource ExtraLightProductColor}" />
+
+    <SolidColorBrush x:Key="DarkHoverControlColorBrush"
+                     Color="{StaticResource DarkHoverControlColor}" />
+
+    <SolidColorBrush x:Key="DarkControlColorBrush"
+                     Color="{StaticResource DarkControlColor}" />
+
+    <SolidColorBrush x:Key="ControlColorBrush"
+                     Color="{StaticResource ControlColor}" />
+
+    <SolidColorBrush x:Key="LightSelectedControlColorBrush"
+                     Color="{StaticResource LightSelectedControlColor}" />
+
+    <SolidColorBrush x:Key="LightControlColorBrush"
+                     Color="{StaticResource LightControlColor}" />
+
+    <SolidColorBrush x:Key="DarkTextColorBrush"
+                     Color="{StaticResource DarkTextColor}" />
+
+    <SolidColorBrush x:Key="TextColorBrush"
+                     Color="{StaticResource TextColor}" />
+
+    <SolidColorBrush x:Key="LightTextColorBrush"
+                     Color="{StaticResource LightTextColor}" />
+
+    <SolidColorBrush x:Key="WhiteColorBrush"
+                     Color="{StaticResource WhiteColor}" />
+
+    <SolidColorBrush x:Key="RedColorBrush"
+                     Color="{StaticResource RedColor}" />
+
+    <SolidColorBrush x:Key="TransparentWhiteBrush"
+                     Color="#00FFFFFF" />
+
+    <SolidColorBrush x:Key="SemiTransparentWhiteBrush"
+                     Color="#55FFFFFF" />
+    
+    <!-- Old working brushes -->
+    
+    <LinearGradientBrush x:Key="DialogBackgroundBrush"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <LinearGradientBrush.GradientStops>
+            <GradientStop Color="#FFF7F3F7"
+                          Offset="0" />
+            <GradientStop Color="#FFF7F3F7"
+                          Offset="1" />
+        </LinearGradientBrush.GradientStops>
+    </LinearGradientBrush>
+
+    <ControlTemplate x:Key="DialogBodyTemplate"
+                     TargetType="{x:Type ContentControl}">
+        <ContentPresenter Margin="8,12,8,12" />
+    </ControlTemplate>
+
+    <LinearGradientBrush x:Key="DialogFooterBackgroundBrush"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <LinearGradientBrush.GradientStops>
+            <GradientStop Color="#FFF5F9FF"
+                          Offset="0.00" />
+            <GradientStop Color="#FFF8FBFF"
+                          Offset="0.45" />
+            <GradientStop Color="#FFFFFFFF"
+                          Offset="0.80" />
+            <GradientStop Color="#FFFFFFFF"
+                          Offset="0.95" />
+        </LinearGradientBrush.GradientStops>
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="DialogFooterSeparatorBrush"
+                     Color="#FFBBC0CA" />
+
+    <LinearGradientBrush x:Key="DialogFooterShadowBrush"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <LinearGradientBrush.GradientStops>
+            <GradientStop Color="#00CCCCCC"
+                          Offset="0" />
+            <GradientStop Color="#88CCCCCC"
+                          Offset="1" />
+        </LinearGradientBrush.GradientStops>
+    </LinearGradientBrush>
+
+  
+    <LinearGradientBrush x:Key="DialogHeaderBackgroundBrush"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <LinearGradientBrush.GradientStops>
+            <GradientStop Color="#FFFFFFFF"
+                          Offset="0" />
+            <GradientStop Color="#FFFFFFFF"
+                          Offset="0.45" />
+            <GradientStop Color="#FFF8FBFF"
+                          Offset="0.80" />
+            <GradientStop Color="#FFF5F9FF"
+                          Offset="0.95" />
+        </LinearGradientBrush.GradientStops>
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="DialogHeaderSeparatorBrush"
+                     Color="#FFBBC0CA" />
+
+    <LinearGradientBrush x:Key="DialogHeaderShadowBrush"
+                         StartPoint="0,0"
+                         EndPoint="0,1">
+        <LinearGradientBrush.GradientStops>
+            <GradientStop Color="#88CCCCCC"
+                          Offset="0" />
+            <GradientStop Color="#00CCCCCC"
+                          Offset="1" />
+        </LinearGradientBrush.GradientStops>
+    </LinearGradientBrush>
+
+    <!--<ControlTemplate x:Key="DialogHeaderTemplate"
+                     TargetType="{x:Type ContentControl}">
+        <DockPanel LastChildFill="True"
+                   Height="72">
+            <Rectangle DockPanel.Dock="Bottom"
+                       Grid.ColumnSpan="2"
+                       Fill="{DynamicResource DialogHeaderShadowBrush}"
+                       StrokeThickness="0"
+                       Height="6" />
+            <Rectangle DockPanel.Dock="Bottom"
+                       Grid.ColumnSpan="2"
+                       Fill="{DynamicResource DialogHeaderSeparatorBrush}"
+                       StrokeThickness="0"
+                       Height="1" />
+            <Grid Background="{DynamicResource DialogHeaderBackgroundBrush}">
+                <StackPanel Margin="4">
+                    <ContentPresenter />
+                </StackPanel>
+            </Grid>
+        </DockPanel>
+    </ControlTemplate>-->
+
+
+    <!---->
+
+
+</ResourceDictionary>

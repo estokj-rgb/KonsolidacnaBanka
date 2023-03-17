@@ -1,0 +1,57 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:local="clr-namespace:Gradient.GScan.Configurator.Controls;assembly=Gradient.GScan.Configurator.Controls"
+                    xmlns:options="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options"
+                    xmlns:primitives="clr-namespace:Gradient.GScan.Configurator.Controls.Primitives;assembly=Gradient.GScan.Configurator.Controls"
+                    xmlns:classicTheme="clr-namespace:Microsoft.Windows.Themes;assembly=PresentationFramework.Classic">
+
+
+    <Color x:Key="TransparentWhiteColor">#00FFFFFF</Color>
+    <Color x:Key="SemiTransparentWhiteColor">#55FFFFFF</Color>
+
+
+    <SolidColorBrush x:Key="TransparentWhiteBrush"
+                     Color="{StaticResource TransparentWhiteColor}" />
+    <SolidColorBrush x:Key="SemiTransparentWhiteBrush"
+                     Color="{StaticResource SemiTransparentWhiteColor}" />
+
+    <SolidColorBrush x:Key="{x:Static local:ResourceKeys.WindowChromeActiveTitleBrushKey}"
+                     Color="{x:Static SystemColors.ActiveCaptionColor}" options:Freeze="true"  />
+
+    <SolidColorBrush x:Key="{x:Static local:ResourceKeys.WindowChromeActiveTitleTextBrushKey}"
+                     Color="{x:Static SystemColors.ActiveCaptionTextColor}"
+                     options:Freeze="true" />
+    
+    <SolidColorBrush x:Key="{x:Static local:ResourceKeys.WindowChromeActiveBorderBrushKey}"
+                     Color="{x:Static SystemColors.ActiveBorderColor}"
+                     options:Freeze="true" />
+
+    <SolidColorBrush x:Key="{x:Static local:ResourceKeys.WindowBackgroundKey}"
+                     Color="{x:Static SystemColors.WindowColor}"
+                     options:Freeze="true" />
+
+    <SolidColorBrush x:Key="{x:Static local:ResourceKeys.ControlBrushKey}"
+                     Color="{x:Static SystemColors.ControlColor}"
+                     options:Freeze="true" />
+
+    <SolidColorBrush x:Key="{x:Static local:ResourceKeys.ControlBorderBrushKey}"
+                     Color="{x:Static SystemColors.ControlDarkColor}"
+                     options:Freeze="true" />
+
+    <SolidColorBrush x:Key="{x:Static local:ResourceKeys.ControlTextBrushKey}"
+                     Color="{x:Static SystemColors.ControlTextColor}"
+                     options:Freeze="true" />
+
+    <SolidColorBrush x:Key="{x:Static local:ResourceKeys.DisabledControlBrushKey}"
+                     Color="{x:Static SystemColors.ControlColor}"
+                     options:Freeze="true" />
+
+    <SolidColorBrush x:Key="{x:Static local:ResourceKeys.DisabledControlBorderBrushKey}"
+                     Color="{x:Static SystemColors.ControlDarkColor}"
+                     options:Freeze="true" />
+
+    <SolidColorBrush x:Key="{x:Static local:ResourceKeys.DisabledControlTextBrushKey}"
+                     Color="{x:Static SystemColors.GrayTextColor}"
+                     options:Freeze="true" />
+
+</ResourceDictionary>

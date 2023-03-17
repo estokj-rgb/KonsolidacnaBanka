@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C62F85F4-83D7-4C55-A9D5-5623CADAD451}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>KonsolidacnaTEST</RootNamespace>
+    <AssemblyName>KonsolidacnaTEST</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <SolutionDir Condition="$(SolutionDir) == '' Or $(SolutionDir) == '*Undefined*'">..\</SolutionDir>
+    <SolutionBuild Condition="'$(SolutionBuild)' == ''">True</SolutionBuild>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Gradient.ObjectSerializer">
+      <HintPath>..\Gradient.GScan.Konsolidacna.Plugin\Externs\Gradient.ObjectSerializer.dll</HintPath>
+    </Reference>
+    <Reference Include="GScanInterfaces">
+      <HintPath>..\Gradient.GScan.Konsolidacna.Plugin\Externs\GScanInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Indexer.GScanExtension">
+      <HintPath>..\Gradient.GScan.Konsolidacna.Plugin\Externs\Indexer.GScanExtension.dll</HintPath>
+    </Reference>
+    <Reference Include="ScanFromFile">
+      <HintPath>..\Gradient.GScan.Konsolidacna.Plugin\Externs\ScanFromFile.dll</HintPath>
+    </Reference>
+    <Reference Include="ScanTool">
+      <HintPath>..\Gradient.GScan.Konsolidacna.Plugin\Externs\ScanTool.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Gradient.GScan.Konsolidacna.Plugin\Gradient.GScan.Konsolidacna.Plugin.csproj">
+      <Project>{ec6e86bd-1014-4ac2-87e7-da2077b0e07c}</Project>
+      <Name>Gradient.GScan.Konsolidacna.Plugin</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <Target Name="AfterBuild">
+    <ItemGroup>
+      <FilesToDelete Include="$(TargetDir)\GScanInterfaces.*" />
+      <FilesToDelete Include="$(TargetDir)\Indexer.GScanExtension.*" />
+      <FilesToDelete Include="$(TargetDir)\Gradient.GScan.Configurator.Controls.*" />
+      <FilesToDelete Include="$(TargetDir)\Gradient.OCR.*" />
+    </ItemGroup>
+    <!--<Delete Files="@(FilesToDelete -> 'C:\Program Files\GScan2.0\DocumentTypes\Interfaces\%(RecursiveDir)%(Filename)%(Extension)')" Condition="'$(SolutionBuild)' == 'True'" />-->
+  </Target>
+</Project>

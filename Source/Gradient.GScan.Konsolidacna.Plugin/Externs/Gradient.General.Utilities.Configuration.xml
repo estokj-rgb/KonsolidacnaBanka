@@ -1,0 +1,599 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Gradient.General.Utilities.Configuration</name>
+    </assembly>
+    <members>
+        <member name="T:Gradient.General.Utilities.ConfigurationException">
+            <summary>
+            Represents base class for errors about configuration.
+            </summary>
+            <threadsafety static="true" instance="false" />
+        </member>
+        <member name="M:Gradient.General.Utilities.ConfigurationException.#ctor(System.String,System.Exception,System.Guid,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.ConfigurationException"/> class with specified error message, a reference to the inner exception that is the cause of this exception,
+            server message ID and server.
+            </summary>
+            <param name="message">The message that describes the error. If <paramref name="message"/> is <see cref="F:System.String.Empty"/> than is replaced by default message.</param>
+            <param name="inner">The exception that is the cause of the current exception, or a <see langword="null"/> if no inner exception is specified.</param>
+            <param name="messageId">The server message ID.</param>
+            <param name="server">The server.</param>
+            <remarks>
+            <para>
+            The <see cref="M:Gradient.General.Utilities.ConfigurationException.#ctor(System.String,System.Exception,System.Guid,System.String)"/> constructor initializes
+            the <see cref="P:System.Exception.Message"/> property with <paramref name="message"/> parameter,
+            the <see cref="P:System.Exception.InnerException"/> property with <paramref name="inner"/> parameter,
+            the <see cref="P:Gradient.General.Utilities.ServerException.MessageId"/> property with <paramref name="messageId"/> parameter,
+            the <see cref="P:Gradient.General.Utilities.ServerException.Server"/> property with <paramref name="server"/> parameter.
+            </para>
+            <para>
+            If <paramref name="message"/> parameter is <see langword="null"/> or empty string, the <see cref="P:System.Exception.Message"/> is initialized with default error message.
+            </para>
+            <para>
+            If <paramref name="server"/> parameter is <see langword="null"/>, the <see cref="P:Gradient.General.Utilities.ServerException.Server"/> is initialized with <see cref="P:Gradient.General.Utilities.ServerName.Name"/> value.
+            </para>
+            <para>
+            An exception that is thrown as a direct result of a previous exception should include a reference to the previous exception in the <see cref="P:System.Exception.InnerException"/> property.
+            The <see cref="P:System.Exception.InnerException"/> property returns the same value that is passed into the constructor, or a <see langword="null"/> if the <see cref="P:System.Exception.InnerException"/> property does not supply the inner exception value to the constructor.
+            </para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.ConfigurationException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.ConfigurationException"/> class with serialized data.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> that contains contextual information about the source or destination.</param>
+            <seealso cref="M:System.Exception.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/>
+        </member>
+        <member name="T:Gradient.General.Utilities.Configuration.ConfigurationStore">
+            <summary>
+            Represents base abstract class for all configuration stores.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+            <remarks>
+            <note type="note">
+            <para>Because the  <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStore"/> class is <see langword="abstract"/>, you must derive from it in order to use it.</para>
+            </note>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStore.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStore"/> class with specified configuration store name.
+            </summary>
+            <param name="name">The configuration store name.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="name"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="name"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="name"/> consists of only white-space characters.</para>
+            </exception>
+            <remarks>
+            <para>This constructor initializes <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStore"/> class.</para>
+            <para>
+            The <see cref="M:Gradient.General.Utilities.Configuration.ConfigurationStore.#ctor(System.String)"/> constructor initializes
+            the <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStore.Name"/> property with <paramref name="name"/> parameter,
+            the <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStore.Configuration"/> property with new <see cref="T:Gradient.General.Utilities.Model.InstanceModel"/> value,
+            the <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStore.IsLoaded"/> property with <see langword="false"/> value,
+            the <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStore.IsFound"/> property with <see langword="false"/> value,
+            the <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStore.IsValid"/> property with <see langword="false"/> value,
+            the <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStore.StoreLock"/> property with new <see cref="M:Gradient.General.Utilities.Lock.#ctor(System.String)"/> instance, the lock name is 'ConfigurationStore_<paramref name="name"/>'.
+            </para>
+            </remarks>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.ConfigurationStore.Name">
+            <summary>
+            Gets the configuration store name.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.ConfigurationStore.StoreLock">
+            <summary>
+            Gets the configuration store lock to lock access to configuration.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.ConfigurationStore.Configuration">
+            <summary>
+            Gets the instance model representing configuration.
+            </summary>
+            <remarks>
+            <para>If <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStore.IsLoaded"/> is <see langword="false"/>, then <see cref="M:Gradient.General.Utilities.Configuration.ConfigurationStore.Load"/> method is called.</para>
+            </remarks>
+            <exception cref="T:Gradient.General.Utilities.AssertNullException">
+            <para>The configuration instance model returned by <see cref="M:Gradient.General.Utilities.Configuration.ConfigurationStore.LoadInternal"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreLoadException">
+            <para>Any exception occurred while loading configuration from configuration store.</para>
+            </exception>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.ConfigurationStore.IsLoaded">
+            <summary>
+            Tests if instance model representing configuration is loaded.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.ConfigurationStore.IsFound">
+            <summary>
+            Tests if instance model representing configuration is found in configuration store.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.ConfigurationStore.IsValid">
+            <summary>
+            Tests if instance model representing configuration is valid in configuration store.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStore.Load">
+            <summary>
+            Loads configuration instance model.
+            </summary>
+            <returns>An instance of <see cref="T:Gradient.General.Utilities.Model.InstanceModel"/> class with loaded configuration instance model.</returns>
+            <exception cref="T:Gradient.General.Utilities.AssertNullException">
+            <para>The configuration instance model returned by <see cref="M:Gradient.General.Utilities.Configuration.ConfigurationStore.LoadInternal"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreLoadException">
+            <para>Any exception occurred while loading configuration from configuration store.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreModelException">
+            <para>Any exception occurred while deserializing configuration model from configuration store.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStore.Save">
+            <summary>
+            Saves configuration instance model.
+            </summary>
+            <exception cref="T:Gradient.General.Utilities.Model.InstanceModelValidationException">
+            <para>The configuration instance model has validation errors.</para>
+            <para>- or -</para>
+            <para>The exception occurred in any of validators.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreSaveException">
+            <para>Any exception occurred while saving configuration to configuration store.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStore.Reset">
+            <summary>
+            Resets configuration instance model to default configuration instance model.
+            </summary>
+            <remarks>
+            <para>
+            The <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStore.Configuration"/> is set to new instance of <see cref="T:Gradient.General.Utilities.Model.InstanceModel"/> class,
+            the <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStore.IsLoaded"/> is set to <see langword="true"/>,
+            the <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStore.IsFound"/> is set to <see langword="false"/>,
+            the <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStore.IsValid"/> is set to <see langword="false"/>.
+            </para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStore.LoadInternal">
+            <summary>
+            Loads configuration instance model from store.
+            </summary>
+            <returns>An instance of <see cref="T:Gradient.General.Utilities.Model.InstanceModel"/> class.</returns>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStore.SaveInternal">
+            <summary>
+            Saves configuration instance model to store.
+            </summary>
+        </member>
+        <member name="T:Gradient.General.Utilities.Configuration.ConfigurationStoreCollection">
+            <summary>
+            Represents collection of configuration stores.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+            <remarks>
+            <para>Use <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreCollection"/> class to work with collection of configuration stores.</para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStoreCollection.#ctor">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreCollection"/> class.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.ConfigurationStoreCollection.ItemName">
+            <summary>
+            Gets the item name.
+            </summary>
+            <value>A <see cref="T:System.String"/> instance as item name.</value>
+            <remarks>
+            Used in exceptions as parameter name.
+            </remarks>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.ConfigurationStoreCollection.CollectionLock">
+            <summary>
+            Gets the collection lock for locking purposes.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStoreCollection.GetKeyForItem(Gradient.General.Utilities.Configuration.ConfigurationStore)">
+            <summary>
+            Gets the key from <paramref name="item"/>.
+            </summary>
+            <param name="item">The item to get key.</param>
+            <returns>An instance of <see cref="T:System.String"/> class.</returns>
+            <remarks>
+            <para>The key for <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreCollection"/> is <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStore.Name"/>.</para>
+            </remarks>
+        </member>
+        <member name="T:Gradient.General.Utilities.Configuration.ConfigurationStoreException">
+            <summary>
+            Represents base abstract class for all configuration store exceptions.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+            <remarks>
+            <note type="note">
+            <para>Because the  <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreException"/> class is <see langword="abstract"/>, you must derive from it in order to use it.</para>
+            </note>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStoreException.#ctor(System.String,System.Exception,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreException"/> class with specified error message, a reference to the inner exception that is the cause of this exception
+            and configuration store name.
+            </summary>
+            <param name="message">The message that describes the error.</param>
+            <param name="inner">The exception that is the cause of the current exception, or a <see langword="null"/> if no inner exception is specified.</param>
+            <param name="name">The configuration store name.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="name"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="name"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="name"/> consists of only white-space characters.</para>
+            </exception>
+            <remarks>
+            <para>An exception that is thrown as a direct result of a previous exception should include a reference to the previous exception in the <see cref="P:System.Exception.InnerException"/> property. The <see cref="P:System.Exception.InnerException"/> property returns the same value that is passed into the constructor, or a <see langword="null"/> if the <see cref="P:System.Exception.InnerException"/> property does not supply the inner exception value to the constructor.</para>
+            <note type="note">
+            <para>Because the  <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreException"/> class is <see langword="abstract"/>, you must derive from it in order to use it.</para>
+            </note>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStoreException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreException"/> class with serialized data.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> that contains contextual information about the source or destination.</param>
+            <seealso cref="M:System.Exception.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/>
+            <remarks>
+            <para>This constructor is called during deserialization to reconstitute the exception object.</para>
+            </remarks>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.ConfigurationStoreException.Name">
+            <summary>
+            Gets the configuration store name.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.ConfigurationStoreException.Message">
+            <summary>
+            Gets a message that describes current exception.
+            </summary>
+            <value>The error message that explains the reason for the exception.</value>
+            <remarks>
+            <para>The error message is formatted with <see cref="P:System.Exception.Message"/> and <see cref="P:Gradient.General.Utilities.Configuration.ConfigurationStoreException.Name"/>.</para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStoreException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            When overridden in a derived class, sets the <see cref="T:System.Runtime.Serialization.SerializationInfo"/> with information about the exception.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> that contains contextual information about the source or destination.</param>
+            <remarks>
+            <para><see cref="M:Gradient.General.Utilities.Configuration.ConfigurationStoreException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/> sets a <see cref="T:System.Runtime.Serialization.SerializationInfo"/> with all the exception object data targeted for serialization. During deserialization, the exception is reconstituted from the <see cref="T:System.Runtime.Serialization.SerializationInfo"/>.</para>
+            </remarks>
+        </member>
+        <member name="T:Gradient.General.Utilities.Configuration.ConfigurationStoreLoadException">
+            <summary>
+            Represents base class for all configuration store load exceptions.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+            <remarks>
+            <para>Use <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreLoadException"/> class to represent exception occurred while loading configuration from configuration store.</para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStoreLoadException.#ctor(System.String,System.Exception,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreLoadException"/> class with specified error message, a reference to the inner exception that is the cause of this exception
+            and configuration store name.
+            </summary>
+            <param name="message">The message that describes the error.</param>
+            <param name="inner">The exception that is the cause of the current exception, or a <see langword="null"/> if no inner exception is specified.</param>
+            <param name="name">The configuration store name.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="name"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="name"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="name"/> consists of only white-space characters.</para>
+            </exception>
+            <remarks>
+            <para>An exception that is thrown as a direct result of a previous exception should include a reference to the previous exception in the <see cref="P:System.Exception.InnerException"/> property. The <see cref="P:System.Exception.InnerException"/> property returns the same value that is passed into the constructor, or a <see langword="null"/> if the <see cref="P:System.Exception.InnerException"/> property does not supply the inner exception value to the constructor.</para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStoreLoadException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreLoadException"/> class with serialized data.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> that contains contextual information about the source or destination.</param>
+            <seealso cref="M:System.Exception.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/>
+            <remarks>
+            <para>This constructor is called during deserialization to reconstitute the exception object.</para>
+            </remarks>
+        </member>
+        <member name="T:Gradient.General.Utilities.Configuration.ConfigurationStoreModelException">
+            <summary>
+            Represents base class for all configuration store model exceptions.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+            <remarks>
+            <para>Use <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreModelException"/> class to represent exception occurred while deserializing configuration model from configuration store.</para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStoreModelException.#ctor(System.String,System.Exception,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreLoadException"/> class with specified error message, a reference to the inner exception that is the cause of this exception
+            and configuration store name.
+            </summary>
+            <param name="message">The message that describes the error.</param>
+            <param name="inner">The exception that is the cause of the current exception, or a <see langword="null"/> if no inner exception is specified.</param>
+            <param name="name">The configuration store name.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="name"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="name"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="name"/> consists of only white-space characters.</para>
+            </exception>
+            <remarks>
+            <para>An exception that is thrown as a direct result of a previous exception should include a reference to the previous exception in the <see cref="P:System.Exception.InnerException"/> property. The <see cref="P:System.Exception.InnerException"/> property returns the same value that is passed into the constructor, or a <see langword="null"/> if the <see cref="P:System.Exception.InnerException"/> property does not supply the inner exception value to the constructor.</para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStoreModelException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreModelException"/> class with serialized data.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> that contains contextual information about the source or destination.</param>
+            <seealso cref="M:System.Exception.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/>
+            <remarks>
+            <para>This constructor is called during deserialization to reconstitute the exception object.</para>
+            </remarks>
+        </member>
+        <member name="T:Gradient.General.Utilities.Configuration.ConfigurationStoreSaveException">
+            <summary>
+            Represents base class for all configuration store save exceptions.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+            <remarks>
+            <para>Use <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreSaveException"/> class to represent exception occurred while saving configuration to configuration store.</para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStoreSaveException.#ctor(System.String,System.Exception,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreSaveException"/> class with specified error message, a reference to the inner exception that is the cause of this exception
+            and configuration store name.
+            </summary>
+            <param name="message">The message that describes the error.</param>
+            <param name="inner">The exception that is the cause of the current exception, or a <see langword="null"/> if no inner exception is specified.</param>
+            <param name="name">The configuration store name.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="name"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="name"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="name"/> consists of only white-space characters.</para>
+            </exception>
+            <remarks>
+            <para>An exception that is thrown as a direct result of a previous exception should include a reference to the previous exception in the <see cref="P:System.Exception.InnerException"/> property. The <see cref="P:System.Exception.InnerException"/> property returns the same value that is passed into the constructor, or a <see langword="null"/> if the <see cref="P:System.Exception.InnerException"/> property does not supply the inner exception value to the constructor.</para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.ConfigurationStoreSaveException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.Configuration.ConfigurationStoreSaveException"/> class with serialized data.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> that contains contextual information about the source or destination.</param>
+            <seealso cref="M:System.Exception.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/>
+            <remarks>
+            <para>This constructor is called during deserialization to reconstitute the exception object.</para>
+            </remarks>
+        </member>
+        <member name="T:Gradient.General.Utilities.Configuration.DirectoryServicesConfigurationStore">
+            <summary>
+            Represents class for configuration store using <see cref="T:Gradient.General.Utilities.DirectoryServices"/> instance.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+            <remarks>
+            <para>Use <see cref="T:Gradient.General.Utilities.Configuration.DirectoryServicesConfigurationStore"/> class to represent configuration store using <see cref="T:Gradient.General.Utilities.DirectoryServices"/> instance.</para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.DirectoryServicesConfigurationStore.#ctor(System.String,Gradient.General.Utilities.DirectoryServices)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.General.Utilities.Configuration.DirectoryServicesConfigurationStore"/> class with specified configuration store name and directory services.
+            </summary>
+            <param name="name">The configuration store name.</param>
+            <param name="directoryServices">The directory services instance.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="name"/> is <see langword="null"/>.</para>
+            <para>- or -</para>
+            <para>The <paramref name="directoryServices"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="name"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="name"/> consists of only white-space characters.</para>
+            </exception>
+            <remarks>
+            <para>This constructor initializes <see cref="T:Gradient.General.Utilities.Configuration.DirectoryServicesConfigurationStore"/> class.</para>
+            <para>
+            The <see cref="M:Gradient.General.Utilities.Configuration.DirectoryServicesConfigurationStore.#ctor(System.String,Gradient.General.Utilities.DirectoryServices)"/> constructor calls directly <see cref="M:Gradient.General.Utilities.Configuration.ConfigurationStore.#ctor(System.String)"/> constructor where
+            the <i>name</i> parameter is <paramref name="name"/> parameter.
+            </para>
+            <para internal="true">
+            The <see cref="M:Gradient.General.Utilities.Configuration.DirectoryServicesConfigurationStore.#ctor(System.String,Gradient.General.Utilities.DirectoryServices)"/> constructor calls directly <see cref="M:Gradient.General.Utilities.Configuration.ConfigurationStore.#ctor(System.String)"/> constructor where
+            the <i>name</i> parameter is <paramref name="name"/> parameter,
+            the <see cref="F:Gradient.General.Utilities.Configuration.DirectoryServicesConfigurationStore.directoryServices"/> variable is set to <paramref name="directoryServices"/>,
+            the <see cref="F:Gradient.General.Utilities.Configuration.DirectoryServicesConfigurationStore.canUseDirectoryServices"/> variable is set to <see langword="true"/>.
+            </para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.DirectoryServicesConfigurationStore.LoadInternal">
+            <summary>
+            Loads configuration instance model from file using <see cref="T:Gradient.General.Utilities.DirectoryServices"/> instance.
+            </summary>
+            <returns>An instance of <see cref="T:Gradient.General.Utilities.Model.InstanceModel"/> class.</returns>
+            <exception cref="T:System.InvalidOperationException">
+            <para>The <see cref="T:Gradient.General.Utilities.DirectoryServices"/> instance is changing profile.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.DirectoryServicesConfigurationStore.SaveInternal">
+            <summary>
+            Saves configuration instance model to file using <see cref="T:Gradient.General.Utilities.DirectoryServices"/> instance.
+            </summary>
+            <exception cref="T:System.InvalidOperationException">
+            <para>The <see cref="T:Gradient.General.Utilities.DirectoryServices"/> instance is changing profile.</para>
+            </exception>
+        </member>
+        <member name="T:Gradient.General.Utilities.Configuration.Strings">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="T:Gradient.General.Utilities.Configuration.Strings.Configuration">
+            <summary>
+            A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.Strings.Configuration.ConfigurationStoreError">
+            <summary>
+              Looks up a localized string similar to 'General configuration store error.'.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.Strings.Configuration.ConfigurationStoreLoadError">
+            <summary>
+              Looks up a localized string similar to 'Error occurred while loading configuration from configuration store.'.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.Strings.Configuration.ConfigurationStoreSaveError">
+            <summary>
+              Looks up a localized string similar to 'Error occurred while saving configuration to configuration store.'.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.Strings.Configuration.DirectoryServicesConfigurationStoreCannotUseDirectoryServices">
+            <summary>
+              Looks up a localized string similar to 'The directory services configuration store cannot use directory services because of changing directory services profile.'.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.Strings.Configuration.ConfigurationStoreModelError">
+            <summary>
+              Looks up a localized string similar to 'Error occurred while deserializing configuration model from configuration store.'.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.Strings.Configuration.ConfigurationError">
+            <summary>
+              Looks up a localized string similar to 'General configuration error occurred.'.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.Strings.Configuration.NotConfiguredError">
+            <summary>
+              Looks up a localized string similar to 'The server is not configured.'.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.Strings.Configuration.ConfigurationStoreExceptionMessage(System.Object,System.Object,System.Object)">
+            <summary>
+              Looks up a localized string similar to '{1}{0}Name: '{2}''.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.Strings.Configuration.DirectoryServicesConfigurationStoreCannotLoad(System.Object)">
+            <summary>
+              Looks up a localized string similar to 'The file '{0}' cannot be loaded.'.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Configuration.Strings.Configuration.DirectoryServicesConfigurationStoreCannotSave(System.Object)">
+            <summary>
+              Looks up a localized string similar to 'The file '{0}' cannot be saved.'.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.Strings.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Configuration.Strings.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="T:Gradient.General.Utilities.NotConfiguredException">
+            <summary>
+            Represents class for not configured server.
+            </summary>
+            <threadsafety static="true" instance="false" />
+        </member>
+        <member name="M:Gradient.General.Utilities.NotConfiguredException.#ctor(System.String,System.Exception)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.NotConfiguredException"/> class with specified error message and a reference to the inner exception that is the cause of this exception.
+            </summary>
+            <param name="message">The message that describes the error. If <paramref name="message"/> is <see cref="F:System.String.Empty"/> than is replaced by default message.</param>
+            <param name="inner">The exception that is the cause of the current exception, or a <see langword="null"/> if no inner exception is specified.</param>
+            <remarks>
+            <para>
+            The <see cref="M:Gradient.General.Utilities.NotConfiguredException.#ctor(System.String,System.Exception,System.Guid,System.String)"/> constructor initializes
+            the <see cref="P:System.Exception.Message"/> property with <paramref name="message"/> parameter,
+            the <see cref="P:System.Exception.InnerException"/> property with <paramref name="inner"/> parameter,
+            the <see cref="P:Gradient.General.Utilities.ServerException.MessageId"/> property with <see cref="M:System.Guid.NewGuid"/> value,
+            the <see cref="P:Gradient.General.Utilities.ServerException.Server"/> property with <see cref="P:Gradient.General.Utilities.ServerName.Name"/> value.
+            </para>
+            <para>
+            If <paramref name="message"/> parameter is <see langword="null"/> or empty string, the <see cref="P:System.Exception.Message"/> is initialized with default error message.
+            </para>
+            <para>
+            An exception that is thrown as a direct result of a previous exception should include a reference to the previous exception in the <see cref="P:System.Exception.InnerException"/> property.
+            The <see cref="P:System.Exception.InnerException"/> property returns the same value that is passed into the constructor, or a <see langword="null"/> if the <see cref="P:System.Exception.InnerException"/> property does not supply the inner exception value to the constructor.
+            </para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.NotConfiguredException.#ctor(System.String,System.Exception,System.Guid,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.NotConfiguredException"/> class with specified error message, a reference to the inner exception that is the cause of this exception
+            server message ID and server.
+            </summary>
+            <param name="message">The message that describes the error. If <paramref name="message"/> is <see cref="F:System.String.Empty"/> than is replaced by default message.</param>
+            <param name="inner">The exception that is the cause of the current exception, or a <see langword="null"/> if no inner exception is specified.</param>
+            <param name="messageId">The server message ID.</param>
+            <param name="server">The server.</param>
+            <remarks>
+            <para>
+            The <see cref="M:Gradient.General.Utilities.NotConfiguredException.#ctor(System.String,System.Exception,System.Guid,System.String)"/> constructor initializes
+            the <see cref="P:System.Exception.Message"/> property with <paramref name="message"/> parameter,
+            the <see cref="P:System.Exception.InnerException"/> property with <paramref name="inner"/> parameter,
+            the <see cref="P:Gradient.General.Utilities.ServerException.MessageId"/> property with <paramref name="messageId"/> parameter,
+            the <see cref="P:Gradient.General.Utilities.ServerException.Server"/> property with <paramref name="server"/> parameter.
+            </para>
+            <para>
+            If <paramref name="message"/> parameter is <see langword="null"/> or empty string, the <see cref="P:System.Exception.Message"/> is initialized with default error message.
+            </para>
+            <para>
+            If <paramref name="server"/> parameter is <see langword="null"/>, the <see cref="P:Gradient.General.Utilities.ServerException.Server"/> is initialized with <see cref="P:Gradient.General.Utilities.ServerName.Name"/> value.
+            </para>
+            <para>
+            An exception that is thrown as a direct result of a previous exception should include a reference to the previous exception in the <see cref="P:System.Exception.InnerException"/> property.
+            The <see cref="P:System.Exception.InnerException"/> property returns the same value that is passed into the constructor, or a <see langword="null"/> if the <see cref="P:System.Exception.InnerException"/> property does not supply the inner exception value to the constructor.
+            </para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.NotConfiguredException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.General.Utilities.NotConfiguredException"/> class with serialized data.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> that contains contextual information about the source or destination.</param>
+            <seealso cref="M:System.Exception.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/>
+        </member>
+    </members>
+</doc>

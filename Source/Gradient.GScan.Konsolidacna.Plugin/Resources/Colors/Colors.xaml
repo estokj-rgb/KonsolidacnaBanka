@@ -1,0 +1,59 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!--xmlns:core="clr-namespace:Gradient.GScan.Configurator.Core.Controls;assembly=Gradient.GScan.Configurator.Core"-->
+    <!-- 
+    Colors defined by _blank
+    -->
+    <Color x:Key="DarkProductColor">#a93a46</Color>
+
+    <Color x:Key="ProductColor">#ce4553</Color>
+
+    <Color x:Key="LightProductColor">#ffc7cd</Color>
+
+    <Color x:Key="ExtraLightProductColor">#ffebee</Color>
+
+    <Color x:Key="LightProductColorHover">#da747e</Color>
+
+    <Color x:Key="LightProductColorActive">#d5616d</Color>
+
+    <Color x:Key="DarkHoverControlColor">#4d4d4d</Color>
+    
+    <Color x:Key="DarkControlColor">#2d2d2d</Color>
+
+    <Color x:Key="ControlColor">#d5d5d5</Color>
+
+    <Color x:Key="LightSelectedControlColor">#dddddd</Color>
+    
+    <Color x:Key="LightControlColor">#f0efef</Color>
+
+    <Color x:Key="DarkTextColor">#2d2d2d</Color>
+
+    <Color x:Key="TextColor">#666666</Color>
+
+    <Color x:Key="LightTextColor">#9d9d9d</Color>
+
+    <Color x:Key="WhiteColor">#ffffff</Color>
+
+    <Color x:Key="RedColor">#FFCE4553</Color>
+    
+    <!--
+    Old working colors...!!T"
+    -->
+    <Color x:Key="HoverNavigationTabBackgroundColor">#EEBEC3</Color>
+    
+    <Color x:Key="HoverNavigationTabForegroundColor">#000000</Color>
+    
+    <Color x:Key="HoverListItemBackgroundColor">#EEBEC3</Color>
+   
+    
+    <Color x:Key="SelectedListItemBackgroundColor">#DEDEDE</Color>
+
+    <Color x:Key="SelectedNavigationTabBackgroundColor">#DEDEDE</Color>
+    
+    <Color x:Key="SelectedNavigationTabForegroundColor">#FFFFFF</Color>
+
+
+    <!--<BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter" />
+    <core:InverseBooleanToVisibilityConverter x:Key="InverseBooleanToVisibilityConverter" />-->
+    
+</ResourceDictionary>

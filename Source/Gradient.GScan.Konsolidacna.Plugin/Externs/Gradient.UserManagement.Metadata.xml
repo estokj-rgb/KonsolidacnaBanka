@@ -1,0 +1,429 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Gradient.UserManagement.Metadata</name>
+    </assembly>
+    <members>
+        <member name="T:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata">
+            <summary>
+            Represents class for Active Directory authentication provider metadata.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.#ctor">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata"/> class.
+            </summary>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.#ctor(System.DirectoryServices.AccountManagement.UserPrincipal)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata"/> class with specified user principal.
+            </summary>
+            <param name="userPrincipal">The user principal.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="userPrincipal"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.AssertNullException">
+            <para>The <see cref="P:System.DirectoryServices.AccountManagement.Principal.Context"/> of <paramref name="userPrincipal"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.NotSupportedEnumValueException">
+            <para>The <see cref="P:System.DirectoryServices.AccountManagement.PrincipalContext.ContextType"/> is <see cref="F:System.DirectoryServices.AccountManagement.ContextType.Machine"/>.</para>
+            <para>- or -</para>
+            <para>The <see cref="P:System.DirectoryServices.AccountManagement.PrincipalContext.ContextType"/> is <see cref="F:System.DirectoryServices.AccountManagement.ContextType.ApplicationDirectory"/>.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.UnknownEnumValueException">
+            <para>The <see cref="P:System.DirectoryServices.AccountManagement.PrincipalContext.ContextType"/> is unknown.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.#ctor(Gradient.General.Utilities.Model.InstanceModel)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata"/> class with specified authentication provider instance model.
+            </summary>
+            <param name="model">The authentication provider instance model.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="model"/> is <see langword="null"/>.</para>
+            </exception>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.ProviderType">
+            <summary>
+            Gets the authentication provider type for provider metadata.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.DisplayName">
+            <summary>
+            Gets the display name.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.DistinguishedName">
+            <summary>
+            Gets the distinguished name (DN).
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.EmailAddress">
+            <summary>
+            Gets the e-mail address.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.GivenName">
+            <summary>
+            Gets the given name.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.MiddleName">
+            <summary>
+            Gets the middle name.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.Name">
+            <summary>
+            Gets the name.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.SamAccountName">
+            <summary>
+            Gets the SAM account name.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.Sid">
+            <summary>
+            Gets the Security ID (SID).
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.Surname">
+            <summary>
+            Gets the surname.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.UserPrincipalName">
+            <summary>
+            Gets the user principal name (UPN).
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.IsInvalid">
+            <summary>
+            Tests if current instance is invalid.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.Invalid">
+            <summary>
+            Gets the invalid Active Directory provider metadata.
+            </summary>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.GetProviderMetadataModel(Gradient.General.Utilities.Model.InstanceModel)">
+            <summary>
+            Gets the Active Directory authentication provider metadata instance model.
+            </summary>
+            <param name="model">The instance model to get Active Directory authentication provider metadata instance model.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="model"/> is <see langword="null"/>.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.ValidateModel(Gradient.General.Utilities.Model.InstanceModel)">
+            <summary>
+            Validates Active Directory authentication provider instance model.
+            </summary>
+            <param name="model">The Active Directory authentication provider instance model to validate.</param>
+            <returns>An instance of <see cref="T:Gradient.General.Utilities.Model.ItemValidationErrorCollection"/> class.</returns>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="model"/> is <see langword="null"/>.</para>
+            </exception>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.DisplayNameBindingKey">
+            <summary>
+            The display name binding key.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.DistinguishedNameBindingKey">
+            <summary>
+            The distinguished name (DN) binding key.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.EmailAddressBindingKey">
+            <summary>
+            The e-mail address binding key.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.GivenNameBindingKey">
+            <summary>
+            The given name binding key.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.MiddleNameBindingKey">
+            <summary>
+            The middle name binding key.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.NameBindingKey">
+            <summary>
+            The name binding key.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.SamAccountNameBindingKey">
+            <summary>
+            The SAM account name binding key.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.SidBindingKey">
+            <summary>
+            The security ID (SID) binding key.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.SurnameBindingKey">
+            <summary>
+            The surname binding key.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ActiveDirectoryProviderMetadata.UserPrincipalNameBindingKey">
+            <summary>
+            The user principal name (UPN) binding key.
+            </summary>
+        </member>
+        <member name="T:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata">
+            <summary>
+            Represents class for Microsoft Azure authentication provider metadata.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.#ctor">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata"/> class.
+            </summary>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.#ctor(Microsoft.IdentityModel.Clients.ActiveDirectory.UserInfo)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata"/> class with specified user information.
+            </summary>
+            <param name="userInfo">The Microsoft Azure user information.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="userInfo"/> is <see langword="null"/>.</para>
+            <para>- or -</para>
+            <para>The <paramref name="userInfo"/>.<see cref="P:Microsoft.IdentityModel.Clients.ActiveDirectory.UserInfo.UniqueId"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="userInfo"/>.<see cref="P:Microsoft.IdentityModel.Clients.ActiveDirectory.UserInfo.UniqueId"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="userInfo"/>.<see cref="P:Microsoft.IdentityModel.Clients.ActiveDirectory.UserInfo.UniqueId"/> consists of only white-space characters.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.#ctor(Microsoft.Graph.User)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata"/> class with specified user information.
+            </summary>
+            <param name="user">The Microsoft Azure Graph user information.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="user"/> is <see langword="null"/>.</para>
+            <para>- or -</para>
+            <para>The <paramref name="user"/>.<see cref="P:Microsoft.Graph.Entity.Id"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="user"/>.<see cref="P:Microsoft.Graph.Entity.Id"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="user"/>.<see cref="P:Microsoft.Graph.Entity.Id"/> consists of only white-space characters.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.#ctor(Gradient.General.Utilities.Model.InstanceModel)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata"/> class with specified authentication provider instance model.
+            </summary>
+            <param name="model">The authentication provider instance model.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="model"/> is <see langword="null"/>.</para>
+            </exception>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.ProviderType">
+            <summary>
+            Gets the authentication provider type for provider metadata.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.GivenName">
+            <summary>
+            Gets the given name.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.Surname">
+            <summary>
+            Gets the surname.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.UniqueId">
+            <summary>
+            Gets the Microsoft Azure user unique ID.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.UserPrincipalName">
+            <summary>
+            Gets the user principal name.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.IsInvalid">
+            <summary>
+            Tests if current instance is invalid.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.Invalid">
+            <summary>
+            Gets the invalid Microsoft Azure provider metadata.
+            </summary>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.GetProviderMetadataModel(Gradient.General.Utilities.Model.InstanceModel)">
+            <summary>
+            Gets the Microsoft Azure authentication provider metadata instance model.
+            </summary>
+            <param name="model">The instance model to get Microsoft Azure authentication provider metadata instance model.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="model"/> is <see langword="null"/>.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.ValidateModel(Gradient.General.Utilities.Model.InstanceModel)">
+            <summary>
+            Validates Microsoft Azure authentication provider instance model.
+            </summary>
+            <param name="model">The Microsoft Azure authentication provider instance model to validate.</param>
+            <returns>An instance of <see cref="T:Gradient.General.Utilities.Model.ItemValidationErrorCollection"/> class.</returns>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="model"/> is <see langword="null"/>.</para>
+            </exception>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.UniqueIdBindingKey">
+            <summary>
+            The unique ID binding key.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.GivenNameBindingKey">
+            <summary>
+            The given name binding key.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.SurnameBindingKey">
+            <summary>
+            The surname binding key.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.MicrosoftAzureProviderMetadata.UserPrincipalNameBindingKey">
+            <summary>
+            The user principal name (UPN) binding key.
+            </summary>
+        </member>
+        <member name="T:Gradient.UserManagement.Metadata.ProviderMetadata">
+            <summary>
+            Represents base abstract class for authentication provider metadata.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.ProviderMetadata.#ctor">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Metadata.ProviderMetadata"/> class.
+            </summary>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.ProviderMetadata.#ctor(Gradient.General.Utilities.Model.InstanceModel)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Metadata.ProviderMetadata"/> class with specified authentication provider instance model.
+            </summary>
+            <param name="model">The authentication provider instance model.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="model"/> is <see langword="null"/>.</para>
+            </exception>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ProviderMetadata.ProviderType">
+            <summary>
+            Gets the authentication provider type for provider metadata.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ProviderMetadata.IsInvalid">
+            <summary>
+            Tests if current instance is invalid.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ProviderMetadata.Model">
+            <summary>
+            Gets the authentication provider metadata instance model.
+            </summary>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.ProviderMetadata.GetProviderMetadataModel(Gradient.General.Utilities.Model.InstanceModel)">
+            <summary>
+            Gets the authentication provider metadata instance model.
+            </summary>
+            <param name="model">The instance model to get authentication provider metadata instance model.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="model"/> is <see langword="null"/>.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.ProviderMetadata.ValidateModel(Gradient.General.Utilities.Model.InstanceModel)">
+            <summary>
+            Validates authentication provider instance model.
+            </summary>
+            <param name="model">The authentication provider instance model to validate.</param>
+            <returns>An instance of <see cref="T:Gradient.General.Utilities.Model.ItemValidationErrorCollection"/> class.</returns>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="model"/> is <see langword="null"/>.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.ProviderMetadata.Create(Gradient.General.Utilities.Model.InstanceModel)">
+            <summary>
+            Creates authentication provider metadata from authentication provider instance model.
+            </summary>
+            <param name="model">The authentication provider instance model to create authentication provider metadata.</param>
+            <returns>An instance of <see cref="T:Gradient.UserManagement.Metadata.ProviderMetadata"/> class.</returns>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="model"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.Model.InstanceModelMissingItemException">
+            <para>The item with <see cref="F:Gradient.UserManagement.Metadata.ProviderMetadata.ProviderTypeBindingKey"/> binding key is not found.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.Model.InstanceModelInvalidItemTypeException">
+            <para>The item type with <see cref="F:Gradient.UserManagement.Metadata.ProviderMetadata.ProviderTypeBindingKey"/> binding key is not of <see cref="T:Gradient.General.Utilities.Model.IntegerItem"/> type.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.NotSupportedEnumValueException">
+            <para>The authentication provider type specified in <paramref name="model"/> is <see cref="F:Gradient.UserManagement.Metadata.ProviderType.None"/>.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.UnknownEnumValueException">
+            <para>The authentication provider type specified in <paramref name="model"/> is unknown.</para>
+            </exception>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ProviderMetadata.ProviderTypeBindingKey">
+            <summary>
+            The authentication provider type binding key.
+            </summary>
+        </member>
+        <member name="T:Gradient.UserManagement.Metadata.ProviderMetadataCollection">
+            <summary>
+            Represents class for collection of provider metadata.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.UserManagement.Metadata.ProviderMetadataCollection.#ctor">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Metadata.ProviderMetadataCollection"/> class.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Metadata.ProviderMetadataCollection.ItemName">
+            <summary>
+            Gets the item name.
+            </summary>
+            <value>A <see cref="T:System.String"/> instance as item name.</value>
+            <remarks>
+            Used in exceptions as parameter name.
+            </remarks>
+        </member>
+        <member name="T:Gradient.UserManagement.Metadata.ProviderType">
+            <summary>
+            Represents enumeration for authentication provider type.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ProviderType.None">
+            <summary>
+            None authentication provider type. Invalid value.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ProviderType.ActiveDirectory">
+            <summary>
+            The Active Directory authentication provider type.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Metadata.ProviderType.MicrosoftAzure">
+            <summary>
+            The Microsoft Azure authentication provider type.
+            </summary>
+        </member>
+    </members>
+</doc>

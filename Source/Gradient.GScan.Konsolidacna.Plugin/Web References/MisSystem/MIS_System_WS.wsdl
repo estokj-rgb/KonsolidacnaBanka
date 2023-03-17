@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="urn:MISSystem" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:S2="urn:MISSystem:MIS_System_WS" xmlns:S1="urn:soap-fault:details" xmlns:prodata="urn:schemas-progress-com:xml-prodata:0001" xmlns="http://schemas.xmlsoap.org/wsdl/" name="MIS_System_WS" targetNamespace="urn:MISSystem" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:documentation>EncodingType=DOC_LITERAL, WSA_Product=10.1C04 - N/A</wsdl:documentation>
+  <wsdl:types>
+    <xsd:schema xmlns="http://www.w3.org/2001/XMLSchema" elementFormDefault="unqualified" targetNamespace="urn:soap-fault:details">
+      <xsd:element name="FaultDetail">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="errorMessage" type="xsd:string" />
+            <xsd:element name="requestID" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+    </xsd:schema>
+    <xsd:schema xmlns="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" targetNamespace="urn:MISSystem:MIS_System_WS">
+      <xsd:complexType name="DAJZAZNAM_ttHodnotyRow">
+        <xsd:sequence>
+          <xsd:element name="cPole" nillable="true" type="xsd:string" />
+          <xsd:element name="cHodnota" nillable="true" type="xsd:string" />
+          <xsd:element name="iPoradie" nillable="true" type="xsd:int" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="DAJZAZNAM_ttHodnotyParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttHodnotyRow" type="S2:DAJZAZNAM_ttHodnotyRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="DAJZAZNAM_ZOZNAMHODNOT_ttPoliaRow">
+        <xsd:sequence>
+          <xsd:element name="cZaznam" nillable="true" type="xsd:string" />
+          <xsd:element name="cPole" nillable="true" type="xsd:string" />
+          <xsd:element name="cPopis" nillable="true" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="DAJZAZNAM_ZOZNAMHODNOT_ttPoliaParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttPoliaRow" type="S2:DAJZAZNAM_ZOZNAMHODNOT_ttPoliaRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="NAJDIZAZNAM_ttKriteriaRow">
+        <xsd:sequence>
+          <xsd:element name="cPole" nillable="true" type="xsd:string" />
+          <xsd:element name="cOperator" nillable="true" type="xsd:string" />
+          <xsd:element name="cHodnota" nillable="true" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="NAJDIZAZNAM_ttKriteriaParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttKriteriaRow" type="S2:NAJDIZAZNAM_ttKriteriaRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="NAJDIZAZNAM_ttTriedenieRow">
+        <xsd:sequence>
+          <xsd:element name="cPole" nillable="true" type="xsd:string" />
+          <xsd:element name="lDescending" nillable="true" type="xsd:boolean" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="NAJDIZAZNAM_ttTriedenieParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttTriedenieRow" type="S2:NAJDIZAZNAM_ttTriedenieRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="NAJDIZAZNAM_ttZaznamyRow">
+        <xsd:sequence>
+          <xsd:element name="IDZaznamu" nillable="true" type="xsd:string" />
+          <xsd:element name="iPoradie" nillable="true" type="xsd:int" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="NAJDIZAZNAM_ttZaznamyParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttZaznamyRow" type="S2:NAJDIZAZNAM_ttZaznamyRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="NAJDIZAZNAM_ttHodnotyRow">
+        <xsd:sequence>
+          <xsd:element name="IDZaznamu" nillable="true" type="xsd:string" />
+          <xsd:element name="cPole" nillable="true" type="xsd:string" />
+          <xsd:element name="cHodnota" nillable="true" type="xsd:string" />
+          <xsd:element name="iPoradie" nillable="true" type="xsd:int" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="NAJDIZAZNAM_ttHodnotyParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttHodnotyRow" type="S2:NAJDIZAZNAM_ttHodnotyRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="ORGANIZACNEJEDNOTKY_DAJZOZNAM_ttOrganizacneJednotkyRow">
+        <xsd:sequence>
+          <xsd:element name="s_GrouID" nillable="true" type="xsd:int" />
+          <xsd:element name="iParenID" nillable="true" type="xsd:int" />
+          <xsd:element name="s_GruNam" nillable="true" type="xsd:string" />
+          <xsd:element name="s_GruCid" nillable="true" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="ORGANIZACNEJEDNOTKY_DAJZOZNAM_ttOrganizacneJednotkyParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttOrganizacneJednotkyRow" type="S2:ORGANIZACNEJEDNOTKY_DAJZOZNAM_ttOrganizacneJednotkyRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAM_ttOrganizacneJednotkyUzivatelaRow">
+        <xsd:sequence>
+          <xsd:element name="s_GrouID" nillable="true" type="xsd:int" />
+          <xsd:element name="iParenID" nillable="true" type="xsd:int" />
+          <xsd:element name="s_GruNam" nillable="true" type="xsd:string" />
+          <xsd:element name="s_GruCid" nillable="true" type="xsd:string" />
+          <xsd:element name="s_Postav" nillable="true" type="xsd:int" />
+          <xsd:element name="cPriznak" nillable="true" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAM_ttOrganizacneJednotkyUzivatelaParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttOrganizacneJednotkyUzivatelaRow" type="S2:ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAM_ttOrganizacneJednotkyUzivatelaRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="ZOZNAMUZIVATELOV_DAJZOZNAM_ttZoznamUzivatelovRow">
+        <xsd:sequence>
+          <xsd:element name="s_PersID" nillable="true" type="xsd:int" />
+          <xsd:element name="cOsobCis" nillable="true" type="xsd:string" />
+          <xsd:element name="cTitulXx" nillable="true" type="xsd:string" />
+          <xsd:element name="s_FirNam" nillable="true" type="xsd:string" />
+          <xsd:element name="s_SurNam" nillable="true" type="xsd:string" />
+          <xsd:element name="cTitulPo" nillable="true" type="xsd:string" />
+          <xsd:element name="cFunkcia" nillable="true" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="ZOZNAMUZIVATELOV_DAJZOZNAM_ttZoznamUzivatelovParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttZoznamUzivatelovRow" type="S2:ZOZNAMUZIVATELOV_DAJZOZNAM_ttZoznamUzivatelovRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:element name="DAJDOKUMENTZAZNAMU">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="TypZaznamu" nillable="true" type="xsd:string" />
+            <xsd:element name="IDZaznamu" nillable="true" type="xsd:int" />
+            <xsd:element name="IDDokumentu" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="DAJDOKUMENTZAZNAMUResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="mData" nillable="true" type="xsd:base64Binary" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="DAJZAZNAM">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="TypZaznamu" nillable="true" type="xsd:string" />
+            <xsd:element name="IDZaznamu" nillable="true" type="xsd:string" />
+            <xsd:element name="ZoznamPoli" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="DAJZAZNAMResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttHodnoty" nillable="true" type="S2:DAJZAZNAM_ttHodnotyParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="DAJZAZNAM_ZOZNAMHODNOT">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="TypZaznamu" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="DAJZAZNAM_ZOZNAMHODNOTResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttPolia" nillable="true" type="S2:DAJZAZNAM_ZOZNAMHODNOT_ttPoliaParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="NAJDIZAZNAM">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="TypZaznamu" nillable="true" type="xsd:string" />
+            <xsd:element name="ttKriteria" nillable="true" type="S2:NAJDIZAZNAM_ttKriteriaParam" />
+            <xsd:element name="ttTriedenie" nillable="true" type="S2:NAJDIZAZNAM_ttTriedenieParam" />
+            <xsd:element name="MaximalnyPocet" nillable="true" type="xsd:int" />
+            <xsd:element name="ZoznamPoli" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="NAJDIZAZNAMResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="PocetZaznamov" nillable="true" type="xsd:int" />
+            <xsd:element name="ttZaznamy" nillable="true" type="S2:NAJDIZAZNAM_ttZaznamyParam" />
+            <xsd:element name="ttHodnoty" nillable="true" type="S2:NAJDIZAZNAM_ttHodnotyParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="ORGANIZACNEJEDNOTKY_DAJZOZNAM">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="ORGANIZACNEJEDNOTKY_DAJZOZNAMResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttOrganizacneJednotky" nillable="true" type="S2:ORGANIZACNEJEDNOTKY_DAJZOZNAM_ttOrganizacneJednotkyParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAM">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="s_PersID" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAMResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttOrganizacneJednotkyUzivatela" nillable="true" type="S2:ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAM_ttOrganizacneJednotkyUzivatelaParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="ZOZNAMUZIVATELOV_DAJZOZNAM">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="ZOZNAMUZIVATELOV_DAJZOZNAMResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttZoznamUzivatelov" nillable="true" type="S2:ZOZNAMUZIVATELOV_DAJZOZNAM_ttZoznamUzivatelovParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="MIS_System_WS_DAJDOKUMENTZAZNAMUResponse">
+    <wsdl:part name="parameters" element="S2:DAJDOKUMENTZAZNAMUResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_NAJDIZAZNAM">
+    <wsdl:part name="parameters" element="S2:NAJDIZAZNAM" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_ORGANIZACNEJEDNOTKY_DAJZOZNAMResponse">
+    <wsdl:part name="parameters" element="S2:ORGANIZACNEJEDNOTKY_DAJZOZNAMResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_DAJZAZNAM_ZOZNAMHODNOT">
+    <wsdl:part name="parameters" element="S2:DAJZAZNAM_ZOZNAMHODNOT" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAMResponse">
+    <wsdl:part name="parameters" element="S2:ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAMResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_NAJDIZAZNAMResponse">
+    <wsdl:part name="parameters" element="S2:NAJDIZAZNAMResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_ZOZNAMUZIVATELOV_DAJZOZNAM">
+    <wsdl:part name="parameters" element="S2:ZOZNAMUZIVATELOV_DAJZOZNAM" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_ZOZNAMUZIVATELOV_DAJZOZNAMResponse">
+    <wsdl:part name="parameters" element="S2:ZOZNAMUZIVATELOV_DAJZOZNAMResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_DAJDOKUMENTZAZNAMU">
+    <wsdl:part name="parameters" element="S2:DAJDOKUMENTZAZNAMU" />
+  </wsdl:message>
+  <wsdl:message name="FaultDetailMessage">
+    <wsdl:part name="FaultDetail" element="S1:FaultDetail" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_ORGANIZACNEJEDNOTKY_DAJZOZNAM">
+    <wsdl:part name="parameters" element="S2:ORGANIZACNEJEDNOTKY_DAJZOZNAM" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAM">
+    <wsdl:part name="parameters" element="S2:ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAM" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_DAJZAZNAM">
+    <wsdl:part name="parameters" element="S2:DAJZAZNAM" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_DAJZAZNAMResponse">
+    <wsdl:part name="parameters" element="S2:DAJZAZNAMResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_System_WS_DAJZAZNAM_ZOZNAMHODNOTResponse">
+    <wsdl:part name="parameters" element="S2:DAJZAZNAM_ZOZNAMHODNOTResponse" />
+  </wsdl:message>
+  <wsdl:portType name="MIS_System_WSObj">
+    <wsdl:operation name="DAJDOKUMENTZAZNAMU">
+      <wsdl:input message="tns:MIS_System_WS_DAJDOKUMENTZAZNAMU" />
+      <wsdl:output message="tns:MIS_System_WS_DAJDOKUMENTZAZNAMUResponse" />
+      <wsdl:fault name="MIS_System_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DAJZAZNAM">
+      <wsdl:input message="tns:MIS_System_WS_DAJZAZNAM" />
+      <wsdl:output message="tns:MIS_System_WS_DAJZAZNAMResponse" />
+      <wsdl:fault name="MIS_System_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DAJZAZNAM_ZOZNAMHODNOT">
+      <wsdl:input message="tns:MIS_System_WS_DAJZAZNAM_ZOZNAMHODNOT" />
+      <wsdl:output message="tns:MIS_System_WS_DAJZAZNAM_ZOZNAMHODNOTResponse" />
+      <wsdl:fault name="MIS_System_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="NAJDIZAZNAM">
+      <wsdl:input message="tns:MIS_System_WS_NAJDIZAZNAM" />
+      <wsdl:output message="tns:MIS_System_WS_NAJDIZAZNAMResponse" />
+      <wsdl:fault name="MIS_System_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ORGANIZACNEJEDNOTKY_DAJZOZNAM">
+      <wsdl:input message="tns:MIS_System_WS_ORGANIZACNEJEDNOTKY_DAJZOZNAM" />
+      <wsdl:output message="tns:MIS_System_WS_ORGANIZACNEJEDNOTKY_DAJZOZNAMResponse" />
+      <wsdl:fault name="MIS_System_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAM">
+      <wsdl:input message="tns:MIS_System_WS_ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAM" />
+      <wsdl:output message="tns:MIS_System_WS_ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAMResponse" />
+      <wsdl:fault name="MIS_System_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ZOZNAMUZIVATELOV_DAJZOZNAM">
+      <wsdl:input message="tns:MIS_System_WS_ZOZNAMUZIVATELOV_DAJZOZNAM" />
+      <wsdl:output message="tns:MIS_System_WS_ZOZNAMUZIVATELOV_DAJZOZNAMResponse" />
+      <wsdl:fault name="MIS_System_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="MIS_System_WSObj" type="tns:MIS_System_WSObj">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="DAJDOKUMENTZAZNAMU">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_System_WSFault">
+        <soap:fault use="literal" name="MIS_System_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="DAJZAZNAM">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_System_WSFault">
+        <soap:fault use="literal" name="MIS_System_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="DAJZAZNAM_ZOZNAMHODNOT">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_System_WSFault">
+        <soap:fault use="literal" name="MIS_System_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="NAJDIZAZNAM">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_System_WSFault">
+        <soap:fault use="literal" name="MIS_System_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="ORGANIZACNEJEDNOTKY_DAJZOZNAM">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_System_WSFault">
+        <soap:fault use="literal" name="MIS_System_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAM">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_System_WSFault">
+        <soap:fault use="literal" name="MIS_System_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="ZOZNAMUZIVATELOV_DAJZOZNAM">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_System_WSFault">
+        <soap:fault use="literal" name="MIS_System_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="MIS_System_WSService">
+    <wsdl:port name="MIS_System_WSObj" binding="tns:MIS_System_WSObj">
+      <wsdl:documentation />
+      <soap:address location="http://SKMISSOAP2TEST.SKDOMAIN.SK:8081/wsa/MIS" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

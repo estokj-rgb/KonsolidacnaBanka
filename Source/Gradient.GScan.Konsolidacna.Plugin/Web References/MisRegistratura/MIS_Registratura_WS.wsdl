@@ -1,0 +1,1469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="urn:MISRegistratura" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:S2="urn:MISRegistratura:MIS_Registratura_WS" xmlns:S1="urn:soap-fault:details" xmlns:prodata="urn:schemas-progress-com:xml-prodata:0001" xmlns="http://schemas.xmlsoap.org/wsdl/" name="MIS_Registratura_WS" targetNamespace="urn:MISRegistratura" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:documentation>EncodingType=DOC_LITERAL, WSA_Product=10.1C04 - N/A</wsdl:documentation>
+  <wsdl:types>
+    <xsd:schema xmlns="http://www.w3.org/2001/XMLSchema" elementFormDefault="unqualified" targetNamespace="urn:soap-fault:details">
+      <xsd:element name="FaultDetail">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="errorMessage" type="xsd:string" />
+            <xsd:element name="requestID" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+    </xsd:schema>
+    <xsd:schema xmlns="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" targetNamespace="urn:MISRegistratura:MIS_Registratura_WS">
+      <xsd:complexType name="DruhyPriloh_dajzoznam_ttDruhyPrilohRow">
+        <xsd:sequence>
+          <xsd:element name="iZazCode" nillable="true" type="xsd:int" />
+          <xsd:element name="cPopisAl" nillable="true" type="xsd:string" />
+          <xsd:element name="cSkrCode" nillable="true" type="xsd:string" />
+          <xsd:element name="lDefault" nillable="true" type="xsd:boolean" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="DruhyPriloh_dajzoznam_ttDruhyPrilohParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttDruhyPrilohRow" type="S2:DruhyPriloh_dajzoznam_ttDruhyPrilohRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="DruhyRZDosle_dajzoznam_ttDruDRZRow">
+        <xsd:sequence>
+          <xsd:element name="iZazCode" nillable="true" type="xsd:int" />
+          <xsd:element name="cPopisAl" nillable="true" type="xsd:string" />
+          <xsd:element name="cSkrCode" nillable="true" type="xsd:string" />
+          <xsd:element name="iLehVyba" nillable="true" type="xsd:int" />
+          <xsd:element name="lDefault" nillable="true" type="xsd:boolean" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="DruhyRZDosle_dajzoznam_ttDruDRZParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttDruDRZRow" type="S2:DruhyRZDosle_dajzoznam_ttDruDRZRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="DruhyRZOdoslane_dajzoznam_ttDruORZRow">
+        <xsd:sequence>
+          <xsd:element name="iZazCode" nillable="true" type="xsd:int" />
+          <xsd:element name="cPopisAl" nillable="true" type="xsd:string" />
+          <xsd:element name="cSkrCode" nillable="true" type="xsd:string" />
+          <xsd:element name="iSkrPoda" nillable="true" type="xsd:int" />
+          <xsd:element name="lDefault" nillable="true" type="xsd:boolean" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="DruhyRZOdoslane_dajzoznam_ttDruORZParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttDruORZRow" type="S2:DruhyRZOdoslane_dajzoznam_ttDruORZRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="KONTAKTY_VYTVOR_ttDoplnujuceKontaktneUdajeRow">
+        <xsd:sequence>
+          <xsd:element name="iTypUdaj" nillable="true" type="xsd:int" />
+          <xsd:element name="cHodnota" nillable="true" type="xsd:string" />
+          <xsd:element name="cPoznamk" nillable="true" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="KONTAKTY_VYTVOR_ttDoplnujuceKontaktneUdajeParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttDoplnujuceKontaktneUdajeRow" type="S2:KONTAKTY_VYTVOR_ttDoplnujuceKontaktneUdajeRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="OdosielaneFormulareUPVS_dajzoznam_ttOdosielaneFormulareUPVSRow">
+        <xsd:sequence>
+          <xsd:element name="iUPVSFrm" nillable="true" type="xsd:int" />
+          <xsd:element name="cNazovXx" nillable="true" type="xsd:string" />
+          <xsd:element name="cPospIDx" nillable="true" type="xsd:string" />
+          <xsd:element name="cPospVer" nillable="true" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="OdosielaneFormulareUPVS_dajzoznam_ttOdosielaneFormulareUPVSParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttOdosielaneFormulareUPVSRow" type="S2:OdosielaneFormulareUPVS_dajzoznam_ttOdosielaneFormulareUPVSRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="PrevzatiaDorucenky_dajzoznam_ttPrevzatiaDorucenkyRow">
+        <xsd:sequence>
+          <xsd:element name="iZazCode" nillable="true" type="xsd:int" />
+          <xsd:element name="cPopisAl" nillable="true" type="xsd:string" />
+          <xsd:element name="cSkrCode" nillable="true" type="xsd:string" />
+          <xsd:element name="lDefault" nillable="true" type="xsd:boolean" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="PrevzatiaDorucenky_dajzoznam_ttPrevzatiaDorucenkyParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttPrevzatiaDorucenkyRow" type="S2:PrevzatiaDorucenky_dajzoznam_ttPrevzatiaDorucenkyRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="RegistraturnyPlan_dajzoznam_ttRegistraturnyPlanRow">
+        <xsd:sequence>
+          <xsd:element name="iZazCode" nillable="true" type="xsd:int" />
+          <xsd:element name="cPopisAl" nillable="true" type="xsd:string" />
+          <xsd:element name="cSkrCode" nillable="true" type="xsd:string" />
+          <xsd:element name="cZnakHod" nillable="true" type="xsd:string" />
+          <xsd:element name="iArchRok" nillable="true" type="xsd:int" />
+          <xsd:element name="iLehVyba" nillable="true" type="xsd:int" />
+          <xsd:element name="lDatumLU" nillable="true" type="xsd:boolean" />
+          <xsd:element name="cVysvetl" nillable="true" type="xsd:string" />
+          <xsd:element name="lDefault" nillable="true" type="xsd:boolean" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="RegistraturnyPlan_dajzoznam_ttRegistraturnyPlanParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttRegistraturnyPlanRow" type="S2:RegistraturnyPlan_dajzoznam_ttRegistraturnyPlanRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="RZ_uprav_polia_ttUpravyZaznamuRow">
+        <xsd:sequence>
+          <xsd:element name="cPole" nillable="true" type="xsd:string" />
+          <xsd:element name="cHodnota" nillable="true" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="RZ_uprav_polia_ttUpravyZaznamuParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttUpravyZaznamuRow" type="S2:RZ_uprav_polia_ttUpravyZaznamuRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="RZ_uprav_prilohy_ttPrilohyRZRow">
+        <xsd:sequence>
+          <xsd:element name="iPocPril" nillable="true" type="xsd:int" />
+          <xsd:element name="iDruPril" nillable="true" type="xsd:int" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="RZ_uprav_prilohy_ttPrilohyRZParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttPrilohyRZRow" type="S2:RZ_uprav_prilohy_ttPrilohyRZRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="SPISY_UPRAV_POLIA_ttUpravyZaznamuRow">
+        <xsd:sequence>
+          <xsd:element name="cPole" nillable="true" type="xsd:string" />
+          <xsd:element name="cHodnota" nillable="true" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="SPISY_UPRAV_POLIA_ttUpravyZaznamuParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttUpravyZaznamuRow" type="S2:SPISY_UPRAV_POLIA_ttUpravyZaznamuRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="SposobVybavenia_dajzoznam_ttSposobyVybaveniaRow">
+        <xsd:sequence>
+          <xsd:element name="iZazCode" nillable="true" type="xsd:int" />
+          <xsd:element name="cPopisAl" nillable="true" type="xsd:string" />
+          <xsd:element name="cSkrCode" nillable="true" type="xsd:string" />
+          <xsd:element name="lDefault" nillable="true" type="xsd:boolean" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="SposobVybavenia_dajzoznam_ttSposobyVybaveniaParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttSposobyVybaveniaRow" type="S2:SposobVybavenia_dajzoznam_ttSposobyVybaveniaRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="SposobyOdoslania_dajzoznam_ttSposobyOdoslaniaRow">
+        <xsd:sequence>
+          <xsd:element name="iZazCode" nillable="true" type="xsd:int" />
+          <xsd:element name="cPopisAl" nillable="true" type="xsd:string" />
+          <xsd:element name="cSkrCode" nillable="true" type="xsd:string" />
+          <xsd:element name="lDefault" nillable="true" type="xsd:boolean" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="SposobyOdoslania_dajzoznam_ttSposobyOdoslaniaParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttSposobyOdoslaniaRow" type="S2:SposobyOdoslania_dajzoznam_ttSposobyOdoslaniaRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="StatusySpisov_dajzoznam_ttStatusySpisovRow">
+        <xsd:sequence>
+          <xsd:element name="iZazCode" nillable="true" type="xsd:int" />
+          <xsd:element name="cPopisAl" nillable="true" type="xsd:string" />
+          <xsd:element name="cSkrCode" nillable="true" type="xsd:string" />
+          <xsd:element name="lClosedS" nillable="true" type="xsd:boolean" />
+          <xsd:element name="lRocnySp" nillable="true" type="xsd:boolean" />
+          <xsd:element name="lDefault" nillable="true" type="xsd:boolean" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="StatusySpisov_dajzoznam_ttStatusySpisovParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttStatusySpisovRow" type="S2:StatusySpisov_dajzoznam_ttStatusySpisovRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="TypyRZ_dajzoznam_ttTypyRZRow">
+        <xsd:sequence>
+          <xsd:element name="iZazCode" nillable="true" type="xsd:int" />
+          <xsd:element name="cPopisAl" nillable="true" type="xsd:string" />
+          <xsd:element name="cSkrCode" nillable="true" type="xsd:string" />
+          <xsd:element name="lDefault" nillable="true" type="xsd:boolean" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="TypyRZ_dajzoznam_ttTypyRZParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttTypyRZRow" type="S2:TypyRZ_dajzoznam_ttTypyRZRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="VysledkySpisov_dajzoznam_ttVysledkySpisovRow">
+        <xsd:sequence>
+          <xsd:element name="iZazCode" nillable="true" type="xsd:int" />
+          <xsd:element name="cPopisAl" nillable="true" type="xsd:string" />
+          <xsd:element name="cSkrCode" nillable="true" type="xsd:string" />
+          <xsd:element name="lDefault" nillable="true" type="xsd:boolean" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="VysledkySpisov_dajzoznam_ttVysledkySpisovParam">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="ttVysledkySpisovRow" type="S2:VysledkySpisov_dajzoznam_ttVysledkySpisovRow" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:element name="DruhyPriloh_dajzoznam">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="DruhyPriloh_dajzoznamResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttDruhyPriloh" nillable="true" type="S2:DruhyPriloh_dajzoznam_ttDruhyPrilohParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="DruhyRZDosle_dajzoznam">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="DruhyRZDosle_dajzoznamResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttDruDRZ" nillable="true" type="S2:DruhyRZDosle_dajzoznam_ttDruDRZParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="DruhyRZOdoslane_dajzoznam">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="DruhyRZOdoslane_dajzoznamResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttDruORZ" nillable="true" type="S2:DruhyRZOdoslane_dajzoznam_ttDruORZParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="KONTAKTY_VYTVOR">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="cCastObc" nillable="true" type="xsd:string" />
+            <xsd:element name="cCisBytu" nillable="true" type="xsd:string" />
+            <xsd:element name="cObecNaz" nillable="true" type="xsd:string" />
+            <xsd:element name="cPostaXx" nillable="true" type="xsd:string" />
+            <xsd:element name="cPSCxxxx" nillable="true" type="xsd:string" />
+            <xsd:element name="cSupCisl" nillable="true" type="xsd:string" />
+            <xsd:element name="cUlica04" nillable="true" type="xsd:string" />
+            <xsd:element name="cStatXxx" nillable="true" type="xsd:string" />
+            <xsd:element name="cOsoDruh" nillable="true" type="xsd:string" />
+            <xsd:element name="cCisloOP" nillable="true" type="xsd:string" />
+            <xsd:element name="tDatNaro" nillable="true" type="xsd:string" />
+            <xsd:element name="cFirmDIC" nillable="true" type="xsd:string" />
+            <xsd:element name="cFirmICO" nillable="true" type="xsd:string" />
+            <xsd:element name="cMenoXxx" nillable="true" type="xsd:string" />
+            <xsd:element name="cObchMen" nillable="true" type="xsd:string" />
+            <xsd:element name="cPriezvi" nillable="true" type="xsd:string" />
+            <xsd:element name="cRodName" nillable="true" type="xsd:string" />
+            <xsd:element name="cTitulPo" nillable="true" type="xsd:string" />
+            <xsd:element name="cTitulXx" nillable="true" type="xsd:string" />
+            <xsd:element name="cRodCisl" nillable="true" type="xsd:string" />
+            <xsd:element name="cCisUctu" nillable="true" type="xsd:string" />
+            <xsd:element name="cOslovXx" nillable="true" type="xsd:string" />
+            <xsd:element name="cPoznamk" nillable="true" type="xsd:string" />
+            <xsd:element name="ttDoplnujuceKontaktneUdaje" nillable="true" type="S2:KONTAKTY_VYTVOR_ttDoplnujuceKontaktneUdajeParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="KONTAKTY_VYTVORResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="iKontakt" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="OdosielaneFormulareUPVS_dajzoznam">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="OdosielaneFormulareUPVS_dajzoznamResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttOdosielaneFormulareUPVS" nillable="true" type="S2:OdosielaneFormulareUPVS_dajzoznam_ttOdosielaneFormulareUPVSParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="PrevzatiaDorucenky_dajzoznam">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="PrevzatiaDorucenky_dajzoznamResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttPrevzatiaDorucenky" nillable="true" type="S2:PrevzatiaDorucenky_dajzoznam_ttPrevzatiaDorucenkyParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RegistraturnyPlan_dajzoznam">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RegistraturnyPlan_dajzoznamResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttRegistraturnyPlan" nillable="true" type="S2:RegistraturnyPlan_dajzoznam_ttRegistraturnyPlanParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_dajhodnoty_CK">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="iMailxID" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_dajhodnoty_CKResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="cCiarovyKod" nillable="true" type="xsd:string" />
+            <xsd:element name="cCiarovyKod128B" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_kopia_na_vedomie">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="iMailxID" nillable="true" type="xsd:int" />
+            <xsd:element name="s_PersVe" nillable="true" type="xsd:int" />
+            <xsd:element name="cKomentar" nillable="true" type="xsd:string" />
+            <xsd:element name="lReakcia" nillable="true" type="xsd:boolean" />
+            <xsd:element name="lSlZmAkc" nillable="true" type="xsd:boolean" />
+            <xsd:element name="lSlZmSta" nillable="true" type="xsd:boolean" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_kopia_na_vedomieResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_dokumenty">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="cOperacia" nillable="true" type="xsd:string" />
+            <xsd:element name="iMailxID" nillable="true" type="xsd:int" />
+            <xsd:element name="iIDPovodnyDokument" nillable="true" type="xsd:int" />
+            <xsd:element name="cNazovDokumentu" nillable="true" type="xsd:string" />
+            <xsd:element name="cPoznamkaDokumentu" nillable="true" type="xsd:string" />
+            <xsd:element name="iKos" nillable="true" type="xsd:int" />
+            <xsd:element name="iZdrojDokumentu" nillable="true" type="xsd:int" />
+            <xsd:element name="mData" nillable="true" type="xsd:base64Binary" />
+            <xsd:element name="iServeID" nillable="true" type="xsd:int" />
+            <xsd:element name="cExtRpID" nillable="true" type="xsd:string" />
+            <xsd:element name="cExtDkID" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_dokumentyResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="iIDNovyDokument" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_nastavodoslanyformularUPVS">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="iMailxID" nillable="true" type="xsd:int" />
+            <xsd:element name="iUPVSFrm" nillable="true" type="xsd:int" />
+            <xsd:element name="mDataXML" nillable="true" type="xsd:base64Binary" />
+            <xsd:element name="mDataHTML" nillable="true" type="xsd:base64Binary" />
+            <xsd:element name="cDataTXT" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_nastavodoslanyformularUPVSResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_nastavspis">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="iMailxID" nillable="true" type="xsd:int" />
+            <xsd:element name="iSpisxID" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_nastavspisResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_polia">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="iMailxID" nillable="true" type="xsd:int" />
+            <xsd:element name="ttUpravyZaznamu" nillable="true" type="S2:RZ_uprav_polia_ttUpravyZaznamuParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_poliaResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_poslinapracovisko">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="iMailxID" nillable="true" type="xsd:int" />
+            <xsd:element name="s_GrouID" nillable="true" type="xsd:int" />
+            <xsd:element name="iIDZodpx" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_poslinapracoviskoResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_prilohy">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="iMailxID" nillable="true" type="xsd:int" />
+            <xsd:element name="ttPrilohyRZ" nillable="true" type="S2:RZ_uprav_prilohy_ttPrilohyRZParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_prilohyResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_vybav">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="iMailxID" nillable="true" type="xsd:int" />
+            <xsd:element name="iSposVyb" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_uprav_vybavResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_vytvor">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="s_GrouID" nillable="true" type="xsd:int" />
+            <xsd:element name="lPrijata" nillable="true" type="xsd:boolean" />
+            <xsd:element name="iInterna" nillable="true" type="xsd:int" />
+            <xsd:element name="iPersIDA" nillable="true" type="xsd:int" />
+            <xsd:element name="iPersIDO" nillable="true" type="xsd:int" />
+            <xsd:element name="cCisJedn" nillable="true" type="xsd:string" />
+            <xsd:element name="cObsahxx" nillable="true" type="xsd:string" />
+            <xsd:element name="cPopisxx" nillable="true" type="xsd:string" />
+            <xsd:element name="cPoznamk" nillable="true" type="xsd:string" />
+            <xsd:element name="iTypCode" nillable="true" type="xsd:int" />
+            <xsd:element name="iDruCode" nillable="true" type="xsd:int" />
+            <xsd:element name="iIDZodpx" nillable="true" type="xsd:int" />
+            <xsd:element name="iRokRegi" nillable="true" type="xsd:int" />
+            <xsd:element name="iSposVyb" nillable="true" type="xsd:int" />
+            <xsd:element name="lVybaven" nillable="true" type="xsd:boolean" />
+            <xsd:element name="iStavMai" nillable="true" type="xsd:int" />
+            <xsd:element name="dDatOdos" nillable="true" type="xsd:string" />
+            <xsd:element name="dDatVyba" nillable="true" type="xsd:string" />
+            <xsd:element name="dDosloxx" nillable="true" type="xsd:string" />
+            <xsd:element name="dLehotaX" nillable="true" type="xsd:string" />
+            <xsd:element name="dDatVyho" nillable="true" type="xsd:string" />
+            <xsd:element name="iDatVyho" nillable="true" type="xsd:int" />
+            <xsd:element name="iNevyhRZ" nillable="true" type="xsd:int" />
+            <xsd:element name="iPocPril" nillable="true" type="xsd:int" />
+            <xsd:element name="iRegZnaX" nillable="true" type="xsd:int" />
+            <xsd:element name="iDoporuc" nillable="true" type="xsd:int" />
+            <xsd:element name="iNextIDx" nillable="true" type="xsd:int" />
+            <xsd:element name="iDorPrev" nillable="true" type="xsd:int" />
+            <xsd:element name="dDorPrev" nillable="true" type="xsd:string" />
+            <xsd:element name="lElektrX" nillable="true" type="xsd:boolean" />
+            <xsd:element name="lElPodan" nillable="true" type="xsd:boolean" />
+            <xsd:element name="lPubliRZ" nillable="true" type="xsd:boolean" />
+            <xsd:element name="lPubliSp" nillable="true" type="xsd:boolean" />
+            <xsd:element name="xCenaxxx" nillable="true" type="xsd:decimal" />
+            <xsd:element name="xDobierk" nillable="true" type="xsd:decimal" />
+            <xsd:element name="xPoplatx" nillable="true" type="xsd:decimal" />
+            <xsd:element name="iTriedaZ" nillable="true" type="xsd:int" />
+            <xsd:element name="xHmotxKg" nillable="true" type="xsd:decimal" />
+            <xsd:element name="iHmotxxG" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="RZ_vytvorResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="iMailxID" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="Spisy_SK_VytvorPodlaIDDlznika">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="Dlznik_ID" nillable="true" type="xsd:int" />
+            <xsd:element name="iKontakt" nillable="true" type="xsd:int" />
+            <xsd:element name="KodUzivatela" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="Spisy_SK_VytvorPodlaIDDlznikaResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="iSpisxID" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="SPISY_UPRAV_POLIA">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="iSpisxID" nillable="true" type="xsd:int" />
+            <xsd:element name="ttUpravyZaznamu" nillable="true" type="S2:SPISY_UPRAV_POLIA_ttUpravyZaznamuParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="SPISY_UPRAV_POLIAResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="Spisy_uprav_poslinapracovisko">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="iSpisxID" nillable="true" type="xsd:int" />
+            <xsd:element name="s_GrouID" nillable="true" type="xsd:int" />
+            <xsd:element name="iIDZodpx" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="Spisy_uprav_poslinapracoviskoResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="Spisy_uprav_registraturnyplan">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="iSpisxID" nillable="true" type="xsd:int" />
+            <xsd:element name="iDruCode" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="Spisy_uprav_registraturnyplanResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="Spisy_uprav_statusvysledok">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="iSpisxID" nillable="true" type="xsd:int" />
+            <xsd:element name="iStaCode" nillable="true" type="xsd:int" />
+            <xsd:element name="iVysCode" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="Spisy_uprav_statusvysledokResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="Spisy_vytvor">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+            <xsd:element name="s_GrouID" nillable="true" type="xsd:int" />
+            <xsd:element name="iDruCode" nillable="true" type="xsd:int" />
+            <xsd:element name="dDatumLU" nillable="true" type="xsd:string" />
+            <xsd:element name="iIDVlast" nillable="true" type="xsd:int" />
+            <xsd:element name="iIDSchv2" nillable="true" type="xsd:int" />
+            <xsd:element name="iIDVznik" nillable="true" type="xsd:int" />
+            <xsd:element name="iIDZodpx" nillable="true" type="xsd:int" />
+            <xsd:element name="iPersIDO" nillable="true" type="xsd:int" />
+            <xsd:element name="iRokRegi" nillable="true" type="xsd:int" />
+            <xsd:element name="iStaCode" nillable="true" type="xsd:int" />
+            <xsd:element name="iVysCode" nillable="true" type="xsd:int" />
+            <xsd:element name="cObsahxx" nillable="true" type="xsd:string" />
+            <xsd:element name="cOdpoved" nillable="true" type="xsd:string" />
+            <xsd:element name="cPopisxx" nillable="true" type="xsd:string" />
+            <xsd:element name="cPoznamk" nillable="true" type="xsd:string" />
+            <xsd:element name="cZnackax" nillable="true" type="xsd:string" />
+            <xsd:element name="dTerRies" nillable="true" type="xsd:string" />
+            <xsd:element name="lHybrSpi" nillable="true" type="xsd:boolean" />
+            <xsd:element name="lObmeSpi" nillable="true" type="xsd:boolean" />
+            <xsd:element name="cExterID" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="Spisy_vytvorResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="iSpisxID" nillable="true" type="xsd:int" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="SposobVybavenia_dajzoznam">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="SposobVybavenia_dajzoznamResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttSposobyVybavenia" nillable="true" type="S2:SposobVybavenia_dajzoznam_ttSposobyVybaveniaParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="SposobyOdoslania_dajzoznam">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="SposobyOdoslania_dajzoznamResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttSposobyOdoslania" nillable="true" type="S2:SposobyOdoslania_dajzoznam_ttSposobyOdoslaniaParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="StatusySpisov_dajzoznam">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="StatusySpisov_dajzoznamResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttStatusySpisov" nillable="true" type="S2:StatusySpisov_dajzoznam_ttStatusySpisovParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="TypyRZ_dajzoznam">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="TypyRZ_dajzoznamResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttTypyRZ" nillable="true" type="S2:TypyRZ_dajzoznam_ttTypyRZParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="VysledkySpisov_dajzoznam">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="IDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="ZDROJIDUZIVATELA" nillable="true" type="xsd:string" />
+            <xsd:element name="KODEXTERNEJAPLIKACIE" nillable="true" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="VysledkySpisov_dajzoznamResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" nillable="true" type="xsd:string" />
+            <xsd:element name="ttVysledkySpisov" nillable="true" type="S2:VysledkySpisov_dajzoznam_ttVysledkySpisovParam" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="MIS_Registratura_WS_Spisy_uprav_statusvysledokResponse">
+    <wsdl:part name="parameters" element="S2:Spisy_uprav_statusvysledokResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_OdosielaneFormulareUPVS_dajzoznam">
+    <wsdl:part name="parameters" element="S2:OdosielaneFormulareUPVS_dajzoznam" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_vybav">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_vybav" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_TypyRZ_dajzoznam">
+    <wsdl:part name="parameters" element="S2:TypyRZ_dajzoznam" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_polia">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_polia" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RegistraturnyPlan_dajzoznamResponse">
+    <wsdl:part name="parameters" element="S2:RegistraturnyPlan_dajzoznamResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_KONTAKTY_VYTVORResponse">
+    <wsdl:part name="parameters" element="S2:KONTAKTY_VYTVORResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_Spisy_uprav_registraturnyplanResponse">
+    <wsdl:part name="parameters" element="S2:Spisy_uprav_registraturnyplanResponse" />
+  </wsdl:message>
+  <wsdl:message name="FaultDetailMessage">
+    <wsdl:part name="FaultDetail" element="S1:FaultDetail" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_nastavodoslanyformularUPVS">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_nastavodoslanyformularUPVS" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_PrevzatiaDorucenky_dajzoznam">
+    <wsdl:part name="parameters" element="S2:PrevzatiaDorucenky_dajzoznam" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_DruhyRZDosle_dajzoznamResponse">
+    <wsdl:part name="parameters" element="S2:DruhyRZDosle_dajzoznamResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_KONTAKTY_VYTVOR">
+    <wsdl:part name="parameters" element="S2:KONTAKTY_VYTVOR" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_kopia_na_vedomieResponse">
+    <wsdl:part name="parameters" element="S2:RZ_kopia_na_vedomieResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_dajhodnoty_CK">
+    <wsdl:part name="parameters" element="S2:RZ_dajhodnoty_CK" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_nastavspisResponse">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_nastavspisResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_prilohyResponse">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_prilohyResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_DruhyPriloh_dajzoznam">
+    <wsdl:part name="parameters" element="S2:DruhyPriloh_dajzoznam" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_SposobVybavenia_dajzoznamResponse">
+    <wsdl:part name="parameters" element="S2:SposobVybavenia_dajzoznamResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_SPISY_UPRAV_POLIA">
+    <wsdl:part name="parameters" element="S2:SPISY_UPRAV_POLIA" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_SposobVybavenia_dajzoznam">
+    <wsdl:part name="parameters" element="S2:SposobVybavenia_dajzoznam" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_DruhyRZOdoslane_dajzoznamResponse">
+    <wsdl:part name="parameters" element="S2:DruhyRZOdoslane_dajzoznamResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_vytvor">
+    <wsdl:part name="parameters" element="S2:RZ_vytvor" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_vytvorResponse">
+    <wsdl:part name="parameters" element="S2:RZ_vytvorResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_vybavResponse">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_vybavResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_StatusySpisov_dajzoznam">
+    <wsdl:part name="parameters" element="S2:StatusySpisov_dajzoznam" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_OdosielaneFormulareUPVS_dajzoznamResponse">
+    <wsdl:part name="parameters" element="S2:OdosielaneFormulareUPVS_dajzoznamResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_nastavodoslanyformularUPVSResponse">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_nastavodoslanyformularUPVSResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_poslinapracovisko">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_poslinapracovisko" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_Spisy_uprav_poslinapracovisko">
+    <wsdl:part name="parameters" element="S2:Spisy_uprav_poslinapracovisko" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_Spisy_uprav_poslinapracoviskoResponse">
+    <wsdl:part name="parameters" element="S2:Spisy_uprav_poslinapracoviskoResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_StatusySpisov_dajzoznamResponse">
+    <wsdl:part name="parameters" element="S2:StatusySpisov_dajzoznamResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_VysledkySpisov_dajzoznamResponse">
+    <wsdl:part name="parameters" element="S2:VysledkySpisov_dajzoznamResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_kopia_na_vedomie">
+    <wsdl:part name="parameters" element="S2:RZ_kopia_na_vedomie" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_Spisy_SK_VytvorPodlaIDDlznika">
+    <wsdl:part name="parameters" element="S2:Spisy_SK_VytvorPodlaIDDlznika" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RegistraturnyPlan_dajzoznam">
+    <wsdl:part name="parameters" element="S2:RegistraturnyPlan_dajzoznam" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_DruhyRZOdoslane_dajzoznam">
+    <wsdl:part name="parameters" element="S2:DruhyRZOdoslane_dajzoznam" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_VysledkySpisov_dajzoznam">
+    <wsdl:part name="parameters" element="S2:VysledkySpisov_dajzoznam" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_nastavspis">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_nastavspis" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_SposobyOdoslania_dajzoznam">
+    <wsdl:part name="parameters" element="S2:SposobyOdoslania_dajzoznam" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_prilohy">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_prilohy" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_dajhodnoty_CKResponse">
+    <wsdl:part name="parameters" element="S2:RZ_dajhodnoty_CKResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_SPISY_UPRAV_POLIAResponse">
+    <wsdl:part name="parameters" element="S2:SPISY_UPRAV_POLIAResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_Spisy_vytvor">
+    <wsdl:part name="parameters" element="S2:Spisy_vytvor" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_PrevzatiaDorucenky_dajzoznamResponse">
+    <wsdl:part name="parameters" element="S2:PrevzatiaDorucenky_dajzoznamResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_dokumenty">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_dokumenty" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_Spisy_SK_VytvorPodlaIDDlznikaResponse">
+    <wsdl:part name="parameters" element="S2:Spisy_SK_VytvorPodlaIDDlznikaResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_Spisy_uprav_registraturnyplan">
+    <wsdl:part name="parameters" element="S2:Spisy_uprav_registraturnyplan" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_Spisy_uprav_statusvysledok">
+    <wsdl:part name="parameters" element="S2:Spisy_uprav_statusvysledok" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_poliaResponse">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_poliaResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_Spisy_vytvorResponse">
+    <wsdl:part name="parameters" element="S2:Spisy_vytvorResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_DruhyRZDosle_dajzoznam">
+    <wsdl:part name="parameters" element="S2:DruhyRZDosle_dajzoznam" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_dokumentyResponse">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_dokumentyResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_TypyRZ_dajzoznamResponse">
+    <wsdl:part name="parameters" element="S2:TypyRZ_dajzoznamResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_SposobyOdoslania_dajzoznamResponse">
+    <wsdl:part name="parameters" element="S2:SposobyOdoslania_dajzoznamResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_RZ_uprav_poslinapracoviskoResponse">
+    <wsdl:part name="parameters" element="S2:RZ_uprav_poslinapracoviskoResponse" />
+  </wsdl:message>
+  <wsdl:message name="MIS_Registratura_WS_DruhyPriloh_dajzoznamResponse">
+    <wsdl:part name="parameters" element="S2:DruhyPriloh_dajzoznamResponse" />
+  </wsdl:message>
+  <wsdl:portType name="MIS_Registratura_WSObj">
+    <wsdl:operation name="DruhyPriloh_dajzoznam">
+      <wsdl:input message="tns:MIS_Registratura_WS_DruhyPriloh_dajzoznam" />
+      <wsdl:output message="tns:MIS_Registratura_WS_DruhyPriloh_dajzoznamResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DruhyRZDosle_dajzoznam">
+      <wsdl:input message="tns:MIS_Registratura_WS_DruhyRZDosle_dajzoznam" />
+      <wsdl:output message="tns:MIS_Registratura_WS_DruhyRZDosle_dajzoznamResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DruhyRZOdoslane_dajzoznam">
+      <wsdl:input message="tns:MIS_Registratura_WS_DruhyRZOdoslane_dajzoznam" />
+      <wsdl:output message="tns:MIS_Registratura_WS_DruhyRZOdoslane_dajzoznamResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="KONTAKTY_VYTVOR">
+      <wsdl:input message="tns:MIS_Registratura_WS_KONTAKTY_VYTVOR" />
+      <wsdl:output message="tns:MIS_Registratura_WS_KONTAKTY_VYTVORResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="OdosielaneFormulareUPVS_dajzoznam">
+      <wsdl:input message="tns:MIS_Registratura_WS_OdosielaneFormulareUPVS_dajzoznam" />
+      <wsdl:output message="tns:MIS_Registratura_WS_OdosielaneFormulareUPVS_dajzoznamResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="PrevzatiaDorucenky_dajzoznam">
+      <wsdl:input message="tns:MIS_Registratura_WS_PrevzatiaDorucenky_dajzoznam" />
+      <wsdl:output message="tns:MIS_Registratura_WS_PrevzatiaDorucenky_dajzoznamResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RegistraturnyPlan_dajzoznam">
+      <wsdl:input message="tns:MIS_Registratura_WS_RegistraturnyPlan_dajzoznam" />
+      <wsdl:output message="tns:MIS_Registratura_WS_RegistraturnyPlan_dajzoznamResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RZ_dajhodnoty_CK">
+      <wsdl:input message="tns:MIS_Registratura_WS_RZ_dajhodnoty_CK" />
+      <wsdl:output message="tns:MIS_Registratura_WS_RZ_dajhodnoty_CKResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RZ_kopia_na_vedomie">
+      <wsdl:input message="tns:MIS_Registratura_WS_RZ_kopia_na_vedomie" />
+      <wsdl:output message="tns:MIS_Registratura_WS_RZ_kopia_na_vedomieResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_dokumenty">
+      <wsdl:input message="tns:MIS_Registratura_WS_RZ_uprav_dokumenty" />
+      <wsdl:output message="tns:MIS_Registratura_WS_RZ_uprav_dokumentyResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_nastavodoslanyformularUPVS">
+      <wsdl:input message="tns:MIS_Registratura_WS_RZ_uprav_nastavodoslanyformularUPVS" />
+      <wsdl:output message="tns:MIS_Registratura_WS_RZ_uprav_nastavodoslanyformularUPVSResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_nastavspis">
+      <wsdl:input message="tns:MIS_Registratura_WS_RZ_uprav_nastavspis" />
+      <wsdl:output message="tns:MIS_Registratura_WS_RZ_uprav_nastavspisResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_polia">
+      <wsdl:input message="tns:MIS_Registratura_WS_RZ_uprav_polia" />
+      <wsdl:output message="tns:MIS_Registratura_WS_RZ_uprav_poliaResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_poslinapracovisko">
+      <wsdl:input message="tns:MIS_Registratura_WS_RZ_uprav_poslinapracovisko" />
+      <wsdl:output message="tns:MIS_Registratura_WS_RZ_uprav_poslinapracoviskoResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_prilohy">
+      <wsdl:input message="tns:MIS_Registratura_WS_RZ_uprav_prilohy" />
+      <wsdl:output message="tns:MIS_Registratura_WS_RZ_uprav_prilohyResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_vybav">
+      <wsdl:input message="tns:MIS_Registratura_WS_RZ_uprav_vybav" />
+      <wsdl:output message="tns:MIS_Registratura_WS_RZ_uprav_vybavResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RZ_vytvor">
+      <wsdl:input message="tns:MIS_Registratura_WS_RZ_vytvor" />
+      <wsdl:output message="tns:MIS_Registratura_WS_RZ_vytvorResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Spisy_SK_VytvorPodlaIDDlznika">
+      <wsdl:input message="tns:MIS_Registratura_WS_Spisy_SK_VytvorPodlaIDDlznika" />
+      <wsdl:output message="tns:MIS_Registratura_WS_Spisy_SK_VytvorPodlaIDDlznikaResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SPISY_UPRAV_POLIA">
+      <wsdl:input message="tns:MIS_Registratura_WS_SPISY_UPRAV_POLIA" />
+      <wsdl:output message="tns:MIS_Registratura_WS_SPISY_UPRAV_POLIAResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Spisy_uprav_poslinapracovisko">
+      <wsdl:input message="tns:MIS_Registratura_WS_Spisy_uprav_poslinapracovisko" />
+      <wsdl:output message="tns:MIS_Registratura_WS_Spisy_uprav_poslinapracoviskoResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Spisy_uprav_registraturnyplan">
+      <wsdl:input message="tns:MIS_Registratura_WS_Spisy_uprav_registraturnyplan" />
+      <wsdl:output message="tns:MIS_Registratura_WS_Spisy_uprav_registraturnyplanResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Spisy_uprav_statusvysledok">
+      <wsdl:input message="tns:MIS_Registratura_WS_Spisy_uprav_statusvysledok" />
+      <wsdl:output message="tns:MIS_Registratura_WS_Spisy_uprav_statusvysledokResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Spisy_vytvor">
+      <wsdl:input message="tns:MIS_Registratura_WS_Spisy_vytvor" />
+      <wsdl:output message="tns:MIS_Registratura_WS_Spisy_vytvorResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SposobVybavenia_dajzoznam">
+      <wsdl:input message="tns:MIS_Registratura_WS_SposobVybavenia_dajzoznam" />
+      <wsdl:output message="tns:MIS_Registratura_WS_SposobVybavenia_dajzoznamResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SposobyOdoslania_dajzoznam">
+      <wsdl:input message="tns:MIS_Registratura_WS_SposobyOdoslania_dajzoznam" />
+      <wsdl:output message="tns:MIS_Registratura_WS_SposobyOdoslania_dajzoznamResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="StatusySpisov_dajzoznam">
+      <wsdl:input message="tns:MIS_Registratura_WS_StatusySpisov_dajzoznam" />
+      <wsdl:output message="tns:MIS_Registratura_WS_StatusySpisov_dajzoznamResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="TypyRZ_dajzoznam">
+      <wsdl:input message="tns:MIS_Registratura_WS_TypyRZ_dajzoznam" />
+      <wsdl:output message="tns:MIS_Registratura_WS_TypyRZ_dajzoznamResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="VysledkySpisov_dajzoznam">
+      <wsdl:input message="tns:MIS_Registratura_WS_VysledkySpisov_dajzoznam" />
+      <wsdl:output message="tns:MIS_Registratura_WS_VysledkySpisov_dajzoznamResponse" />
+      <wsdl:fault name="MIS_Registratura_WSFault" message="tns:FaultDetailMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="MIS_Registratura_WSObj" type="tns:MIS_Registratura_WSObj">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="DruhyPriloh_dajzoznam">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="DruhyRZDosle_dajzoznam">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="DruhyRZOdoslane_dajzoznam">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="KONTAKTY_VYTVOR">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="OdosielaneFormulareUPVS_dajzoznam">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="PrevzatiaDorucenky_dajzoznam">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="RegistraturnyPlan_dajzoznam">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="RZ_dajhodnoty_CK">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="RZ_kopia_na_vedomie">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_dokumenty">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_nastavodoslanyformularUPVS">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_nastavspis">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_polia">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_poslinapracovisko">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_prilohy">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="RZ_uprav_vybav">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="RZ_vytvor">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Spisy_SK_VytvorPodlaIDDlznika">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="SPISY_UPRAV_POLIA">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Spisy_uprav_poslinapracovisko">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Spisy_uprav_registraturnyplan">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Spisy_uprav_statusvysledok">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="Spisy_vytvor">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="SposobVybavenia_dajzoznam">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="SposobyOdoslania_dajzoznam">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="StatusySpisov_dajzoznam">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="TypyRZ_dajzoznam">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+    <wsdl:operation name="VysledkySpisov_dajzoznam">
+      <soap:operation soapAction="" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+      <wsdl:fault name="MIS_Registratura_WSFault">
+        <soap:fault use="literal" name="MIS_Registratura_WSFault" namespace="" />
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="MIS_Registratura_WSService">
+    <wsdl:port name="MIS_Registratura_WSObj" binding="tns:MIS_Registratura_WSObj">
+      <wsdl:documentation />
+      <soap:address location="http://SKMISSOAP2TEST.SKDOMAIN.SK:8081/wsa/MIS" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

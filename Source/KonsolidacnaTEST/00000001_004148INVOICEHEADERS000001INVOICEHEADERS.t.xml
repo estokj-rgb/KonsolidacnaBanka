@@ -1,0 +1,1296 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RecoData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <enteredImageSize>
+    <Size>
+      <Width>219.71</Width>
+      <Height>282.5327</Height>
+      <Decimals>2</Decimals>
+      <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+    </Size>
+  </enteredImageSize>
+  <Items>
+    <RecoItem>
+      <HandPrintFieldBoxesType>FMT_SimpleText</HandPrintFieldBoxesType>
+      <HandPrintBoxesCount>1</HandPrintBoxesCount>
+      <HandPrintWritingStyle>WS_Default</HandPrintWritingStyle>
+      <Language>English</Language>
+      <DateTimeSeparators>.: ,;</DateTimeSeparators>
+      <DateTimeFormat>d.M.y</DateTimeFormat>
+      <RemoveSpaces>false</RemoveSpaces>
+      <ConvertToOneLine>false</ConvertToOneLine>
+      <Case>LowerUpper</Case>
+      <Font>Machineprint</Font>
+      <Alphabet />
+      <YYtoYYYYtransformValue>75</YYtoYYYYtransformValue>
+      <ReferenceZone>
+        <Location>
+          <X>0</X>
+          <Y>0</Y>
+        </Location>
+        <Size>
+          <Width>0</Width>
+          <Height>0</Height>
+        </Size>
+        <X>0</X>
+        <Y>0</Y>
+        <Width>0</Width>
+        <Height>0</Height>
+      </ReferenceZone>
+      <IsReferenceZone>false</IsReferenceZone>
+      <RegisteredZone>
+        <Location>
+          <X>0</X>
+          <Y>0</Y>
+        </Location>
+        <Size>
+          <Width>0</Width>
+          <Height>0</Height>
+        </Size>
+        <X>0</X>
+        <Y>0</Y>
+        <Width>0</Width>
+        <Height>0</Height>
+      </RegisteredZone>
+      <SearchText />
+      <ForbiddenTextPhrases />
+      <InternalName />
+      <DocumentIDType>IDZoneAndReferenceMark</DocumentIDType>
+      <TextPhraseRegExExtendedProperties>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedProperties>
+      <TextPhraseRegExExtendedPropertiesSecond>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedPropertiesSecond>
+      <RemoveSpacesForCloseWordsInRegEx>false</RemoveSpacesForCloseWordsInRegEx>
+      <ColumnsDefinition />
+      <PreddefinedField>false</PreddefinedField>
+      <IsSpecialField>false</IsSpecialField>
+      <TableType>Dynamic</TableType>
+      <InternalFieldType>None</InternalFieldType>
+      <CheckMarkCombinationValue />
+      <CheckMarkCombinationCorrectedValue />
+      <CheckMarkCombinationEmptyValue />
+      <CheckmarkIsCorrectionEnabled>false</CheckmarkIsCorrectionEnabled>
+      <FieldPageLocation>First</FieldPageLocation>
+      <FieldPageLocationAppendChar>,</FieldPageLocationAppendChar>
+      <CheckMarkType>Empty</CheckMarkType>
+      <CodePage>Null</CodePage>
+      <BarcodeTypes>Autodetect</BarcodeTypes>
+      <BarcodeOrientation>Autodetect</BarcodeOrientation>
+      <MinRatioToTextHeight>-1</MinRatioToTextHeight>
+      <ContainsBinaryData>false</ContainsBinaryData>
+      <EnableAdvancedExtractionMode>true</EnableAdvancedExtractionMode>
+      <HasChecksum>false</HasChecksum>
+      <IsCode39WithoutAsterisk>false</IsCode39WithoutAsterisk>
+      <SupplementTypes>Autodetect</SupplementTypes>
+      <AddressCountryTypes>None</AddressCountryTypes>
+      <FieldType>Text</FieldType>
+      <FormatString />
+      <Dictionary />
+      <UnrecognizedCharacter>0</UnrecognizedCharacter>
+      <CharConfidenceEnum>Standard</CharConfidenceEnum>
+      <CustomActionCSharp />
+      <CustomActionCSharpExternals />
+      <FieldId>14b0539b-f6d5-4c28-b2dc-8ae46e4aa8ce</FieldId>
+      <ValueLocation>LeftTop</ValueLocation>
+      <SearchAlternatives>false</SearchAlternatives>
+      <SearchOrderForReferenceMarks />
+      <Name>PurchaseOrderNo</Name>
+      <Zone>
+        <Location>
+          <X>0</X>
+          <Y>0</Y>
+        </Location>
+        <Size>
+          <Width>0</Width>
+          <Height>0</Height>
+        </Size>
+        <X>0</X>
+        <Y>0</Y>
+        <Width>0</Width>
+        <Height>0</Height>
+      </Zone>
+      <DisplayZone>
+        <Rectangle>
+          <X>0</X>
+          <Y>0</Y>
+          <Width>0</Width>
+          <Height>0</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayZone>
+      <DisplayRegisteredZone>
+        <Rectangle>
+          <X>0</X>
+          <Y>0</Y>
+          <Width>0</Width>
+          <Height>0</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayRegisteredZone>
+      <EnteredCornerMaxSize>
+        <Size>
+          <Value>7</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMaxSize>
+      <EnteredCornerMinSize>
+        <Size>
+          <Value>5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMinSize>
+      <EnteredLCornerLineWidth>
+        <Size>
+          <Value>0.5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredLCornerLineWidth>
+      <ReferenceZoneType>TextPhrase</ReferenceZoneType>
+      <LCornerLineWidthMM10>5</LCornerLineWidthMM10>
+      <CornerMinSizeMM10>50</CornerMinSizeMM10>
+      <CornerMaxSizeMM10>70</CornerMaxSizeMM10>
+      <MaxTextPhraseErrors>0.25</MaxTextPhraseErrors>
+      <MaxForbiddenTextPhraseErrors>0.1</MaxForbiddenTextPhraseErrors>
+      <TextPhraseBestResult>Best</TextPhraseBestResult>
+      <ColorFilterName />
+      <ZoneLocation>Absolute</ZoneLocation>
+      <ZoneRelativeTo />
+      <ZoneRelativeToFieldId />
+      <ZoneRelativeTo1 />
+      <ZoneRelativeToFieldId1 />
+      <ZoneRelativeTo2 />
+      <ZoneRelativeToFieldId2 />
+      <UsedResultDataFromReferenceZone>FULLTEXT</UsedResultDataFromReferenceZone>
+      <UsedResultDataFromReferenceZoneId />
+      <ResultTransformationConfig>
+        <MergeFieldsType>None</MergeFieldsType>
+        <CombinationWord />
+        <Items />
+      </ResultTransformationConfig>
+    </RecoItem>
+    <RecoItem>
+      <HandPrintFieldBoxesType>FMT_SimpleText</HandPrintFieldBoxesType>
+      <HandPrintBoxesCount>1</HandPrintBoxesCount>
+      <HandPrintWritingStyle>WS_Default</HandPrintWritingStyle>
+      <Language>English</Language>
+      <DateTimeSeparators>.: ,;</DateTimeSeparators>
+      <DateTimeFormat>d.M.y</DateTimeFormat>
+      <RemoveSpaces>false</RemoveSpaces>
+      <ConvertToOneLine>false</ConvertToOneLine>
+      <Case>LowerUpper</Case>
+      <Font>Machineprint</Font>
+      <Alphabet />
+      <YYtoYYYYtransformValue>75</YYtoYYYYtransformValue>
+      <ReferenceZone>
+        <Location>
+          <X>643</X>
+          <Y>179</Y>
+        </Location>
+        <Size>
+          <Width>144</Width>
+          <Height>25</Height>
+        </Size>
+        <X>643</X>
+        <Y>179</Y>
+        <Width>144</Width>
+        <Height>25</Height>
+      </ReferenceZone>
+      <IsReferenceZone>false</IsReferenceZone>
+      <RegisteredZone>
+        <Location>
+          <X>0</X>
+          <Y>0</Y>
+        </Location>
+        <Size>
+          <Width>0</Width>
+          <Height>0</Height>
+        </Size>
+        <X>0</X>
+        <Y>0</Y>
+        <Width>0</Width>
+        <Height>0</Height>
+      </RegisteredZone>
+      <SearchText />
+      <ForbiddenTextPhrases />
+      <InternalName />
+      <DocumentIDType>IDZoneAndReferenceMark</DocumentIDType>
+      <TextPhraseRegExExtendedProperties>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedProperties>
+      <TextPhraseRegExExtendedPropertiesSecond>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedPropertiesSecond>
+      <RemoveSpacesForCloseWordsInRegEx>false</RemoveSpacesForCloseWordsInRegEx>
+      <ColumnsDefinition />
+      <PreddefinedField>false</PreddefinedField>
+      <IsSpecialField>false</IsSpecialField>
+      <TableType>Dynamic</TableType>
+      <InternalFieldType>None</InternalFieldType>
+      <CheckMarkCombinationValue />
+      <CheckMarkCombinationCorrectedValue />
+      <CheckMarkCombinationEmptyValue />
+      <CheckmarkIsCorrectionEnabled>false</CheckmarkIsCorrectionEnabled>
+      <FieldPageLocation>First</FieldPageLocation>
+      <FieldPageLocationAppendChar>,</FieldPageLocationAppendChar>
+      <CheckMarkType>Empty</CheckMarkType>
+      <CodePage>Null</CodePage>
+      <BarcodeTypes>Autodetect</BarcodeTypes>
+      <BarcodeOrientation>Autodetect</BarcodeOrientation>
+      <MinRatioToTextHeight>-1</MinRatioToTextHeight>
+      <ContainsBinaryData>false</ContainsBinaryData>
+      <EnableAdvancedExtractionMode>true</EnableAdvancedExtractionMode>
+      <HasChecksum>false</HasChecksum>
+      <IsCode39WithoutAsterisk>false</IsCode39WithoutAsterisk>
+      <SupplementTypes>Autodetect</SupplementTypes>
+      <AddressCountryTypes>None</AddressCountryTypes>
+      <FieldType>Text</FieldType>
+      <FormatString />
+      <Dictionary />
+      <UnrecognizedCharacter>0</UnrecognizedCharacter>
+      <CharConfidenceEnum>Standard</CharConfidenceEnum>
+      <CustomActionCSharp />
+      <CustomActionCSharpExternals />
+      <FieldId>c892bc74-8928-4ff1-8c51-9bce9a7f761d</FieldId>
+      <ValueLocation>LeftTop</ValueLocation>
+      <SearchAlternatives>false</SearchAlternatives>
+      <SearchOrderForReferenceMarks />
+      <Name>RecICO</Name>
+      <Zone>
+        <Location>
+          <X>643</X>
+          <Y>179</Y>
+        </Location>
+        <Size>
+          <Width>144</Width>
+          <Height>25</Height>
+        </Size>
+        <X>643</X>
+        <Y>179</Y>
+        <Width>144</Width>
+        <Height>25</Height>
+      </Zone>
+      <DisplayZone>
+        <Rectangle>
+          <X>64.3</X>
+          <Y>17.9</Y>
+          <Width>14.4</Width>
+          <Height>2.5</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayZone>
+      <DisplayRegisteredZone>
+        <Rectangle>
+          <X>0</X>
+          <Y>0</Y>
+          <Width>0</Width>
+          <Height>0</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayRegisteredZone>
+      <EnteredCornerMaxSize>
+        <Size>
+          <Value>7</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMaxSize>
+      <EnteredCornerMinSize>
+        <Size>
+          <Value>5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMinSize>
+      <EnteredLCornerLineWidth>
+        <Size>
+          <Value>0.5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredLCornerLineWidth>
+      <ReferenceZoneType>TextPhrase</ReferenceZoneType>
+      <LCornerLineWidthMM10>5</LCornerLineWidthMM10>
+      <CornerMinSizeMM10>50</CornerMinSizeMM10>
+      <CornerMaxSizeMM10>70</CornerMaxSizeMM10>
+      <MaxTextPhraseErrors>0.25</MaxTextPhraseErrors>
+      <MaxForbiddenTextPhraseErrors>0.1</MaxForbiddenTextPhraseErrors>
+      <TextPhraseBestResult>Best</TextPhraseBestResult>
+      <ColorFilterName />
+      <ZoneLocation>Absolute</ZoneLocation>
+      <ZoneRelativeTo />
+      <ZoneRelativeToFieldId />
+      <ZoneRelativeTo1 />
+      <ZoneRelativeToFieldId1 />
+      <ZoneRelativeTo2 />
+      <ZoneRelativeToFieldId2 />
+      <UsedResultDataFromReferenceZone>FULLTEXT</UsedResultDataFromReferenceZone>
+      <UsedResultDataFromReferenceZoneId />
+      <ResultTransformationConfig>
+        <MergeFieldsType>None</MergeFieldsType>
+        <CombinationWord />
+        <Items />
+      </ResultTransformationConfig>
+    </RecoItem>
+    <RecoItem>
+      <HandPrintFieldBoxesType>FMT_SimpleText</HandPrintFieldBoxesType>
+      <HandPrintBoxesCount>1</HandPrintBoxesCount>
+      <HandPrintWritingStyle>WS_Default</HandPrintWritingStyle>
+      <Language>English</Language>
+      <DateTimeSeparators>.: ,;</DateTimeSeparators>
+      <DateTimeFormat>d.M.y</DateTimeFormat>
+      <RemoveSpaces>false</RemoveSpaces>
+      <ConvertToOneLine>false</ConvertToOneLine>
+      <Case>LowerUpper</Case>
+      <Font>Machineprint</Font>
+      <Alphabet />
+      <YYtoYYYYtransformValue>75</YYtoYYYYtransformValue>
+      <ReferenceZone>
+        <Location>
+          <X>1468</X>
+          <Y>179</Y>
+        </Location>
+        <Size>
+          <Width>80</Width>
+          <Height>25</Height>
+        </Size>
+        <X>1468</X>
+        <Y>179</Y>
+        <Width>80</Width>
+        <Height>25</Height>
+      </ReferenceZone>
+      <IsReferenceZone>false</IsReferenceZone>
+      <RegisteredZone>
+        <Location>
+          <X>0</X>
+          <Y>0</Y>
+        </Location>
+        <Size>
+          <Width>0</Width>
+          <Height>0</Height>
+        </Size>
+        <X>0</X>
+        <Y>0</Y>
+        <Width>0</Width>
+        <Height>0</Height>
+      </RegisteredZone>
+      <SearchText />
+      <ForbiddenTextPhrases />
+      <InternalName />
+      <DocumentIDType>IDZoneAndReferenceMark</DocumentIDType>
+      <TextPhraseRegExExtendedProperties>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedProperties>
+      <TextPhraseRegExExtendedPropertiesSecond>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedPropertiesSecond>
+      <RemoveSpacesForCloseWordsInRegEx>false</RemoveSpacesForCloseWordsInRegEx>
+      <ColumnsDefinition />
+      <PreddefinedField>false</PreddefinedField>
+      <IsSpecialField>false</IsSpecialField>
+      <TableType>Dynamic</TableType>
+      <InternalFieldType>None</InternalFieldType>
+      <CheckMarkCombinationValue />
+      <CheckMarkCombinationCorrectedValue />
+      <CheckMarkCombinationEmptyValue />
+      <CheckmarkIsCorrectionEnabled>false</CheckmarkIsCorrectionEnabled>
+      <FieldPageLocation>First</FieldPageLocation>
+      <FieldPageLocationAppendChar>,</FieldPageLocationAppendChar>
+      <CheckMarkType>Empty</CheckMarkType>
+      <CodePage>Null</CodePage>
+      <BarcodeTypes>Autodetect</BarcodeTypes>
+      <BarcodeOrientation>Autodetect</BarcodeOrientation>
+      <MinRatioToTextHeight>-1</MinRatioToTextHeight>
+      <ContainsBinaryData>false</ContainsBinaryData>
+      <EnableAdvancedExtractionMode>true</EnableAdvancedExtractionMode>
+      <HasChecksum>false</HasChecksum>
+      <IsCode39WithoutAsterisk>false</IsCode39WithoutAsterisk>
+      <SupplementTypes>Autodetect</SupplementTypes>
+      <AddressCountryTypes>None</AddressCountryTypes>
+      <FieldType>Text</FieldType>
+      <FormatString />
+      <Dictionary />
+      <UnrecognizedCharacter>0</UnrecognizedCharacter>
+      <CharConfidenceEnum>Standard</CharConfidenceEnum>
+      <CustomActionCSharp />
+      <CustomActionCSharpExternals />
+      <FieldId>daed1700-366d-446b-bbd8-e7cb390ef81a</FieldId>
+      <ValueLocation>LeftTop</ValueLocation>
+      <SearchAlternatives>false</SearchAlternatives>
+      <SearchOrderForReferenceMarks />
+      <Name>RecDIC</Name>
+      <Zone>
+        <Location>
+          <X>1468</X>
+          <Y>179</Y>
+        </Location>
+        <Size>
+          <Width>80</Width>
+          <Height>25</Height>
+        </Size>
+        <X>1468</X>
+        <Y>179</Y>
+        <Width>80</Width>
+        <Height>25</Height>
+      </Zone>
+      <DisplayZone>
+        <Rectangle>
+          <X>146.8</X>
+          <Y>17.9</Y>
+          <Width>8</Width>
+          <Height>2.5</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayZone>
+      <DisplayRegisteredZone>
+        <Rectangle>
+          <X>0</X>
+          <Y>0</Y>
+          <Width>0</Width>
+          <Height>0</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayRegisteredZone>
+      <EnteredCornerMaxSize>
+        <Size>
+          <Value>7</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMaxSize>
+      <EnteredCornerMinSize>
+        <Size>
+          <Value>5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMinSize>
+      <EnteredLCornerLineWidth>
+        <Size>
+          <Value>0.5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredLCornerLineWidth>
+      <ReferenceZoneType>TextPhrase</ReferenceZoneType>
+      <LCornerLineWidthMM10>5</LCornerLineWidthMM10>
+      <CornerMinSizeMM10>50</CornerMinSizeMM10>
+      <CornerMaxSizeMM10>70</CornerMaxSizeMM10>
+      <MaxTextPhraseErrors>0.25</MaxTextPhraseErrors>
+      <MaxForbiddenTextPhraseErrors>0.1</MaxForbiddenTextPhraseErrors>
+      <TextPhraseBestResult>Best</TextPhraseBestResult>
+      <ColorFilterName />
+      <ZoneLocation>Absolute</ZoneLocation>
+      <ZoneRelativeTo />
+      <ZoneRelativeToFieldId />
+      <ZoneRelativeTo1 />
+      <ZoneRelativeToFieldId1 />
+      <ZoneRelativeTo2 />
+      <ZoneRelativeToFieldId2 />
+      <UsedResultDataFromReferenceZone>FULLTEXT</UsedResultDataFromReferenceZone>
+      <UsedResultDataFromReferenceZoneId />
+      <ResultTransformationConfig>
+        <MergeFieldsType>None</MergeFieldsType>
+        <CombinationWord />
+        <Items />
+      </ResultTransformationConfig>
+    </RecoItem>
+    <RecoItem>
+      <HandPrintFieldBoxesType>FMT_SimpleText</HandPrintFieldBoxesType>
+      <HandPrintBoxesCount>1</HandPrintBoxesCount>
+      <HandPrintWritingStyle>WS_Default</HandPrintWritingStyle>
+      <Language>English</Language>
+      <DateTimeSeparators>.: ,;</DateTimeSeparators>
+      <DateTimeFormat>d.M.y</DateTimeFormat>
+      <RemoveSpaces>false</RemoveSpaces>
+      <ConvertToOneLine>false</ConvertToOneLine>
+      <Case>LowerUpper</Case>
+      <Font>Machineprint</Font>
+      <Alphabet />
+      <YYtoYYYYtransformValue>75</YYtoYYYYtransformValue>
+      <ReferenceZone>
+        <Location>
+          <X>428</X>
+          <Y>814</Y>
+        </Location>
+        <Size>
+          <Width>207</Width>
+          <Height>25</Height>
+        </Size>
+        <X>428</X>
+        <Y>814</Y>
+        <Width>207</Width>
+        <Height>25</Height>
+      </ReferenceZone>
+      <IsReferenceZone>false</IsReferenceZone>
+      <RegisteredZone>
+        <Location>
+          <X>0</X>
+          <Y>0</Y>
+        </Location>
+        <Size>
+          <Width>0</Width>
+          <Height>0</Height>
+        </Size>
+        <X>0</X>
+        <Y>0</Y>
+        <Width>0</Width>
+        <Height>0</Height>
+      </RegisteredZone>
+      <SearchText />
+      <ForbiddenTextPhrases />
+      <InternalName />
+      <DocumentIDType>IDZoneAndReferenceMark</DocumentIDType>
+      <TextPhraseRegExExtendedProperties>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedProperties>
+      <TextPhraseRegExExtendedPropertiesSecond>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedPropertiesSecond>
+      <RemoveSpacesForCloseWordsInRegEx>false</RemoveSpacesForCloseWordsInRegEx>
+      <ColumnsDefinition />
+      <PreddefinedField>false</PreddefinedField>
+      <IsSpecialField>false</IsSpecialField>
+      <TableType>Dynamic</TableType>
+      <InternalFieldType>None</InternalFieldType>
+      <CheckMarkCombinationValue />
+      <CheckMarkCombinationCorrectedValue />
+      <CheckMarkCombinationEmptyValue />
+      <CheckmarkIsCorrectionEnabled>false</CheckmarkIsCorrectionEnabled>
+      <FieldPageLocation>First</FieldPageLocation>
+      <FieldPageLocationAppendChar>,</FieldPageLocationAppendChar>
+      <CheckMarkType>Empty</CheckMarkType>
+      <CodePage>Null</CodePage>
+      <BarcodeTypes>Autodetect</BarcodeTypes>
+      <BarcodeOrientation>Autodetect</BarcodeOrientation>
+      <MinRatioToTextHeight>-1</MinRatioToTextHeight>
+      <ContainsBinaryData>false</ContainsBinaryData>
+      <EnableAdvancedExtractionMode>true</EnableAdvancedExtractionMode>
+      <HasChecksum>false</HasChecksum>
+      <IsCode39WithoutAsterisk>false</IsCode39WithoutAsterisk>
+      <SupplementTypes>Autodetect</SupplementTypes>
+      <AddressCountryTypes>None</AddressCountryTypes>
+      <FieldType>Text</FieldType>
+      <FormatString />
+      <Dictionary />
+      <UnrecognizedCharacter>0</UnrecognizedCharacter>
+      <CharConfidenceEnum>Standard</CharConfidenceEnum>
+      <CustomActionCSharp />
+      <CustomActionCSharpExternals />
+      <FieldId>26e963e1-428b-47a5-a9bf-ec196acd8339</FieldId>
+      <ValueLocation>LeftTop</ValueLocation>
+      <SearchAlternatives>false</SearchAlternatives>
+      <SearchOrderForReferenceMarks />
+      <Name>VenVATID</Name>
+      <Zone>
+        <Location>
+          <X>428</X>
+          <Y>814</Y>
+        </Location>
+        <Size>
+          <Width>207</Width>
+          <Height>25</Height>
+        </Size>
+        <X>428</X>
+        <Y>814</Y>
+        <Width>207</Width>
+        <Height>25</Height>
+      </Zone>
+      <DisplayZone>
+        <Rectangle>
+          <X>42.8</X>
+          <Y>81.4</Y>
+          <Width>20.7</Width>
+          <Height>2.5</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayZone>
+      <DisplayRegisteredZone>
+        <Rectangle>
+          <X>0</X>
+          <Y>0</Y>
+          <Width>0</Width>
+          <Height>0</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayRegisteredZone>
+      <EnteredCornerMaxSize>
+        <Size>
+          <Value>7</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMaxSize>
+      <EnteredCornerMinSize>
+        <Size>
+          <Value>5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMinSize>
+      <EnteredLCornerLineWidth>
+        <Size>
+          <Value>0.5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredLCornerLineWidth>
+      <ReferenceZoneType>TextPhrase</ReferenceZoneType>
+      <LCornerLineWidthMM10>5</LCornerLineWidthMM10>
+      <CornerMinSizeMM10>50</CornerMinSizeMM10>
+      <CornerMaxSizeMM10>70</CornerMaxSizeMM10>
+      <MaxTextPhraseErrors>0.25</MaxTextPhraseErrors>
+      <MaxForbiddenTextPhraseErrors>0.1</MaxForbiddenTextPhraseErrors>
+      <TextPhraseBestResult>Best</TextPhraseBestResult>
+      <ColorFilterName />
+      <ZoneLocation>Absolute</ZoneLocation>
+      <ZoneRelativeTo />
+      <ZoneRelativeToFieldId />
+      <ZoneRelativeTo1 />
+      <ZoneRelativeToFieldId1 />
+      <ZoneRelativeTo2 />
+      <ZoneRelativeToFieldId2 />
+      <UsedResultDataFromReferenceZone>FULLTEXT</UsedResultDataFromReferenceZone>
+      <UsedResultDataFromReferenceZoneId />
+      <ResultTransformationConfig>
+        <MergeFieldsType>None</MergeFieldsType>
+        <CombinationWord />
+        <Items />
+      </ResultTransformationConfig>
+    </RecoItem>
+    <RecoItem>
+      <HandPrintFieldBoxesType>FMT_SimpleText</HandPrintFieldBoxesType>
+      <HandPrintBoxesCount>1</HandPrintBoxesCount>
+      <HandPrintWritingStyle>WS_Default</HandPrintWritingStyle>
+      <Language>English</Language>
+      <DateTimeSeparators>.: ,;</DateTimeSeparators>
+      <DateTimeFormat>d.M.y</DateTimeFormat>
+      <RemoveSpaces>false</RemoveSpaces>
+      <ConvertToOneLine>false</ConvertToOneLine>
+      <Case>LowerUpper</Case>
+      <Font>Machineprint</Font>
+      <Alphabet />
+      <YYtoYYYYtransformValue>75</YYtoYYYYtransformValue>
+      <ReferenceZone>
+        <Location>
+          <X>1085</X>
+          <Y>654</Y>
+        </Location>
+        <Size>
+          <Width>206</Width>
+          <Height>25</Height>
+        </Size>
+        <X>1085</X>
+        <Y>654</Y>
+        <Width>206</Width>
+        <Height>25</Height>
+      </ReferenceZone>
+      <IsReferenceZone>false</IsReferenceZone>
+      <RegisteredZone>
+        <Location>
+          <X>0</X>
+          <Y>0</Y>
+        </Location>
+        <Size>
+          <Width>0</Width>
+          <Height>0</Height>
+        </Size>
+        <X>0</X>
+        <Y>0</Y>
+        <Width>0</Width>
+        <Height>0</Height>
+      </RegisteredZone>
+      <SearchText />
+      <ForbiddenTextPhrases />
+      <InternalName />
+      <DocumentIDType>IDZoneAndReferenceMark</DocumentIDType>
+      <TextPhraseRegExExtendedProperties>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedProperties>
+      <TextPhraseRegExExtendedPropertiesSecond>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedPropertiesSecond>
+      <RemoveSpacesForCloseWordsInRegEx>false</RemoveSpacesForCloseWordsInRegEx>
+      <ColumnsDefinition />
+      <PreddefinedField>false</PreddefinedField>
+      <IsSpecialField>false</IsSpecialField>
+      <TableType>Dynamic</TableType>
+      <InternalFieldType>None</InternalFieldType>
+      <CheckMarkCombinationValue />
+      <CheckMarkCombinationCorrectedValue />
+      <CheckMarkCombinationEmptyValue />
+      <CheckmarkIsCorrectionEnabled>false</CheckmarkIsCorrectionEnabled>
+      <FieldPageLocation>First</FieldPageLocation>
+      <FieldPageLocationAppendChar>,</FieldPageLocationAppendChar>
+      <CheckMarkType>Empty</CheckMarkType>
+      <CodePage>Null</CodePage>
+      <BarcodeTypes>Autodetect</BarcodeTypes>
+      <BarcodeOrientation>Autodetect</BarcodeOrientation>
+      <MinRatioToTextHeight>-1</MinRatioToTextHeight>
+      <ContainsBinaryData>false</ContainsBinaryData>
+      <EnableAdvancedExtractionMode>true</EnableAdvancedExtractionMode>
+      <HasChecksum>false</HasChecksum>
+      <IsCode39WithoutAsterisk>false</IsCode39WithoutAsterisk>
+      <SupplementTypes>Autodetect</SupplementTypes>
+      <AddressCountryTypes>None</AddressCountryTypes>
+      <FieldType>Text</FieldType>
+      <FormatString />
+      <Dictionary />
+      <UnrecognizedCharacter>0</UnrecognizedCharacter>
+      <CharConfidenceEnum>Standard</CharConfidenceEnum>
+      <CustomActionCSharp />
+      <CustomActionCSharpExternals />
+      <FieldId>f382c4d9-5df7-47f8-9c7f-63ba201ee796</FieldId>
+      <ValueLocation>LeftTop</ValueLocation>
+      <SearchAlternatives>false</SearchAlternatives>
+      <SearchOrderForReferenceMarks />
+      <Name>VenICO</Name>
+      <Zone>
+        <Location>
+          <X>1085</X>
+          <Y>654</Y>
+        </Location>
+        <Size>
+          <Width>206</Width>
+          <Height>25</Height>
+        </Size>
+        <X>1085</X>
+        <Y>654</Y>
+        <Width>206</Width>
+        <Height>25</Height>
+      </Zone>
+      <DisplayZone>
+        <Rectangle>
+          <X>108.5</X>
+          <Y>65.4</Y>
+          <Width>20.6</Width>
+          <Height>2.5</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayZone>
+      <DisplayRegisteredZone>
+        <Rectangle>
+          <X>0</X>
+          <Y>0</Y>
+          <Width>0</Width>
+          <Height>0</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayRegisteredZone>
+      <EnteredCornerMaxSize>
+        <Size>
+          <Value>7</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMaxSize>
+      <EnteredCornerMinSize>
+        <Size>
+          <Value>5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMinSize>
+      <EnteredLCornerLineWidth>
+        <Size>
+          <Value>0.5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredLCornerLineWidth>
+      <ReferenceZoneType>TextPhrase</ReferenceZoneType>
+      <LCornerLineWidthMM10>5</LCornerLineWidthMM10>
+      <CornerMinSizeMM10>50</CornerMinSizeMM10>
+      <CornerMaxSizeMM10>70</CornerMaxSizeMM10>
+      <MaxTextPhraseErrors>0.25</MaxTextPhraseErrors>
+      <MaxForbiddenTextPhraseErrors>0.1</MaxForbiddenTextPhraseErrors>
+      <TextPhraseBestResult>Best</TextPhraseBestResult>
+      <ColorFilterName />
+      <ZoneLocation>Absolute</ZoneLocation>
+      <ZoneRelativeTo />
+      <ZoneRelativeToFieldId />
+      <ZoneRelativeTo1 />
+      <ZoneRelativeToFieldId1 />
+      <ZoneRelativeTo2 />
+      <ZoneRelativeToFieldId2 />
+      <UsedResultDataFromReferenceZone>FULLTEXT</UsedResultDataFromReferenceZone>
+      <UsedResultDataFromReferenceZoneId />
+      <ResultTransformationConfig>
+        <MergeFieldsType>None</MergeFieldsType>
+        <CombinationWord />
+        <Items />
+      </ResultTransformationConfig>
+    </RecoItem>
+    <RecoItem>
+      <HandPrintFieldBoxesType>FMT_SimpleText</HandPrintFieldBoxesType>
+      <HandPrintBoxesCount>1</HandPrintBoxesCount>
+      <HandPrintWritingStyle>WS_Default</HandPrintWritingStyle>
+      <Language>English</Language>
+      <DateTimeSeparators>.: ,;</DateTimeSeparators>
+      <DateTimeFormat>d.M.y</DateTimeFormat>
+      <RemoveSpaces>false</RemoveSpaces>
+      <ConvertToOneLine>false</ConvertToOneLine>
+      <Case>LowerUpper</Case>
+      <Font>Machineprint</Font>
+      <Alphabet />
+      <YYtoYYYYtransformValue>75</YYtoYYYYtransformValue>
+      <ReferenceZone>
+        <Location>
+          <X>301</X>
+          <Y>782</Y>
+        </Location>
+        <Size>
+          <Width>122</Width>
+          <Height>25</Height>
+        </Size>
+        <X>301</X>
+        <Y>782</Y>
+        <Width>122</Width>
+        <Height>25</Height>
+      </ReferenceZone>
+      <IsReferenceZone>false</IsReferenceZone>
+      <RegisteredZone>
+        <Location>
+          <X>0</X>
+          <Y>0</Y>
+        </Location>
+        <Size>
+          <Width>0</Width>
+          <Height>0</Height>
+        </Size>
+        <X>0</X>
+        <Y>0</Y>
+        <Width>0</Width>
+        <Height>0</Height>
+      </RegisteredZone>
+      <SearchText />
+      <ForbiddenTextPhrases />
+      <InternalName />
+      <DocumentIDType>IDZoneAndReferenceMark</DocumentIDType>
+      <TextPhraseRegExExtendedProperties>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedProperties>
+      <TextPhraseRegExExtendedPropertiesSecond>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedPropertiesSecond>
+      <RemoveSpacesForCloseWordsInRegEx>false</RemoveSpacesForCloseWordsInRegEx>
+      <ColumnsDefinition />
+      <PreddefinedField>false</PreddefinedField>
+      <IsSpecialField>false</IsSpecialField>
+      <TableType>Dynamic</TableType>
+      <InternalFieldType>None</InternalFieldType>
+      <CheckMarkCombinationValue />
+      <CheckMarkCombinationCorrectedValue />
+      <CheckMarkCombinationEmptyValue />
+      <CheckmarkIsCorrectionEnabled>false</CheckmarkIsCorrectionEnabled>
+      <FieldPageLocation>First</FieldPageLocation>
+      <FieldPageLocationAppendChar>,</FieldPageLocationAppendChar>
+      <CheckMarkType>Empty</CheckMarkType>
+      <CodePage>Null</CodePage>
+      <BarcodeTypes>Autodetect</BarcodeTypes>
+      <BarcodeOrientation>Autodetect</BarcodeOrientation>
+      <MinRatioToTextHeight>-1</MinRatioToTextHeight>
+      <ContainsBinaryData>false</ContainsBinaryData>
+      <EnableAdvancedExtractionMode>true</EnableAdvancedExtractionMode>
+      <HasChecksum>false</HasChecksum>
+      <IsCode39WithoutAsterisk>false</IsCode39WithoutAsterisk>
+      <SupplementTypes>Autodetect</SupplementTypes>
+      <AddressCountryTypes>None</AddressCountryTypes>
+      <FieldType>Text</FieldType>
+      <FormatString />
+      <Dictionary />
+      <UnrecognizedCharacter>0</UnrecognizedCharacter>
+      <CharConfidenceEnum>Standard</CharConfidenceEnum>
+      <CustomActionCSharp />
+      <CustomActionCSharpExternals />
+      <FieldId>eddaaecb-0a50-4f80-bb32-b73e3347419a</FieldId>
+      <ValueLocation>LeftTop</ValueLocation>
+      <SearchAlternatives>false</SearchAlternatives>
+      <SearchOrderForReferenceMarks />
+      <Name>VenDIC</Name>
+      <Zone>
+        <Location>
+          <X>301</X>
+          <Y>782</Y>
+        </Location>
+        <Size>
+          <Width>122</Width>
+          <Height>25</Height>
+        </Size>
+        <X>301</X>
+        <Y>782</Y>
+        <Width>122</Width>
+        <Height>25</Height>
+      </Zone>
+      <DisplayZone>
+        <Rectangle>
+          <X>30.1</X>
+          <Y>78.2</Y>
+          <Width>12.2</Width>
+          <Height>2.5</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayZone>
+      <DisplayRegisteredZone>
+        <Rectangle>
+          <X>0</X>
+          <Y>0</Y>
+          <Width>0</Width>
+          <Height>0</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayRegisteredZone>
+      <EnteredCornerMaxSize>
+        <Size>
+          <Value>7</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMaxSize>
+      <EnteredCornerMinSize>
+        <Size>
+          <Value>5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMinSize>
+      <EnteredLCornerLineWidth>
+        <Size>
+          <Value>0.5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredLCornerLineWidth>
+      <ReferenceZoneType>TextPhrase</ReferenceZoneType>
+      <LCornerLineWidthMM10>5</LCornerLineWidthMM10>
+      <CornerMinSizeMM10>50</CornerMinSizeMM10>
+      <CornerMaxSizeMM10>70</CornerMaxSizeMM10>
+      <MaxTextPhraseErrors>0.25</MaxTextPhraseErrors>
+      <MaxForbiddenTextPhraseErrors>0.1</MaxForbiddenTextPhraseErrors>
+      <TextPhraseBestResult>Best</TextPhraseBestResult>
+      <ColorFilterName />
+      <ZoneLocation>Absolute</ZoneLocation>
+      <ZoneRelativeTo />
+      <ZoneRelativeToFieldId />
+      <ZoneRelativeTo1 />
+      <ZoneRelativeToFieldId1 />
+      <ZoneRelativeTo2 />
+      <ZoneRelativeToFieldId2 />
+      <UsedResultDataFromReferenceZone>FULLTEXT</UsedResultDataFromReferenceZone>
+      <UsedResultDataFromReferenceZoneId />
+      <ResultTransformationConfig>
+        <MergeFieldsType>None</MergeFieldsType>
+        <CombinationWord />
+        <Items />
+      </ResultTransformationConfig>
+    </RecoItem>
+    <RecoItem>
+      <HandPrintFieldBoxesType>FMT_SimpleText</HandPrintFieldBoxesType>
+      <HandPrintBoxesCount>1</HandPrintBoxesCount>
+      <HandPrintWritingStyle>WS_Default</HandPrintWritingStyle>
+      <Language>English</Language>
+      <DateTimeSeparators>.: ,;</DateTimeSeparators>
+      <DateTimeFormat>d.M.y</DateTimeFormat>
+      <RemoveSpaces>false</RemoveSpaces>
+      <ConvertToOneLine>false</ConvertToOneLine>
+      <Case>LowerUpper</Case>
+      <Font>Machineprint</Font>
+      <Alphabet />
+      <YYtoYYYYtransformValue>75</YYtoYYYYtransformValue>
+      <ReferenceZone>
+        <Location>
+          <X>0</X>
+          <Y>0</Y>
+        </Location>
+        <Size>
+          <Width>0</Width>
+          <Height>0</Height>
+        </Size>
+        <X>0</X>
+        <Y>0</Y>
+        <Width>0</Width>
+        <Height>0</Height>
+      </ReferenceZone>
+      <IsReferenceZone>false</IsReferenceZone>
+      <RegisteredZone>
+        <Location>
+          <X>0</X>
+          <Y>0</Y>
+        </Location>
+        <Size>
+          <Width>0</Width>
+          <Height>0</Height>
+        </Size>
+        <X>0</X>
+        <Y>0</Y>
+        <Width>0</Width>
+        <Height>0</Height>
+      </RegisteredZone>
+      <SearchText />
+      <ForbiddenTextPhrases />
+      <InternalName />
+      <DocumentIDType>IDZoneAndReferenceMark</DocumentIDType>
+      <TextPhraseRegExExtendedProperties>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedProperties>
+      <TextPhraseRegExExtendedPropertiesSecond>
+        <MainFileName />
+        <StoredInFiles>false</StoredInFiles>
+        <LanguagesSubFolders />
+        <SearchText />
+        <ForbiddenTextPhrases />
+      </TextPhraseRegExExtendedPropertiesSecond>
+      <RemoveSpacesForCloseWordsInRegEx>false</RemoveSpacesForCloseWordsInRegEx>
+      <ColumnsDefinition />
+      <PreddefinedField>false</PreddefinedField>
+      <IsSpecialField>false</IsSpecialField>
+      <TableType>Dynamic</TableType>
+      <InternalFieldType>None</InternalFieldType>
+      <CheckMarkCombinationValue />
+      <CheckMarkCombinationCorrectedValue />
+      <CheckMarkCombinationEmptyValue />
+      <CheckmarkIsCorrectionEnabled>false</CheckmarkIsCorrectionEnabled>
+      <FieldPageLocation>First</FieldPageLocation>
+      <FieldPageLocationAppendChar>,</FieldPageLocationAppendChar>
+      <CheckMarkType>Empty</CheckMarkType>
+      <CodePage>Null</CodePage>
+      <BarcodeTypes>Autodetect</BarcodeTypes>
+      <BarcodeOrientation>Autodetect</BarcodeOrientation>
+      <MinRatioToTextHeight>-1</MinRatioToTextHeight>
+      <ContainsBinaryData>false</ContainsBinaryData>
+      <EnableAdvancedExtractionMode>true</EnableAdvancedExtractionMode>
+      <HasChecksum>false</HasChecksum>
+      <IsCode39WithoutAsterisk>false</IsCode39WithoutAsterisk>
+      <SupplementTypes>Autodetect</SupplementTypes>
+      <AddressCountryTypes>None</AddressCountryTypes>
+      <FieldType>Text</FieldType>
+      <FormatString />
+      <Dictionary />
+      <UnrecognizedCharacter>0</UnrecognizedCharacter>
+      <CharConfidenceEnum>Standard</CharConfidenceEnum>
+      <CustomActionCSharp />
+      <CustomActionCSharpExternals />
+      <FieldId>1757e784-de67-4b83-b723-4581d7dd1633</FieldId>
+      <ValueLocation>LeftTop</ValueLocation>
+      <SearchAlternatives>false</SearchAlternatives>
+      <SearchOrderForReferenceMarks />
+      <Name>IBAN</Name>
+      <Zone>
+        <Location>
+          <X>0</X>
+          <Y>0</Y>
+        </Location>
+        <Size>
+          <Width>0</Width>
+          <Height>0</Height>
+        </Size>
+        <X>0</X>
+        <Y>0</Y>
+        <Width>0</Width>
+        <Height>0</Height>
+      </Zone>
+      <DisplayZone>
+        <Rectangle>
+          <X>0</X>
+          <Y>0</Y>
+          <Width>0</Width>
+          <Height>0</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayZone>
+      <DisplayRegisteredZone>
+        <Rectangle>
+          <X>0</X>
+          <Y>0</Y>
+          <Width>0</Width>
+          <Height>0</Height>
+          <Decimals>2</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Rectangle>
+      </DisplayRegisteredZone>
+      <EnteredCornerMaxSize>
+        <Size>
+          <Value>7</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMaxSize>
+      <EnteredCornerMinSize>
+        <Size>
+          <Value>5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredCornerMinSize>
+      <EnteredLCornerLineWidth>
+        <Size>
+          <Value>0.5</Value>
+          <Height>0</Height>
+          <Decimals>3</Decimals>
+          <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+        </Size>
+      </EnteredLCornerLineWidth>
+      <ReferenceZoneType>TextPhrase</ReferenceZoneType>
+      <LCornerLineWidthMM10>5</LCornerLineWidthMM10>
+      <CornerMinSizeMM10>50</CornerMinSizeMM10>
+      <CornerMaxSizeMM10>70</CornerMaxSizeMM10>
+      <MaxTextPhraseErrors>0.25</MaxTextPhraseErrors>
+      <MaxForbiddenTextPhraseErrors>0.1</MaxForbiddenTextPhraseErrors>
+      <TextPhraseBestResult>Best</TextPhraseBestResult>
+      <ColorFilterName />
+      <ZoneLocation>Absolute</ZoneLocation>
+      <ZoneRelativeTo />
+      <ZoneRelativeToFieldId />
+      <ZoneRelativeTo1 />
+      <ZoneRelativeToFieldId1 />
+      <ZoneRelativeTo2 />
+      <ZoneRelativeToFieldId2 />
+      <UsedResultDataFromReferenceZone>FULLTEXT</UsedResultDataFromReferenceZone>
+      <UsedResultDataFromReferenceZoneId />
+      <ResultTransformationConfig>
+        <MergeFieldsType>None</MergeFieldsType>
+        <CombinationWord />
+        <Items />
+      </ResultTransformationConfig>
+    </RecoItem>
+  </Items>
+  <FilePath>00000001_004148INVOICEHEADERS000001INVOICEHEADERS.tif</FilePath>
+  <Name>00000001_004148INVOICEHEADERS000001INVOICEHEADERS</Name>
+  <ReferenceCorner>TopLeft</ReferenceCorner>
+  <AutoOrientation>false</AutoOrientation>
+  <DetectTables>true</DetectTables>
+  <Deskew>false</Deskew>
+  <AutoCrop>false</AutoCrop>
+  <Threshold>0</Threshold>
+  <TestFolder>c:\</TestFolder>
+  <ImageWidthInMM>219.71</ImageWidthInMM>
+  <ImageHeightInMM>282.5327</ImageHeightInMM>
+  <ReferenceMarksRegistered>true</ReferenceMarksRegistered>
+  <ColorFilterName />
+  <TemplateDictionariesPath />
+  <TemplateNamesForTesting>
+    <string>00000001_004148INVOICEHEADERS000001INVOICEHEADERS</string>
+  </TemplateNamesForTesting>
+  <ConvertImageSizeForMobileDevicesForTesting>None</ConvertImageSizeForMobileDevicesForTesting>
+  <ConvertToSizeForTesting>210</ConvertToSizeForTesting>
+  <IgnorePDFContent>false</IgnorePDFContent>
+  <Deskew3DForTesting>false</Deskew3DForTesting>
+  <TestColorFilterName />
+  <TemplateGuid>c3c3c488-04d6-4f96-b02f-45397d018e53</TemplateGuid>
+  <RemoveGarbageSize>2</RemoveGarbageSize>
+  <IsSeaparationTemplate>false</IsSeaparationTemplate>
+  <SkipNonInvoicePages>false</SkipNonInvoicePages>
+  <TemplatePublishedVersion>0</TemplatePublishedVersion>
+  <FreeTextForm>true</FreeTextForm>
+  <GenerateFulltextData>true</GenerateFulltextData>
+  <FulltextFastMode>false</FulltextFastMode>
+  <FulltextBalancedMode>false</FulltextBalancedMode>
+  <FulltextRecognizeBarcodes>false</FulltextRecognizeBarcodes>
+  <FulltextDetailedTextRecognition>false</FulltextDetailedTextRecognition>
+  <FulltextLanguages>Czech,English,German,Slovak</FulltextLanguages>
+  <ClassificationTemplate>false</ClassificationTemplate>
+  <FulltextDateEnglishFormat>US</FulltextDateEnglishFormat>
+  <ClassificationDefinition>
+    <TemplatesGuids />
+  </ClassificationDefinition>
+  <InvHeadRepConnStr />
+  <PDFTestDPI>300</PDFTestDPI>
+  <TemplateMatchingDataSerializedXmlStr>&lt;?xml version="1.0" encoding="utf-8"?&gt;&lt;TemplateMatchingResult xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;&lt;Template&gt;&lt;Name&gt;00000001_004148INVOICEHEADERS000001INVOICEHEADERS&lt;/Name&gt;&lt;Layout&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;18&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;74&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;129&lt;/X&gt;&lt;Y&gt;43&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;288&lt;/Width&gt;&lt;Height&gt;38&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;18&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;74&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;18&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;17&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;215&lt;/X&gt;&lt;Y&gt;138&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;435&lt;/X&gt;&lt;Y&gt;42&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;214&lt;/Width&gt;&lt;Height&gt;39&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;18&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;17&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;215&lt;/X&gt;&lt;Y&gt;138&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;17&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;16&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-153&lt;/X&gt;&lt;Y&gt;73&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;666&lt;/X&gt;&lt;Y&gt;42&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;219&lt;/Width&gt;&lt;Height&gt;38&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;17&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;16&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-153&lt;/X&gt;&lt;Y&gt;73&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;16&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;82&lt;/X&gt;&lt;Y&gt;64&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;901&lt;/X&gt;&lt;Y&gt;41&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;277&lt;/Width&gt;&lt;Height&gt;48&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;16&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;82&lt;/X&gt;&lt;Y&gt;64&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;158&lt;/X&gt;&lt;Y&gt;-18&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;15&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-5&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1179&lt;/X&gt;&lt;Y&gt;135&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;114&lt;/Width&gt;&lt;Height&gt;28&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;158&lt;/X&gt;&lt;Y&gt;-18&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;15&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-5&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;15&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;104&lt;/X&gt;&lt;Y&gt;-12&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;124&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1308&lt;/X&gt;&lt;Y&gt;135&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;129&lt;/Width&gt;&lt;Height&gt;28&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;15&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;104&lt;/X&gt;&lt;Y&gt;-12&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;124&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;104&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;7&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;33&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1541&lt;/X&gt;&lt;Y&gt;147&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;76&lt;/Width&gt;&lt;Height&gt;20&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;104&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;7&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;33&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;7&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;309&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;90&lt;/X&gt;&lt;Y&gt;722&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1624&lt;/X&gt;&lt;Y&gt;148&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;50&lt;/Width&gt;&lt;Height&gt;19&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;7&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;309&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;90&lt;/X&gt;&lt;Y&gt;722&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;309&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;188&lt;/X&gt;&lt;Y&gt;2960&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1983&lt;/X&gt;&lt;Y&gt;149&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;56&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;309&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;188&lt;/X&gt;&lt;Y&gt;2960&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;492&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;690&lt;/X&gt;&lt;Y&gt;65&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;8&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;60&lt;/X&gt;&lt;Y&gt;39&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;819&lt;/X&gt;&lt;Y&gt;154&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;106&lt;/Width&gt;&lt;Height&gt;19&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;492&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;690&lt;/X&gt;&lt;Y&gt;65&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;8&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;60&lt;/X&gt;&lt;Y&gt;39&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;8&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;804&lt;/X&gt;&lt;Y&gt;64&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;158&lt;/X&gt;&lt;Y&gt;18&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;152&lt;/X&gt;&lt;Y&gt;149&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;933&lt;/X&gt;&lt;Y&gt;153&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;88&lt;/Width&gt;&lt;Height&gt;19&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;8&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;804&lt;/X&gt;&lt;Y&gt;64&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;158&lt;/X&gt;&lt;Y&gt;18&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;152&lt;/X&gt;&lt;Y&gt;149&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;66&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;5&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-91&lt;/X&gt;&lt;Y&gt;45&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;129&lt;/X&gt;&lt;Y&gt;155&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;108&lt;/Width&gt;&lt;Height&gt;19&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;66&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;5&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-91&lt;/X&gt;&lt;Y&gt;45&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;5&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;113&lt;/X&gt;&lt;Y&gt;66&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;492&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;40&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;242&lt;/X&gt;&lt;Y&gt;155&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;85&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;5&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;113&lt;/X&gt;&lt;Y&gt;66&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;492&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;40&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;152&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-33&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;137&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;51&lt;/X&gt;&lt;Y&gt;80&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1508&lt;/X&gt;&lt;Y&gt;211&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;89&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;152&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-33&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;137&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;51&lt;/X&gt;&lt;Y&gt;80&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;137&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-37&lt;/X&gt;&lt;Y&gt;264&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1734&lt;/X&gt;&lt;Y&gt;211&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;94&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;137&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-37&lt;/X&gt;&lt;Y&gt;264&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;322&lt;/X&gt;&lt;Y&gt;-7&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-60&lt;/X&gt;&lt;Y&gt;39&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;255&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-22&lt;/X&gt;&lt;Y&gt;79&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;759&lt;/X&gt;&lt;Y&gt;212&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;170&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;322&lt;/X&gt;&lt;Y&gt;-7&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-60&lt;/X&gt;&lt;Y&gt;39&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;255&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-22&lt;/X&gt;&lt;Y&gt;79&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;255&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;5&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;152&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;403&lt;/X&gt;&lt;Y&gt;76&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1184&lt;/X&gt;&lt;Y&gt;212&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;172&lt;/Width&gt;&lt;Height&gt;33&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;255&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;5&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;152&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;403&lt;/X&gt;&lt;Y&gt;76&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;91&lt;/X&gt;&lt;Y&gt;40&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;322&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;84&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;220&lt;/X&gt;&lt;Y&gt;219&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;217&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;91&lt;/X&gt;&lt;Y&gt;40&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;322&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;84&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;7&lt;/X&gt;&lt;Y&gt;77&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;24&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;136&lt;/X&gt;&lt;Y&gt;256&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;79&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;7&lt;/X&gt;&lt;Y&gt;77&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;24&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;24&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;19&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;107&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;239&lt;/X&gt;&lt;Y&gt;256&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;198&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;24&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;19&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;107&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;241&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;3&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;135&lt;/X&gt;&lt;Y&gt;294&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;99&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;241&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;3&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;241&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;346&lt;/X&gt;&lt;Y&gt;204&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;343&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;475&lt;/X&gt;&lt;Y&gt;293&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;97&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;241&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;346&lt;/X&gt;&lt;Y&gt;204&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;343&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;79&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-100&lt;/X&gt;&lt;Y&gt;110&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;781&lt;/X&gt;&lt;Y&gt;321&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;597&lt;/Width&gt;&lt;Height&gt;41&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;79&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-100&lt;/X&gt;&lt;Y&gt;110&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-51&lt;/X&gt;&lt;Y&gt;80&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;576&lt;/X&gt;&lt;Y&gt;112&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1457&lt;/X&gt;&lt;Y&gt;321&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;95&lt;/Width&gt;&lt;Height&gt;39&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-51&lt;/X&gt;&lt;Y&gt;80&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;576&lt;/X&gt;&lt;Y&gt;112&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-3&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;3&lt;/X&gt;&lt;Y&gt;24&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;132&lt;/X&gt;&lt;Y&gt;367&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;520&lt;/Width&gt;&lt;Height&gt;26&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-3&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;3&lt;/X&gt;&lt;Y&gt;24&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-3&lt;/X&gt;&lt;Y&gt;24&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-6&lt;/X&gt;&lt;Y&gt;42&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;129&lt;/X&gt;&lt;Y&gt;417&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;91&lt;/Width&gt;&lt;Height&gt;20&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-3&lt;/X&gt;&lt;Y&gt;24&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-6&lt;/X&gt;&lt;Y&gt;42&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;200&lt;/X&gt;&lt;Y&gt;-5&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;100&lt;/X&gt;&lt;Y&gt;112&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;45&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;881&lt;/X&gt;&lt;Y&gt;474&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;147&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;200&lt;/X&gt;&lt;Y&gt;-5&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;100&lt;/X&gt;&lt;Y&gt;112&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;45&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;277&lt;/X&gt;&lt;Y&gt;111&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;29&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;176&lt;/X&gt;&lt;Y&gt;46&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1058&lt;/X&gt;&lt;Y&gt;473&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;144&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;277&lt;/X&gt;&lt;Y&gt;111&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;29&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;176&lt;/X&gt;&lt;Y&gt;46&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;29&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;450&lt;/X&gt;&lt;Y&gt;110&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-52&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1231&lt;/X&gt;&lt;Y&gt;472&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;322&lt;/Width&gt;&lt;Height&gt;31&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;29&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;450&lt;/X&gt;&lt;Y&gt;110&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-52&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;693&lt;/X&gt;&lt;Y&gt;-44&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;37&lt;/X&gt;&lt;Y&gt;264&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-33&lt;/X&gt;&lt;Y&gt;475&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1771&lt;/X&gt;&lt;Y&gt;505&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;82&lt;/Width&gt;&lt;Height&gt;54&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;693&lt;/X&gt;&lt;Y&gt;-44&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;37&lt;/X&gt;&lt;Y&gt;264&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-33&lt;/X&gt;&lt;Y&gt;475&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;366&lt;/X&gt;&lt;Y&gt;-6&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;45&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;693&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;882&lt;/X&gt;&lt;Y&gt;549&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;196&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;366&lt;/X&gt;&lt;Y&gt;-6&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;45&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;693&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;669&lt;/X&gt;&lt;Y&gt;-6&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;882&lt;/X&gt;&lt;Y&gt;586&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;94&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;669&lt;/X&gt;&lt;Y&gt;-6&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;217&lt;/X&gt;&lt;Y&gt;-6&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;131&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-250&lt;/X&gt;&lt;Y&gt;119&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;882&lt;/X&gt;&lt;Y&gt;623&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;270&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;217&lt;/X&gt;&lt;Y&gt;-6&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;131&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-250&lt;/X&gt;&lt;Y&gt;119&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;131&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;402&lt;/X&gt;&lt;Y&gt;119&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;151&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1283&lt;/X&gt;&lt;Y&gt;623&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;242&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;131&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;402&lt;/X&gt;&lt;Y&gt;119&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;151&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;6&lt;/X&gt;&lt;Y&gt;43&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;25&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;135&lt;/X&gt;&lt;Y&gt;480&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;118&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;6&lt;/X&gt;&lt;Y&gt;43&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;25&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;25&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;146&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;25&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;144&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;278&lt;/X&gt;&lt;Y&gt;480&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;118&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;25&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;146&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;25&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;144&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;25&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;289&lt;/X&gt;&lt;Y&gt;86&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;200&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;287&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;421&lt;/X&gt;&lt;Y&gt;479&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;260&lt;/Width&gt;&lt;Height&gt;26&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;25&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;289&lt;/X&gt;&lt;Y&gt;86&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;200&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;287&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;25&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;134&lt;/X&gt;&lt;Y&gt;555&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;217&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;25&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;25&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;241&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;366&lt;/X&gt;&lt;Y&gt;6&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-90&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;376&lt;/X&gt;&lt;Y&gt;555&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;140&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;25&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;241&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;366&lt;/X&gt;&lt;Y&gt;6&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-90&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;669&lt;/X&gt;&lt;Y&gt;6&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;592&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;80&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;669&lt;/X&gt;&lt;Y&gt;6&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;115&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;6&lt;/X&gt;&lt;Y&gt;39&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;630&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;218&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;115&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;6&lt;/X&gt;&lt;Y&gt;39&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;115&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;332&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;217&lt;/X&gt;&lt;Y&gt;6&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;331&lt;/X&gt;&lt;Y&gt;81&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;466&lt;/X&gt;&lt;Y&gt;629&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;199&lt;/Width&gt;&lt;Height&gt;26&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;115&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;332&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;217&lt;/X&gt;&lt;Y&gt;6&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;331&lt;/X&gt;&lt;Y&gt;81&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-6&lt;/X&gt;&lt;Y&gt;39&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;12&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-8&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;127&lt;/X&gt;&lt;Y&gt;694&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;162&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-6&lt;/X&gt;&lt;Y&gt;39&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;12&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-8&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;12&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;168&lt;/X&gt;&lt;Y&gt;40&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;166&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;301&lt;/X&gt;&lt;Y&gt;695&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;155&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;12&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;168&lt;/X&gt;&lt;Y&gt;40&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;166&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;8&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;28&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;7&lt;/X&gt;&lt;Y&gt;79&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;135&lt;/X&gt;&lt;Y&gt;737&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;145&lt;/Width&gt;&lt;Height&gt;34&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;8&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;28&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;7&lt;/X&gt;&lt;Y&gt;79&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;28&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;181&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;180&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;308&lt;/X&gt;&lt;Y&gt;736&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;545&lt;/Width&gt;&lt;Height&gt;31&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;28&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;181&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;180&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;250&lt;/X&gt;&lt;Y&gt;119&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;62&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1132&lt;/X&gt;&lt;Y&gt;772&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;120&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;250&lt;/X&gt;&lt;Y&gt;119&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;62&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-6&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1282&lt;/X&gt;&lt;Y&gt;772&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;243&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-6&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-7&lt;/X&gt;&lt;Y&gt;79&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;13&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-5&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;128&lt;/X&gt;&lt;Y&gt;850&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;98&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-7&lt;/X&gt;&lt;Y&gt;79&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;13&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-5&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;13&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;104&lt;/X&gt;&lt;Y&gt;80&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;13&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;6&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;239&lt;/X&gt;&lt;Y&gt;851&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;69&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;13&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;104&lt;/X&gt;&lt;Y&gt;80&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;13&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;6&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;13&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;186&lt;/X&gt;&lt;Y&gt;81&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;470&lt;/X&gt;&lt;Y&gt;-5&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;88&lt;/X&gt;&lt;Y&gt;6&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;321&lt;/X&gt;&lt;Y&gt;852&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;139&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;13&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;186&lt;/X&gt;&lt;Y&gt;81&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;470&lt;/X&gt;&lt;Y&gt;-5&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;88&lt;/X&gt;&lt;Y&gt;6&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;105&lt;/X&gt;&lt;Y&gt;6&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;568&lt;/X&gt;&lt;Y&gt;-3&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-123&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;233&lt;/X&gt;&lt;Y&gt;887&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;269&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;105&lt;/X&gt;&lt;Y&gt;6&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;568&lt;/X&gt;&lt;Y&gt;-3&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-123&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;5&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;925&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;90&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;5&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;123&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;788&lt;/X&gt;&lt;Y&gt;-3&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;223&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;356&lt;/X&gt;&lt;Y&gt;924&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;144&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;123&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;788&lt;/X&gt;&lt;Y&gt;-3&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;223&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;107&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;43&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;962&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;265&lt;/Width&gt;&lt;Height&gt;32&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;107&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;43&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;107&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;370&lt;/X&gt;&lt;Y&gt;190&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;399&lt;/X&gt;&lt;Y&gt;-4&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-225&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;505&lt;/X&gt;&lt;Y&gt;961&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;245&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;107&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;370&lt;/X&gt;&lt;Y&gt;190&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;399&lt;/X&gt;&lt;Y&gt;-4&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-225&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;470&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;48&lt;/X&gt;&lt;Y&gt;204&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-56&lt;/X&gt;&lt;Y&gt;270&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;930&lt;/X&gt;&lt;Y&gt;857&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;99&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;470&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;48&lt;/X&gt;&lt;Y&gt;204&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-56&lt;/X&gt;&lt;Y&gt;270&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;568&lt;/X&gt;&lt;Y&gt;3&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-62&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;325&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-79&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1070&lt;/X&gt;&lt;Y&gt;890&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;139&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;568&lt;/X&gt;&lt;Y&gt;3&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-62&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;325&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-79&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;325&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;653&lt;/X&gt;&lt;Y&gt;385&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;246&lt;/X&gt;&lt;Y&gt;14&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1534&lt;/X&gt;&lt;Y&gt;889&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;97&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;325&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;653&lt;/X&gt;&lt;Y&gt;385&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;246&lt;/X&gt;&lt;Y&gt;14&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;788&lt;/X&gt;&lt;Y&gt;3&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;156&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;24&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;139&lt;/X&gt;&lt;Y&gt;14&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1288&lt;/X&gt;&lt;Y&gt;927&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;98&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;788&lt;/X&gt;&lt;Y&gt;3&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;156&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;24&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;139&lt;/X&gt;&lt;Y&gt;14&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;24&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-124&lt;/X&gt;&lt;Y&gt;14&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;356&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1410&lt;/X&gt;&lt;Y&gt;927&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;176&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;24&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-124&lt;/X&gt;&lt;Y&gt;14&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;356&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;399&lt;/X&gt;&lt;Y&gt;4&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;95&lt;/X&gt;&lt;Y&gt;45&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1149&lt;/X&gt;&lt;Y&gt;965&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;138&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;399&lt;/X&gt;&lt;Y&gt;4&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;95&lt;/X&gt;&lt;Y&gt;45&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;14&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;255&lt;/X&gt;&lt;Y&gt;45&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1309&lt;/X&gt;&lt;Y&gt;965&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;77&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;14&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;255&lt;/X&gt;&lt;Y&gt;45&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;43&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;29&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;4&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;134&lt;/X&gt;&lt;Y&gt;1037&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;193&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;43&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;29&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;4&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;29&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;223&lt;/X&gt;&lt;Y&gt;43&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;202&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;226&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;356&lt;/X&gt;&lt;Y&gt;1037&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;172&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;29&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;223&lt;/X&gt;&lt;Y&gt;43&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;202&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;226&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;202&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;225&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;204&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-77&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;730&lt;/X&gt;&lt;Y&gt;1035&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;120&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;202&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;225&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;204&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-77&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;204&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-95&lt;/X&gt;&lt;Y&gt;46&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;28&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;68&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1054&lt;/X&gt;&lt;Y&gt;1035&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;223&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;204&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-95&lt;/X&gt;&lt;Y&gt;46&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;28&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;68&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;28&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;156&lt;/X&gt;&lt;Y&gt;45&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;330&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;98&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1305&lt;/X&gt;&lt;Y&gt;1034&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;169&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;28&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;156&lt;/X&gt;&lt;Y&gt;45&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;330&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;98&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;330&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;33&lt;/X&gt;&lt;Y&gt;475&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-3&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1804&lt;/X&gt;&lt;Y&gt;1034&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;147&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;330&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;33&lt;/X&gt;&lt;Y&gt;475&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-3&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;741&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;3&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-41&lt;/X&gt;&lt;Y&gt;199&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1807&lt;/X&gt;&lt;Y&gt;1151&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;120&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;741&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;3&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-41&lt;/X&gt;&lt;Y&gt;199&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;359&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;77&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;98&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-2&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;807&lt;/X&gt;&lt;Y&gt;1152&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;81&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;359&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;77&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;98&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-2&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;201&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;2&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;320&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;100&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;809&lt;/X&gt;&lt;Y&gt;1189&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;78&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;201&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;2&lt;/X&gt;&lt;Y&gt;12&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;320&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;100&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;98&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-68&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;741&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;59&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;986&lt;/X&gt;&lt;Y&gt;1152&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;80&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;98&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-68&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;741&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;59&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-4&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;359&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;130&lt;/X&gt;&lt;Y&gt;1153&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;318&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-4&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;359&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;200&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-42&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;129&lt;/X&gt;&lt;Y&gt;1191&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;199&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;200&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-42&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;320&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;153&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-41&lt;/X&gt;&lt;Y&gt;163&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1207&lt;/X&gt;&lt;Y&gt;1189&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;120&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;320&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;153&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-41&lt;/X&gt;&lt;Y&gt;163&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;200&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;23&lt;/X&gt;&lt;Y&gt;200&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;201&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;357&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;528&lt;/X&gt;&lt;Y&gt;1191&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;80&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;200&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;23&lt;/X&gt;&lt;Y&gt;200&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;201&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;357&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;42&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;42&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;171&lt;/X&gt;&lt;Y&gt;1266&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;138&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;42&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;42&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;200&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;23&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;330&lt;/X&gt;&lt;Y&gt;1265&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;158&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;200&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;23&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-19&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;62&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;201&lt;/X&gt;&lt;Y&gt;274&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;509&lt;/X&gt;&lt;Y&gt;1265&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;138&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-19&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;62&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;201&lt;/X&gt;&lt;Y&gt;274&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;62&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-100&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-39&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;709&lt;/X&gt;&lt;Y&gt;1264&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;139&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;62&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-100&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-39&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-59&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;179&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;927&lt;/X&gt;&lt;Y&gt;1264&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;138&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-59&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;179&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-42&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;98&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-2&lt;/X&gt;&lt;Y&gt;200&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;129&lt;/X&gt;&lt;Y&gt;1339&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;80&lt;/Width&gt;&lt;Height&gt;26&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-42&lt;/X&gt;&lt;Y&gt;49&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;98&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-2&lt;/X&gt;&lt;Y&gt;200&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;98&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;136&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;1380&lt;/X&gt;&lt;Y&gt;-34&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;96&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;307&lt;/X&gt;&lt;Y&gt;1340&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;161&lt;/Width&gt;&lt;Height&gt;36&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;98&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;136&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1380&lt;/X&gt;&lt;Y&gt;-34&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;96&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-96&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;402&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;211&lt;/X&gt;&lt;Y&gt;1378&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;135&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-96&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;402&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;14&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;211&lt;/X&gt;&lt;Y&gt;1415&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;175&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;14&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;14&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;400&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;10&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;211&lt;/X&gt;&lt;Y&gt;1453&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;137&lt;/Width&gt;&lt;Height&gt;27&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;14&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;400&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;10&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;10&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-97&lt;/X&gt;&lt;Y&gt;41&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;211&lt;/X&gt;&lt;Y&gt;1490&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;177&lt;/Width&gt;&lt;Height&gt;33&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;10&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-97&lt;/X&gt;&lt;Y&gt;41&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;483&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;41&lt;/X&gt;&lt;Y&gt;199&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;2&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1848&lt;/X&gt;&lt;Y&gt;1374&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;117&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;483&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;41&lt;/X&gt;&lt;Y&gt;199&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;2&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;402&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;39&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;748&lt;/X&gt;&lt;Y&gt;1376&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;158&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;402&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;39&lt;/X&gt;&lt;Y&gt;87&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;161&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;180&lt;/X&gt;&lt;Y&gt;51&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;928&lt;/X&gt;&lt;Y&gt;1376&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;159&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;88&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;161&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;180&lt;/X&gt;&lt;Y&gt;51&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;161&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;41&lt;/X&gt;&lt;Y&gt;163&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;483&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;2&lt;/X&gt;&lt;Y&gt;51&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1248&lt;/X&gt;&lt;Y&gt;1376&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;117&lt;/Width&gt;&lt;Height&gt;23&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;161&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;41&lt;/X&gt;&lt;Y&gt;163&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;483&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;2&lt;/X&gt;&lt;Y&gt;51&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;481&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-2&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;39&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1846&lt;/X&gt;&lt;Y&gt;1449&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;119&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;481&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-2&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;39&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;159&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-2&lt;/X&gt;&lt;Y&gt;51&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;481&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;39&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1246&lt;/X&gt;&lt;Y&gt;1450&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;119&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;159&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-2&lt;/X&gt;&lt;Y&gt;51&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;481&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;39&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;400&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;124&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;748&lt;/X&gt;&lt;Y&gt;1451&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;158&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;400&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;124&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;180&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;159&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;181&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;928&lt;/X&gt;&lt;Y&gt;1451&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;159&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;180&lt;/X&gt;&lt;Y&gt;50&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;159&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;181&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;2&lt;/X&gt;&lt;Y&gt;200&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;101&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;4&lt;/X&gt;&lt;Y&gt;126&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;131&lt;/X&gt;&lt;Y&gt;1565&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;76&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;2&lt;/X&gt;&lt;Y&gt;200&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;101&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;4&lt;/X&gt;&lt;Y&gt;126&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;101&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;97&lt;/X&gt;&lt;Y&gt;41&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;98&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;308&lt;/X&gt;&lt;Y&gt;1564&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;137&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;101&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;97&lt;/X&gt;&lt;Y&gt;41&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;98&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;159&lt;/X&gt;&lt;Y&gt;188&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;185&lt;/X&gt;&lt;Y&gt;1251&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;466&lt;/X&gt;&lt;Y&gt;1564&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;218&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;159&lt;/X&gt;&lt;Y&gt;188&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;185&lt;/X&gt;&lt;Y&gt;1251&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-98&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;400&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;210&lt;/X&gt;&lt;Y&gt;1602&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;137&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-98&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;400&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;83&lt;/X&gt;&lt;Y&gt;51&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;210&lt;/X&gt;&lt;Y&gt;1640&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;176&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;83&lt;/X&gt;&lt;Y&gt;51&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;442&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-39&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;3&lt;/X&gt;&lt;Y&gt;86&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1807&lt;/X&gt;&lt;Y&gt;1598&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;157&lt;/Width&gt;&lt;Height&gt;27&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;442&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-39&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;3&lt;/X&gt;&lt;Y&gt;86&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;400&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;124&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-73&lt;/X&gt;&lt;Y&gt;1214&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;747&lt;/X&gt;&lt;Y&gt;1600&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;159&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;400&lt;/X&gt;&lt;Y&gt;-2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;124&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-73&lt;/X&gt;&lt;Y&gt;1214&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;179&lt;/X&gt;&lt;Y&gt;124&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;121&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;107&lt;/X&gt;&lt;Y&gt;1214&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;927&lt;/X&gt;&lt;Y&gt;1600&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;159&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;179&lt;/X&gt;&lt;Y&gt;124&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;121&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;107&lt;/X&gt;&lt;Y&gt;1214&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;121&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-39&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;442&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-133&lt;/X&gt;&lt;Y&gt;1210&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1207&lt;/X&gt;&lt;Y&gt;1600&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;158&lt;/Width&gt;&lt;Height&gt;27&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;121&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-39&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;442&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-133&lt;/X&gt;&lt;Y&gt;1210&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;1556&lt;/X&gt;&lt;Y&gt;-4&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-3&lt;/X&gt;&lt;Y&gt;86&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;464&lt;/X&gt;&lt;Y&gt;1100&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1804&lt;/X&gt;&lt;Y&gt;1711&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;160&lt;/Width&gt;&lt;Height&gt;26&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;1556&lt;/X&gt;&lt;Y&gt;-4&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-3&lt;/X&gt;&lt;Y&gt;86&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;464&lt;/X&gt;&lt;Y&gt;1100&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-83&lt;/X&gt;&lt;Y&gt;51&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;1556&lt;/X&gt;&lt;Y&gt;4&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;6&lt;/X&gt;&lt;Y&gt;1101&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;127&lt;/X&gt;&lt;Y&gt;1715&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;121&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-83&lt;/X&gt;&lt;Y&gt;51&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1556&lt;/X&gt;&lt;Y&gt;4&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;6&lt;/X&gt;&lt;Y&gt;1101&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-6&lt;/X&gt;&lt;Y&gt;1101&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;121&lt;/X&gt;&lt;Y&gt;2840&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;81&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-6&lt;/X&gt;&lt;Y&gt;1101&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;71&lt;/X&gt;&lt;Y&gt;1176&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;159&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;281&lt;/X&gt;&lt;Y&gt;2840&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;119&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;79&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;71&lt;/X&gt;&lt;Y&gt;1176&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;159&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;114&lt;/X&gt;&lt;Y&gt;1251&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;239&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-127&lt;/X&gt;&lt;Y&gt;119&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;422&lt;/X&gt;&lt;Y&gt;2840&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;159&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;22&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;114&lt;/X&gt;&lt;Y&gt;1251&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;239&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-127&lt;/X&gt;&lt;Y&gt;119&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;239&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;73&lt;/X&gt;&lt;Y&gt;1214&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;26&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;820&lt;/X&gt;&lt;Y&gt;2839&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;159&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;239&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;73&lt;/X&gt;&lt;Y&gt;1214&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;26&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;253&lt;/X&gt;&lt;Y&gt;1214&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;161&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;206&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1000&lt;/X&gt;&lt;Y&gt;2839&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;179&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;21&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;253&lt;/X&gt;&lt;Y&gt;1214&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;161&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;206&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;161&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;1211&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;20&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;247&lt;/X&gt;&lt;Y&gt;269&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1340&lt;/X&gt;&lt;Y&gt;2838&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;198&lt;/Width&gt;&lt;Height&gt;27&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;161&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;1211&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;20&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;247&lt;/X&gt;&lt;Y&gt;269&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;20&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;270&lt;/X&gt;&lt;Y&gt;1886&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;18&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1558&lt;/X&gt;&lt;Y&gt;2837&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;181&lt;/Width&gt;&lt;Height&gt;25&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;20&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;270&lt;/X&gt;&lt;Y&gt;1886&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;18&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;18&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-47&lt;/X&gt;&lt;Y&gt;1100&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-38&lt;/X&gt;&lt;Y&gt;272&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1757&lt;/X&gt;&lt;Y&gt;2837&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;142&lt;/Width&gt;&lt;Height&gt;24&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;18&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-47&lt;/X&gt;&lt;Y&gt;1100&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-38&lt;/X&gt;&lt;Y&gt;272&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-2&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;122&lt;/X&gt;&lt;Y&gt;2948&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;196&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-2&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;2&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;124&lt;/X&gt;&lt;Y&gt;2986&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;94&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;2&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;126&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;131&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;248&lt;/X&gt;&lt;Y&gt;2985&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;170&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;126&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;131&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;131&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;268&lt;/X&gt;&lt;Y&gt;119&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;101&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;103&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;549&lt;/X&gt;&lt;Y&gt;2984&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;144&lt;/Width&gt;&lt;Height&gt;31&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;131&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;268&lt;/X&gt;&lt;Y&gt;119&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;101&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;103&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;101&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-26&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;28&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-26&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;794&lt;/X&gt;&lt;Y&gt;2984&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;173&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;101&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-26&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;28&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-26&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;28&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;175&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-125&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;995&lt;/X&gt;&lt;Y&gt;2984&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;171&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;28&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;175&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-125&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;33&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;10&lt;/X&gt;&lt;Y&gt;108&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;123&lt;/X&gt;&lt;Y&gt;3023&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;91&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;33&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;10&lt;/X&gt;&lt;Y&gt;108&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;33&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;123&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;106&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;247&lt;/X&gt;&lt;Y&gt;3023&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;93&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;33&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;123&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;106&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;1&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;106&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-103&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;203&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;333&lt;/X&gt;&lt;Y&gt;109&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;446&lt;/X&gt;&lt;Y&gt;3023&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;171&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;106&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-103&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;203&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;333&lt;/X&gt;&lt;Y&gt;109&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;203&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;26&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;205&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;820&lt;/X&gt;&lt;Y&gt;3022&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;95&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;203&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;26&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;205&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;205&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;326&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;27&lt;/X&gt;&lt;Y&gt;82&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1120&lt;/X&gt;&lt;Y&gt;3022&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;114&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;205&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;326&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;27&lt;/X&gt;&lt;Y&gt;82&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;68&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;246&lt;/X&gt;&lt;Y&gt;3066&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;97&lt;/Width&gt;&lt;Height&gt;27&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;13&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;68&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;429&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;455&lt;/X&gt;&lt;Y&gt;268&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1795&lt;/X&gt;&lt;Y&gt;3133&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;194&lt;/Width&gt;&lt;Height&gt;33&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;429&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;455&lt;/X&gt;&lt;Y&gt;268&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;343&lt;/X&gt;&lt;Y&gt;-26&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;128&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;820&lt;/X&gt;&lt;Y&gt;3135&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;145&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;343&lt;/X&gt;&lt;Y&gt;-26&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;128&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;128&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-27&lt;/X&gt;&lt;Y&gt;82&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1093&lt;/X&gt;&lt;Y&gt;3134&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;97&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;128&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-27&lt;/X&gt;&lt;Y&gt;82&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;100&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;429&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1220&lt;/X&gt;&lt;Y&gt;3135&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;146&lt;/Width&gt;&lt;Height&gt;29&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;100&lt;/X&gt;&lt;Y&gt;83&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;429&lt;/X&gt;&lt;Y&gt;2&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-133&lt;/X&gt;&lt;Y&gt;68&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;18&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;67&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;113&lt;/X&gt;&lt;Y&gt;3161&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;181&lt;/Width&gt;&lt;Height&gt;48&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-133&lt;/X&gt;&lt;Y&gt;68&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;18&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;67&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;18&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;66&lt;/X&gt;&lt;Y&gt;68&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;343&lt;/X&gt;&lt;Y&gt;26&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-41&lt;/X&gt;&lt;Y&gt;76&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;312&lt;/X&gt;&lt;Y&gt;3161&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;165&lt;/Width&gt;&lt;Height&gt;38&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;18&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;66&lt;/X&gt;&lt;Y&gt;68&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;343&lt;/X&gt;&lt;Y&gt;26&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-41&lt;/X&gt;&lt;Y&gt;76&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;67&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;9&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;113&lt;/X&gt;&lt;Y&gt;3276&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;56&lt;/Width&gt;&lt;Height&gt;14&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;67&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;9&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;9&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;65&lt;/X&gt;&lt;Y&gt;67&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;81&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;178&lt;/X&gt;&lt;Y&gt;3276&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;94&lt;/Width&gt;&lt;Height&gt;13&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;9&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;65&lt;/X&gt;&lt;Y&gt;67&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;81&lt;/X&gt;&lt;Y&gt;1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;81&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;240&lt;/X&gt;&lt;Y&gt;66&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;353&lt;/X&gt;&lt;Y&gt;3275&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;56&lt;/Width&gt;&lt;Height&gt;14&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;81&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;240&lt;/X&gt;&lt;Y&gt;66&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;/Layout&gt;&lt;RecognitionZones&gt;&lt;RecoField&gt;&lt;Pattern /&gt;&lt;Label&gt;PurchaseOrderNo&lt;/Label&gt;&lt;Type&gt;Text&lt;/Type&gt;&lt;Zone&gt;&lt;Location&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Location&gt;&lt;Size&gt;&lt;Width&gt;0&lt;/Width&gt;&lt;Height&gt;0&lt;/Height&gt;&lt;/Size&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;Width&gt;0&lt;/Width&gt;&lt;Height&gt;0&lt;/Height&gt;&lt;/Zone&gt;&lt;RegularExpression /&gt;&lt;Values /&gt;&lt;Floating&gt;false&lt;/Floating&gt;&lt;/RecoField&gt;&lt;RecoField&gt;&lt;Pattern&gt;0000000&lt;/Pattern&gt;&lt;Label&gt;RecICO&lt;/Label&gt;&lt;Type&gt;Regex&lt;/Type&gt;&lt;Zone&gt;&lt;Location&gt;&lt;X&gt;759&lt;/X&gt;&lt;Y&gt;212&lt;/Y&gt;&lt;/Location&gt;&lt;Size&gt;&lt;Width&gt;170&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/Size&gt;&lt;X&gt;759&lt;/X&gt;&lt;Y&gt;212&lt;/Y&gt;&lt;Width&gt;170&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/Zone&gt;&lt;RegularExpression&gt;[0-9 ]{1,14}&lt;/RegularExpression&gt;&lt;Values&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;322&lt;/X&gt;&lt;Y&gt;-7&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-60&lt;/X&gt;&lt;Y&gt;39&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;255&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-22&lt;/X&gt;&lt;Y&gt;79&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;759&lt;/X&gt;&lt;Y&gt;212&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;170&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;322&lt;/X&gt;&lt;Y&gt;-7&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-60&lt;/X&gt;&lt;Y&gt;39&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;255&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-22&lt;/X&gt;&lt;Y&gt;79&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;/Values&gt;&lt;Floating&gt;false&lt;/Floating&gt;&lt;/RecoField&gt;&lt;RecoField&gt;&lt;Pattern&gt;0000&lt;/Pattern&gt;&lt;Label&gt;RecDIC&lt;/Label&gt;&lt;Type&gt;Regex&lt;/Type&gt;&lt;Zone&gt;&lt;Location&gt;&lt;X&gt;1734&lt;/X&gt;&lt;Y&gt;211&lt;/Y&gt;&lt;/Location&gt;&lt;Size&gt;&lt;Width&gt;94&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/Size&gt;&lt;X&gt;1734&lt;/X&gt;&lt;Y&gt;211&lt;/Y&gt;&lt;Width&gt;94&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/Zone&gt;&lt;RegularExpression&gt;[0-9 ]{1,14}&lt;/RegularExpression&gt;&lt;Values&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;137&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-37&lt;/X&gt;&lt;Y&gt;264&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1734&lt;/X&gt;&lt;Y&gt;211&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;94&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;137&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-37&lt;/X&gt;&lt;Y&gt;264&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;/Values&gt;&lt;Floating&gt;false&lt;/Floating&gt;&lt;/RecoField&gt;&lt;RecoField&gt;&lt;Pattern&gt;00X00?0000&lt;/Pattern&gt;&lt;Label&gt;VenVATID&lt;/Label&gt;&lt;Type&gt;VATID&lt;/Type&gt;&lt;Zone&gt;&lt;Location&gt;&lt;X&gt;505&lt;/X&gt;&lt;Y&gt;961&lt;/Y&gt;&lt;/Location&gt;&lt;Size&gt;&lt;Width&gt;245&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/Size&gt;&lt;X&gt;505&lt;/X&gt;&lt;Y&gt;961&lt;/Y&gt;&lt;Width&gt;245&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/Zone&gt;&lt;RegularExpression /&gt;&lt;Values&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;107&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;370&lt;/X&gt;&lt;Y&gt;190&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;399&lt;/X&gt;&lt;Y&gt;-4&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-225&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;505&lt;/X&gt;&lt;Y&gt;961&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;245&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;107&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;370&lt;/X&gt;&lt;Y&gt;190&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;399&lt;/X&gt;&lt;Y&gt;-4&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-225&lt;/X&gt;&lt;Y&gt;44&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;/Values&gt;&lt;Floating&gt;false&lt;/Floating&gt;&lt;/RecoField&gt;&lt;RecoField&gt;&lt;Pattern&gt;XXX?000000&lt;/Pattern&gt;&lt;Label&gt;VenICO&lt;/Label&gt;&lt;Type&gt;Regex&lt;/Type&gt;&lt;Zone&gt;&lt;Location&gt;&lt;X&gt;1282&lt;/X&gt;&lt;Y&gt;772&lt;/Y&gt;&lt;/Location&gt;&lt;Size&gt;&lt;Width&gt;243&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/Size&gt;&lt;X&gt;1282&lt;/X&gt;&lt;Y&gt;772&lt;/Y&gt;&lt;Width&gt;243&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/Zone&gt;&lt;RegularExpression&gt;[0-9 ]{1,14}&lt;/RegularExpression&gt;&lt;Values&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;-6&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;1282&lt;/X&gt;&lt;Y&gt;772&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;243&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;30&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-1&lt;/X&gt;&lt;Y&gt;120&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;-6&lt;/X&gt;&lt;Y&gt;125&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;/Values&gt;&lt;Floating&gt;false&lt;/Floating&gt;&lt;/RecoField&gt;&lt;RecoField&gt;&lt;Pattern&gt;000000&lt;/Pattern&gt;&lt;Label&gt;VenDIC&lt;/Label&gt;&lt;Type&gt;Regex&lt;/Type&gt;&lt;Zone&gt;&lt;Location&gt;&lt;X&gt;356&lt;/X&gt;&lt;Y&gt;924&lt;/Y&gt;&lt;/Location&gt;&lt;Size&gt;&lt;Width&gt;144&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/Size&gt;&lt;X&gt;356&lt;/X&gt;&lt;Y&gt;924&lt;/Y&gt;&lt;Width&gt;144&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/Zone&gt;&lt;RegularExpression&gt;[0-9 ]{1,14}&lt;/RegularExpression&gt;&lt;Values&gt;&lt;Neighborhood&gt;&lt;Left&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/Left&gt;&lt;Top&gt;&lt;X&gt;123&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/Top&gt;&lt;Right&gt;&lt;X&gt;788&lt;/X&gt;&lt;Y&gt;-3&lt;/Y&gt;&lt;/Right&gt;&lt;Bottom&gt;&lt;X&gt;223&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/Bottom&gt;&lt;RectLeftTop&gt;&lt;X&gt;356&lt;/X&gt;&lt;Y&gt;924&lt;/Y&gt;&lt;/RectLeftTop&gt;&lt;RectSize&gt;&lt;Width&gt;144&lt;/Width&gt;&lt;Height&gt;30&lt;/Height&gt;&lt;/RectSize&gt;&lt;IsMatchable&gt;true&lt;/IsMatchable&gt;&lt;Vector&gt;&lt;PointF&gt;&lt;X&gt;133&lt;/X&gt;&lt;Y&gt;-1&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;123&lt;/X&gt;&lt;Y&gt;7&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;788&lt;/X&gt;&lt;Y&gt;-3&lt;/Y&gt;&lt;/PointF&gt;&lt;PointF&gt;&lt;X&gt;223&lt;/X&gt;&lt;Y&gt;8&lt;/Y&gt;&lt;/PointF&gt;&lt;/Vector&gt;&lt;/Neighborhood&gt;&lt;/Values&gt;&lt;Floating&gt;false&lt;/Floating&gt;&lt;/RecoField&gt;&lt;RecoField&gt;&lt;Pattern /&gt;&lt;Label&gt;IBAN&lt;/Label&gt;&lt;Type&gt;IBAN&lt;/Type&gt;&lt;Zone&gt;&lt;Location&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;/Location&gt;&lt;Size&gt;&lt;Width&gt;0&lt;/Width&gt;&lt;Height&gt;0&lt;/Height&gt;&lt;/Size&gt;&lt;X&gt;0&lt;/X&gt;&lt;Y&gt;0&lt;/Y&gt;&lt;Width&gt;0&lt;/Width&gt;&lt;Height&gt;0&lt;/Height&gt;&lt;/Zone&gt;&lt;RegularExpression /&gt;&lt;Values /&gt;&lt;Floating&gt;false&lt;/Floating&gt;&lt;/RecoField&gt;&lt;/RecognitionZones&gt;&lt;/Template&gt;&lt;MatchingResultZones /&gt;&lt;/TemplateMatchingResult&gt;</TemplateMatchingDataSerializedXmlStr>
+  <PrefereTemplateMatchingData>false</PrefereTemplateMatchingData>
+  <ImageSize>
+    <Size>
+      <Width>219.71</Width>
+      <Height>282.5327</Height>
+      <Decimals>2</Decimals>
+      <UnitTypeOfEnteredValues>Millimeters</UnitTypeOfEnteredValues>
+    </Size>
+  </ImageSize>
+</RecoData>

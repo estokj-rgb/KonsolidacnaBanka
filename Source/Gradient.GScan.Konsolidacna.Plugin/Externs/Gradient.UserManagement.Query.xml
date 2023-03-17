@@ -1,0 +1,492 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Gradient.UserManagement.Query</name>
+    </assembly>
+    <members>
+        <member name="T:Gradient.UserManagement.Query.Strings">
+            <summary>
+            A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="T:Gradient.UserManagement.Query.Strings.Provider">
+            <summary>
+            A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="T:Gradient.UserManagement.Query.Strings.Provider.MicrosoftAzure">
+            <summary>
+            A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Strings.Provider.MicrosoftAzure.MicrosoftAzureRendererError">
+            <summary>
+              Looks up a localized string similar to 'General Microsoft Azure renderer query condition error.'.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Strings.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingError">
+            <summary>
+              Looks up a localized string similar to 'The mapping error occurred while rendering Microsoft Azure Graph filter.'.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Strings.Provider.MicrosoftAzure.MicrosoftAzureRendererMissingMappingError">
+            <summary>
+              Looks up a localized string similar to 'The query condition mapping for property name is missing.'.
+            </summary>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Strings.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingExceptionMessage(System.Object,System.Object,System.Object)">
+            <summary>
+              Looks up a localized string similar to '{1}{0}Property name: '{2}''.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Strings.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Strings.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="T:Gradient.UserManagement.Query.Management.GroupQueryCondition">
+            <summary>
+            Represents class for query condition mappings for group queries.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.GroupQueryCondition.Id">
+            <summary>
+            Gets the user query condition property name for group ID.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.GroupQueryCondition.GroupName">
+            <summary>
+            Gets the group query condition property name for group name.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.GroupQueryCondition.Created">
+            <summary>
+            Gets the group query condition property name for created date and time.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.GroupQueryCondition.LastModified">
+            <summary>
+            Gets the group query condition property name for last modified date and time.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.GroupQueryCondition.Mappings">
+            <summary>
+            Gets the query condition mappings for group queries.
+            </summary>
+        </member>
+        <member name="T:Gradient.UserManagement.Query.Management.UserQueryCondition">
+            <summary>
+            Represents class for query condition mappings for user queries.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.UserQueryCondition.Id">
+            <summary>
+            Gets the user query condition property name for user ID.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.UserQueryCondition.Email">
+            <summary>
+            Gets the user query condition property name for user email.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.UserQueryCondition.UserName">
+            <summary>
+            Gets the user query condition property name for user name.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.UserQueryCondition.Enabled">
+            <summary>
+            Gets the user query condition property name for enabled flag.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.UserQueryCondition.LockoutEnabled">
+            <summary>
+            Gets the user query condition property name for lockout enabled flag.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.UserQueryCondition.LockoutEndDateTime">
+            <summary>
+            Gets the user query condition property name for lockout end date and time.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.UserQueryCondition.AccessFailedCount">
+            <summary>
+            Gets the user query condition property name for access failed count.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.UserQueryCondition.Created">
+            <summary>
+            Gets the user query condition property name for created date and time.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.UserQueryCondition.LastLogin">
+            <summary>
+            Gets the user query condition property name for last login date and time.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.UserQueryCondition.LastModified">
+            <summary>
+            Gets the user query condition property name for last modified date and time.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Management.UserQueryCondition.Mappings">
+            <summary>
+            Gets the query condition mappings for user queries.
+            </summary>
+        </member>
+        <member name="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionRenderer">
+            <summary>
+            Represents class for Microsoft Azure query condition renderer.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionRenderer.RenderQueryCondition(Gradient.General.Utilities.Query.QueryCondition,Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMappingCollection)">
+            <summary>
+            Renders query condition to Microsoft Azure filter clause.
+            </summary>
+            <param name="condition">The query condition.</param>
+            <param name="mappings">The Microsoft Azure query condition mappings.</param>
+            <returns>An instance of <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRenderResult"/> class.</returns>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="condition"/> is <see langword="null"/>.</para>
+            <para>- or -</para>
+            <para>The <paramref name="mappings"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.Query.UnknownQueryConditionException">
+            <para>The <paramref name="condition"/> is unknown.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionRenderer.ValidateQueryCondition(Gradient.General.Utilities.Query.QueryCondition,Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMappingCollection)">
+            <summary>
+            Validates query condition.
+            </summary>
+            <param name="condition">The query condition.</param>
+            <param name="mappings">The Microsoft Azure query condition mappings.</param>
+            <returns>An instance of <see cref="T:Gradient.General.Utilities.Query.RendererValidationErrorCollection"/> class.</returns>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="condition"/> is <see langword="null"/>.</para>
+            <para>- or -</para>
+            <para>The <paramref name="mappings"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.Query.UnknownQueryConditionException">
+            <para>The <paramref name="condition"/> is unknown.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionRenderer.EnsureValidQueryCondition(Gradient.General.Utilities.Query.QueryCondition,Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMappingCollection)">
+            <summary>
+            Ensures that specified query condition is valid.
+            </summary>
+            <param name="condition">The query condition.</param>
+            <param name="mappings">The query condition SQL database column mappings.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="condition"/> is <see langword="null"/>.</para>
+            <para>- or -</para>
+            <para>The <paramref name="mappings"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.Query.RendererValidationException">
+            <para>The <paramref name="condition"/> is not valid.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionRenderer.EnsureQueryConditionMapping(Gradient.General.Utilities.Query.PropertyQueryCondition,Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMappingCollection)">
+            <summary>
+            Ensures that query condition property name exists in query condition mappings.
+            </summary>
+            <param name="condition">The property query condition to ensure mapping.</param>
+            <param name="mappings">The query condition mappings.</param>
+            <returns>An instance of <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMapping"/> class.</returns>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="condition"/> is <see langword="null"/>.</para>
+            <para>- or -</para>
+            <para>The <paramref name="mappings"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMissingMappingException">
+            <para>The property name of <paramref name="condition"/> is missing in <paramref name="mappings"/>.</para>
+            </exception>
+        </member>
+        <member name="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererException">
+            <summary>
+            Represents base abstract class for Microsoft Azure renderer query condition exceptions.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+            <remarks>
+            <note type="note">
+            <para>Because the  <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererException"/> class is <see langword="abstract"/>, you must derive from it in order to use it.</para>
+            </note>
+            </remarks>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererException.#ctor(System.String,System.Exception)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererException"/> class with specified error message and a reference to the inner exception that is the cause of this exception.
+            </summary>
+            <param name="message">The message that describes the error.</param>
+            <param name="inner">The exception that is the cause of the current exception, or a <see langword="null"/> if no inner exception is specified.</param>
+            <remarks>
+            <para>An exception that is thrown as a direct result of a previous exception should include a reference to the previous exception in the <see cref="P:System.Exception.InnerException"/> property. The <see cref="P:System.Exception.InnerException"/> property returns the same value that is passed into the constructor, or a <see langword="null"/> if the <see cref="P:System.Exception.InnerException"/> property does not supply the inner exception value to the constructor.</para>
+            <note type="note">
+            <para>Because the  <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererException"/> class is <see langword="abstract"/>, you must derive from it in order to use it.</para>
+            </note>
+            </remarks>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererException"/> class with serialized data.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> that contains contextual information about the source or destination.</param>
+            <seealso cref="M:System.Exception.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/>
+            <remarks>
+            <para>This constructor is called during deserialization to reconstitute the exception object.</para>
+            </remarks>
+        </member>
+        <member name="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException">
+            <summary>
+            Represents base abstract class for Microsoft Azure renderer query condition mapping exceptions.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+            <remarks>
+            <note type="note">
+            <para>Because the  <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException"/> class is <see langword="abstract"/>, you must derive from it in order to use it.</para>
+            </note>
+            </remarks>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException.#ctor(System.String,System.Exception,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException"/> class with specified error message, a reference to the inner exception that is the cause of this exception and query condition property name.
+            </summary>
+            <param name="message">The message that describes the error.</param>
+            <param name="inner">The exception that is the cause of the current exception, or a <see langword="null"/> if no inner exception is specified.</param>
+            <param name="propertyName">The query condition property name.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="propertyName"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="propertyName"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="propertyName"/> consists of only white-space characters.</para>
+            </exception>
+            <remarks>
+            <para>An exception that is thrown as a direct result of a previous exception should include a reference to the previous exception in the <see cref="P:System.Exception.InnerException"/> property. The <see cref="P:System.Exception.InnerException"/> property returns the same value that is passed into the constructor, or a <see langword="null"/> if the <see cref="P:System.Exception.InnerException"/> property does not supply the inner exception value to the constructor.</para>
+            <note type="note">
+            <para>Because the  <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException"/> class is <see langword="abstract"/>, you must derive from it in order to use it.</para>
+            </note>
+            </remarks>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException"/> class with serialized data.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> that contains contextual information about the source or destination.</param>
+            <seealso cref="M:System.Exception.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/>
+            <remarks>
+            <para>This constructor is called during deserialization to reconstitute the exception object.</para>
+            </remarks>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException.PropertyName">
+            <summary>
+            Gets the query condition property name.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException.Message">
+            <summary>
+            Gets a message that describes current exception.
+            </summary>
+            <value>The error message that explains the reason for the exception.</value>
+            <remarks>
+            <para>The error message is formatted with <see cref="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException.Message"/> and <see cref="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException.PropertyName"/>.</para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            When overridden in a derived class, sets the <see cref="T:System.Runtime.Serialization.SerializationInfo"/> with information about the exception.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> that contains contextual information about the source or destination.</param>
+            <remarks>
+            <para><see cref="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMappingException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/> sets a <see cref="T:System.Runtime.Serialization.SerializationInfo"/> with all the exception object data targeted for serialization. During deserialization, the exception is reconstituted from the <see cref="T:System.Runtime.Serialization.SerializationInfo"/>.</para>
+            </remarks>
+        </member>
+        <member name="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMissingMappingException">
+            <summary>
+            Represents class for Microsoft Azure render query condition missing mapping exceptions.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMissingMappingException.#ctor(System.String,System.Exception,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMissingMappingException"/> class with specified error message, a reference to the inner exception that is the cause of this exception and query condition property name.
+            </summary>
+            <param name="message">The message that describes the error.</param>
+            <param name="inner">The exception that is the cause of the current exception, or a <see langword="null"/> if no inner exception is specified.</param>
+            <param name="propertyName">The query condition property name.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="propertyName"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="propertyName"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="propertyName"/> consists of only white-space characters.</para>
+            </exception>
+            <remarks>
+            <para>An exception that is thrown as a direct result of a previous exception should include a reference to the previous exception in the <see cref="P:System.Exception.InnerException"/> property. The <see cref="P:System.Exception.InnerException"/> property returns the same value that is passed into the constructor, or a <see langword="null"/> if the <see cref="P:System.Exception.InnerException"/> property does not supply the inner exception value to the constructor.</para>
+            </remarks>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMissingMappingException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRendererMissingMappingException"/> class with serialized data.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> that contains contextual information about the source or destination.</param>
+            <seealso cref="M:System.Exception.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/>
+            <remarks>
+            <para>This constructor is called during deserialization to reconstitute the exception object.</para>
+            </remarks>
+        </member>
+        <member name="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRenderResult">
+            <summary>
+            Represents class for Microsoft Azure query condition render result.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRenderResult.#ctor">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRenderResult"/> class which is empty.
+            </summary>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRenderResult.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRenderResult"/> class with specified filter.
+            </summary>
+            <param name="filter">The Microsoft Azure filter part.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="filter"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="filter"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="filter"/> consists of only white-space characters.</para>
+            </exception>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRenderResult.Filter">
+            <summary>
+            Gets the Microsoft Azure filter part.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRenderResult.IsEmpty">
+            <summary>
+            Tests if current instance is empty.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureRenderResult.Empty">
+            <summary>
+            Gets an empty Microsoft Azure render result.
+            </summary>
+        </member>
+        <member name="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMapping">
+            <summary>
+            Represents class for mapping between query condition and Microsoft Azure filter condition.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMapping.#ctor(System.String,System.String)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMapping"/> with specified query condition property name and Microsoft Azure filter condition property name.
+            </summary>
+            <param name="propertyName">The query condition property name.</param>
+            <param name="fullName">The Microsoft Azure filter condition property name.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="propertyName"/> is <see langword="null"/>.</para>
+            <para>- or -</para>
+            <para>The <paramref name="fullName"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="propertyName"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="propertyName"/> consists of only white-space characters.</para>
+            </exception>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMapping.PropertyName">
+            <summary>
+            Gets the query condition property name.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMapping.FullName">
+            <summary>
+            Gets the Microsoft Azure filter condition property name.
+            </summary>
+        </member>
+        <member name="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMappingCollection">
+            <summary>
+            Represents collection of Microsoft Azure query condition mappings.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMappingCollection.#ctor">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMappingCollection"/> class.
+            </summary>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMappingCollection.#ctor(Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMapping[])">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMappingCollection"/> class with specified Microsoft Azure query condition mappings.
+            </summary>
+            <param name="mappings">The collection of query condition mappings.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="mappings"/> is <see langword="null"/>.</para>
+            <para>- or -</para>
+            <para>At least one item in <paramref name="mappings"/> is <see langword="null"/>.</para>
+            </exception>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMappingCollection.ItemName">
+            <summary>
+            Gets the item name.
+            </summary>
+            <value>A <see cref="T:System.String"/> instance as item name.</value>
+            <remarks>
+            Used in exceptions as parameter name.
+            </remarks>
+        </member>
+        <member name="M:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMappingCollection.GetKeyForItem(Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMapping)">
+            <summary>
+            Gets the key from <paramref name="item"/>.
+            </summary>
+            <param name="item">The item to get key.</param>
+            <returns>An instance of <see cref="T:System.String"/> class.</returns>
+            <remarks>
+            <para>The key for <see cref="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMappingCollection"/> is <see cref="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.MicrosoftAzureQueryConditionMapping.PropertyName"/>.</para>
+            </remarks>
+        </member>
+        <member name="T:Gradient.UserManagement.Query.Provider.MicrosoftAzure.UserQueryCondition">
+            <summary>
+            Represents class for query condition mappings for Microsoft Azure Graph filter for users.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.UserQueryCondition.Email">
+            <summary>
+            Gets the Microsoft Azure query condition property name for user email.
+            </summary>
+        </member>
+        <member name="P:Gradient.UserManagement.Query.Provider.MicrosoftAzure.UserQueryCondition.Mappings">
+            <summary>
+            Gets the query condition mappings for Microsoft Azure Graph filter for users.
+            </summary>
+        </member>
+        <member name="F:Gradient.UserManagement.Query.Provider.MicrosoftAzure.UserQueryCondition.EmailFilterFullName">
+            <summary>
+            The Microsoft Azure Graph filter user email property full name.
+            </summary>
+        </member>
+    </members>
+</doc>

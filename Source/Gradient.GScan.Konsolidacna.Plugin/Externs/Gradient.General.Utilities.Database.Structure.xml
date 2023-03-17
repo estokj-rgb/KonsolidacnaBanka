@@ -1,0 +1,322 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Gradient.General.Utilities.Database.Structure</name>
+    </assembly>
+    <members>
+        <member name="T:Gradient.General.Utilities.Database.Structure.Entities.ColumnEntity">
+            <summary>
+            Represents class for column database entity.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Entities.ColumnEntity.#ctor(Gradient.General.Utilities.Database.Structure.Entities.TableEntity,System.String,System.Data.SqlDbType,Gradient.General.Utilities.Database.Structure.Validation.ColumnEntityValidator)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.General.Utilities.Database.Structure.Entities.ColumnEntity"/> class with specified database table, database column name and column type.
+            </summary>
+            <param name="table">The database table.</param>
+            <param name="name">The database column name.</param>
+            <param name="sqlType">The database column type.</param>
+            <param name="validator">The validator for database column entity.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="name"/> is <see langword="null"/>.</para>
+            <para>- or -</para>
+            <para>The <paramref name="table"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="name"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="name"/> consists of only white-space characters.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.UnknownEnumValueArgumentException">
+            <para>The <paramref name="sqlType"/> is unknown.</para>
+            </exception>
+        </member>
+        <member name="P:Gradient.General.Utilities.Database.Structure.Entities.ColumnEntity.Table">
+            <summary>
+            Gets the column database table.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Database.Structure.Entities.ColumnEntity.SqlType">
+            <summary>
+            Gets the type of database column.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Database.Structure.Entities.ColumnEntity.Validator">
+            <summary>
+            Gets the column entity validator.
+            </summary>
+        </member>
+        <member name="T:Gradient.General.Utilities.Database.Structure.Entities.NamedEntity">
+            <summary>
+            Represents base abstract class for database entity with name.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Entities.NamedEntity.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.General.Utilities.Database.Structure.Entities.NamedEntity"/> class with specified database entity name.
+            </summary>
+            <param name="name">The database entity name.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="name"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="name"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="name"/> consists of only white-space characters.</para>
+            </exception>
+        </member>
+        <member name="P:Gradient.General.Utilities.Database.Structure.Entities.NamedEntity.Name">
+            <summary>
+            Gets the database entity name.
+            </summary>
+        </member>
+        <member name="T:Gradient.General.Utilities.Database.Structure.Entities.NamedEntityCollection">
+            <summary>
+            Represents collection of named entities.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Entities.NamedEntityCollection.#ctor">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.General.Utilities.Database.Structure.Entities.NamedEntityCollection"/> class.
+            </summary>
+            <remarks>
+            <para>This constructor initializes <see cref="T:Gradient.General.Utilities.Database.Structure.Entities.NamedEntityCollection"/> class.</para>
+            </remarks>
+        </member>
+        <member name="P:Gradient.General.Utilities.Database.Structure.Entities.NamedEntityCollection.ItemName">
+            <summary>
+            Gets the item name.
+            </summary>
+            <value>A <see cref="T:System.String"/> instance as item name.</value>
+            <remarks>
+            Used in exceptions as parameter name.
+            </remarks>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Entities.NamedEntityCollection.GetKeyForItem(Gradient.General.Utilities.Database.Structure.Entities.NamedEntity)">
+            <summary>
+            Gets the key from <paramref name="item"/>.
+            </summary>
+            <param name="item">The item to get key.</param>
+            <returns>An instance of <see cref="T:System.String"/> class.</returns>
+            <remarks>
+            <para>The key for <see cref="T:Gradient.General.Utilities.Database.Structure.Entities.NamedEntityCollection"/> is <see cref="P:Gradient.General.Utilities.Database.Structure.Entities.NamedEntity.Name"/>.</para>
+            </remarks>
+        </member>
+        <member name="T:Gradient.General.Utilities.Database.Structure.Entities.SimpleEntity">
+            <summary>
+            Represents base abstract class for simple database entity.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Entities.SimpleEntity.#ctor">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.General.Utilities.Database.Structure.Entities.SimpleEntity"/> class.
+            </summary>
+        </member>
+        <member name="T:Gradient.General.Utilities.Database.Structure.Entities.TableEntity">
+            <summary>
+            Represents class for database table.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Entities.TableEntity.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.General.Utilities.Database.Structure.Entities.TableEntity"/> class with specified database table name.
+            </summary>
+            <param name="name">The database table name.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="name"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="name"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="name"/> consists of only white-space characters.</para>
+            </exception>
+        </member>
+        <member name="P:Gradient.General.Utilities.Database.Structure.Entities.TableEntity.Columns">
+            <summary>
+            Gets the database table columns.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Entities.TableEntity.AddColumn``1(System.String,System.Data.SqlDbType,System.Action{System.Object,System.String})">
+            <summary>
+            Adds database column to database table.
+            </summary>
+            <typeparam name="T">The managed type of value in database column.</typeparam>
+            <param name="name">The database column name.</param>
+            <param name="sqlType">The database column type.</param>
+            <param name="validator"> The validator for database column entity.</param>
+            <returns>The database table with added database column.</returns>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="name"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="name"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="name"/> consists of only white-space characters.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.UnknownEnumValueArgumentException">
+            <para>The <paramref name="sqlType"/> is unknown.</para>
+            </exception>
+        </member>
+        <member name="T:Gradient.General.Utilities.Database.Structure.Entities.ColumnEntity`1">
+            <summary>
+            Represents class for column database entity.
+            </summary>
+            <typeparam name="T">The managed type of value in database column.</typeparam>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Entities.ColumnEntity`1.#ctor(Gradient.General.Utilities.Database.Structure.Entities.TableEntity,System.String,System.Data.SqlDbType,System.Action{System.Object,System.String})">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.General.Utilities.Database.Structure.Entities.ColumnEntity`1"/> class with specified database table, database column name and column type.
+            </summary>
+            <param name="table">The database table.</param>
+            <param name="name">The database column name.</param>
+            <param name="sqlType">The database column type.</param>
+            <param name="validator">The validator for database column entity.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="name"/> is <see langword="null"/>.</para>
+            <para>- or -</para>
+            <para>The <paramref name="table"/> is <see langword="null"/>.</para>
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            <para>The <paramref name="name"/> is empty string ("").</para>
+            <para>- or -</para>
+            <para>The <paramref name="name"/> consists of only white-space characters.</para>
+            </exception>
+            <exception cref="T:Gradient.General.Utilities.UnknownEnumValueArgumentException">
+            <para>The <paramref name="sqlType"/> is unknown.</para>
+            </exception>
+        </member>
+        <member name="P:Gradient.General.Utilities.Database.Structure.Entities.ColumnEntity`1.Validator">
+            <summary>
+            Gets the column entity validator.
+            </summary>
+        </member>
+        <member name="T:Gradient.General.Utilities.Database.Structure.Strings">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="T:Gradient.General.Utilities.Database.Structure.Strings.Database">
+            <summary>
+            A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="T:Gradient.General.Utilities.Database.Structure.Strings.Database.Validation">
+            <summary>
+            A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Strings.Database.Validation.ColumnNotNull(System.Object,System.Object)">
+            <summary>
+              Looks up a localized string similar to 'The database column [{1}] in table [{0}] does not support NULL values.'.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Strings.Database.Validation.ColumnInvalidType(System.Object,System.Object,System.Object,System.Object)">
+            <summary>
+              Looks up a localized string similar to 'The value in database column [{1}] in table [{0}] must be of required type '{2}', but value is of '{3}' type.'.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Strings.Database.Validation.ColumnLengthNotInRange(System.Object,System.Object,System.Object,System.Object)">
+            <summary>
+              Looks up a localized string similar to 'The length of value in database column [{1}] in table [{0}] must be between {2} including and {3} including.'.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Strings.Database.Validation.ColumnMinimumValue(System.Object,System.Object,System.Object)">
+            <summary>
+              Looks up a localized string similar to 'The minimum value for database column [{1}] in table [{0}] is {2}.'.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Strings.Database.Validation.ColumnMaximumValue(System.Object,System.Object,System.Object)">
+            <summary>
+              Looks up a localized string similar to 'The maximum value for database column [{1}] in table [{0}] is {2}.'.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Strings.Database.Validation.ColumnNotEmpty(System.Object,System.Object)">
+            <summary>
+              Looks up a localized string similar to 'The database column [{1}] in table [{0}] does not support empty string ("") values.'.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Strings.Database.Validation.ColumnNotWhiteSpace(System.Object,System.Object)">
+            <summary>
+              Looks up a localized string similar to 'The database column [{1}] in table [{0}] does not support values consisting of only white-space characters.'.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Strings.Database.Validation.ColumnNotInRange(System.Object,System.Object,System.Object,System.Object)">
+            <summary>
+              Looks up a localized string similar to 'The value for database column [{1}] in table [{0}] is not in range from {2} including to {3} including.'.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Database.Structure.Strings.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Gradient.General.Utilities.Database.Structure.Strings.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="T:Gradient.General.Utilities.Database.Structure.Validation.ColumnEntityValidator">
+            <summary>
+            Represents class for column entity validator.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Validation.ColumnEntityValidator.#ctor(System.Action{System.Object,System.String})">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.General.Utilities.Database.Structure.Validation.ColumnEntityValidator"/> with specified validation method.
+            </summary>
+            <param name="validator">The validation method for database column entity.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="validator"/> is <see langword="null"/>.</para>
+            </exception>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Validation.ColumnEntityValidator.Validate(System.Object,System.String)">
+            <summary>
+            Validates specified <paramref name="argumentValue"/> if it is valid for column entity.
+            </summary>
+            <param name="argumentValue">The argument value to validate.</param>
+            <param name="argumentName">The argument name to validate.</param>
+        </member>
+        <member name="T:Gradient.General.Utilities.Database.Structure.Validation.SimpleEntityValidator">
+            <summary>
+            Represents base abstract class for all entity validators.
+            </summary>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Validation.SimpleEntityValidator.#ctor">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.General.Utilities.Database.Structure.Validation.SimpleEntityValidator"/> class.
+            </summary>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Validation.SimpleEntityValidator.Validate(System.Object,System.String)">
+            <summary>
+            Validates specified <paramref name="argumentValue"/> if it is valid for entity.
+            </summary>
+            <param name="argumentValue">The argument value to validate.</param>
+            <param name="argumentName">The argument name to validate.</param>
+        </member>
+        <member name="T:Gradient.General.Utilities.Database.Structure.Validation.ColumnEntityValidator`1">
+            <summary>
+            Represents class for column entity validator.
+            </summary>
+            <typeparam name="T">The managed type of value in database column.</typeparam>
+            <threadsafety static="true" instance="false"/>
+        </member>
+        <member name="M:Gradient.General.Utilities.Database.Structure.Validation.ColumnEntityValidator`1.#ctor(System.Action{System.Object,System.String})">
+            <summary>
+            Initializes a new instance of <see cref="T:Gradient.General.Utilities.Database.Structure.Validation.ColumnEntityValidator`1"/> with specified validation method.
+            </summary>
+            <param name="validator">The validation method for database column entity.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <para>The <paramref name="validator"/> is <see langword="null"/>.</para>
+            </exception>
+        </member>
+    </members>
+</doc>

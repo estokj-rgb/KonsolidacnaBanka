@@ -1,0 +1,570 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{EC6E86BD-1014-4AC2-87E7-DA2077B0E07C}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Gradient.GScan.Konsolidacna.Plugin</RootNamespace>
+    <AssemblyName>Gradient.GScan.Konsolidacna.Plugin</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <SolutionBuild Condition="'$(SolutionBuild)' == ''">True</SolutionBuild>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>true</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>..\..\Gradient.snk</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DocumentAssembly, Version=1.0.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Gradient.OCR.EngineWrapper.2.0.8129.32425-RTM\lib\net452\DocumentAssembly.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Gradient.Accessories, Version=1.0.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Gradient.OCR.EngineWrapper.2.0.8129.32425-RTM\lib\net452\Gradient.Accessories.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Gradient.Common, Version=5.0.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Gradient.OCR.Data.2.0.8129.32425-RTM\lib\net452\Gradient.Common.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Gradient.DocumentTemplateMatching, Version=1.0.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Gradient.OCR.Data.2.0.8129.32425-RTM\lib\net452\Gradient.DocumentTemplateMatching.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Gradient.GScan.Configurator.Controls, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\Gradient.GScan.Configurator.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="Gradient.GScan.UniversalImportPlugin, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\Gradient.GScan.UniversalImportPlugin.dll</HintPath>
+    </Reference>
+    <Reference Include="Gradient.Invoice.Validation.Plugin, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\Gradient.Invoice.Validation.Plugin.dll</HintPath>
+    </Reference>
+    <Reference Include="Gradient.LocalitySensitiveHashing, Version=1.0.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Gradient.OCR.EngineWrapper.2.0.8129.32425-RTM\lib\net452\Gradient.LocalitySensitiveHashing.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Gradient.MultiObjectsProcessor, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\Gradient.MultiObjectsProcessor.dll</HintPath>
+    </Reference>
+    <Reference Include="Gradient.ObjectSerializer, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\Gradient.ObjectSerializer.dll</HintPath>
+    </Reference>
+    <Reference Include="Gradient.OCR.Common, Version=1.0.5.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Gradient.OCR.Common.2.0.8129.32425-RTM\lib\net452\Gradient.OCR.Common.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Gradient.OCR.Data, Version=1.0.5.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Gradient.OCR.Data.2.0.8129.32425-RTM\lib\net452\Gradient.OCR.Data.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Gradient.OCR.Engine, Version=1.0.5.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Gradient.OCR.Engine.2.0.8129.32425-RTM\lib\net452\Gradient.OCR.Engine.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Gradient.OCR.EngineWrapper, Version=1.0.5.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Gradient.OCR.EngineWrapper.2.0.8129.32425-RTM\lib\net452\Gradient.OCR.EngineWrapper.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Gradient.OCR.FreeText, Version=1.0.5.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Gradient.OCR.FreeText.2.0.8129.32425-RTM\lib\net452\Gradient.OCR.FreeText.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Gradient.OCR.TableDetection, Version=1.0.5.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Gradient.OCR.TableDetection.2.0.8129.32425-RTM\lib\net452\Gradient.OCR.TableDetection.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Gradient.OCR.WCF, Version=1.0.5.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Gradient.OCR.WCF.2.0.8129.32425-RTM\lib\net452\Gradient.OCR.WCF.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GScan.Plugins.Assets, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\GScan.Plugins.Assets.dll</HintPath>
+    </Reference>
+    <Reference Include="GScanEnterprise.Assets, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\GScanEnterprise.Assets.dll</HintPath>
+    </Reference>
+    <Reference Include="GScanInterfaces, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\GScanInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Indexer.GScanExtension, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\Indexer.GScanExtension.dll</HintPath>
+    </Reference>
+    <Reference Include="Indexer.GScanExtension.Export, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\Indexer.GScanExtension.Export.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="ScanToolSupport, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\ScanToolSupport.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Interactivity, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="ViewModelSupport, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\ViewModelSupport.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BatchPlugin.cs" />
+    <Compile Include="Client.cs" />
+    <Compile Include="ConfigurationDataExekucie.cs" />
+    <Compile Include="ConfigurationData.cs" />
+    <Compile Include="ConfigurationDataXZEPImport.cs" />
+    <Compile Include="ConfigurationDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ConfigurationDlg.Designer.cs">
+      <DependentUpon>ConfigurationDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\PasswordBoxBindingBehavior.cs" />
+    <Compile Include="Controls\ScrollViewerExtended.cs" />
+    <Compile Include="Controls\DBLookups\DataRow.cs" />
+    <Compile Include="Controls\DBLookups\DBLookupClient.cs" />
+    <Compile Include="Controls\DBLookups\enums.cs" />
+    <Compile Include="DocumentPlugin.cs" />
+    <Compile Include="EMLReader.cs" />
+    <Compile Include="ExekucieBatchPlugin.cs" />
+    <Compile Include="ExekucieDocPlugin.cs" />
+    <Compile Include="GScanWrapper\BitmapInfo.cs" />
+    <Compile Include="GScanWrapper\GScanPreviewDocument.cs" />
+    <Compile Include="GScanWrapper\GScanPreviewPage.cs" />
+    <Compile Include="ImporterXZEP.cs" />
+    <Compile Include="Controls\DBLookups\IDBLookupService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\ProductAssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Registratura\RegistraturaSVC.cs" />
+    <Compile Include="RZData.cs" />
+    <Compile Include="UPXMLData.cs" />
+    <Compile Include="VendorData.cs" />
+    <Compile Include="ViewModel\ConfigurationExekucieViewModel.cs" />
+    <Compile Include="ViewModel\BatchEditorViewModel.cs" />
+    <Compile Include="View\BatchEditorView.xaml.cs">
+      <DependentUpon>BatchEditorView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\ConfigurationExekucieView.xaml.cs">
+      <DependentUpon>ConfigurationExekucieView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\ConfigurationView.xaml.cs">
+      <DependentUpon>ConfigurationView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ViewModel\ConfigurationViewModel.cs" />
+    <Compile Include="Web References\MisRegistratura\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\MisSystem\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="XZEPItem.cs" />
+    <Compile Include="XZEPAttachment.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="Externs\Gradient.GScan.UniversalImportPlugin.dll.config" />
+    <None Include="Externs\Gradient.Invoice.Validation.Plugin.dll.config" />
+    <None Include="Externs\Indexer.GScanExtension.dll.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Resources\1_5_Form_UZSE_final.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Resources\1_6_Form_UZSE_final.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Resources\UpovedomenieTemplate.pdf" />
+    <None Include="Web References\MisRegistratura\DruhyPriloh_dajzoznam_ttDruhyPrilohRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisRegistratura\DruhyRZDosle_dajzoznam_ttDruDRZRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisRegistratura\DruhyRZOdoslane_dajzoznam_ttDruORZRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisRegistratura\MIS_Registratura_WS.wsdl" />
+    <None Include="Web References\MisRegistratura\OdosielaneFormulareUPVS_dajzoznam_ttOdosielaneFormulareUPVSRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisRegistratura\PrevzatiaDorucenky_dajzoznam_ttPrevzatiaDorucenkyRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisRegistratura\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\MisRegistratura\RegistraturnyPlan_dajzoznam_ttRegistraturnyPlanRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisRegistratura\SposobVybavenia_dajzoznam_ttSposobyVybaveniaRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisRegistratura\SposobyOdoslania_dajzoznam_ttSposobyOdoslaniaRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisRegistratura\StatusySpisov_dajzoznam_ttStatusySpisovRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisRegistratura\TypyRZ_dajzoznam_ttTypyRZRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisRegistratura\VysledkySpisov_dajzoznam_ttVysledkySpisovRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisSystem\DAJZAZNAM_ttHodnotyRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisSystem\DAJZAZNAM_ZOZNAMHODNOT_ttPoliaRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisSystem\MIS_System_WS.wsdl" />
+    <None Include="Web References\MisSystem\NAJDIZAZNAM_ttHodnotyRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisSystem\NAJDIZAZNAM_ttZaznamyRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisSystem\ORGANIZACNEJEDNOTKYUZIVATELA_DAJZOZNAM_ttOrganizacneJednotkyUzivatelaRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisSystem\ORGANIZACNEJEDNOTKY_DAJZOZNAM_ttOrganizacneJednotkyRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\MisSystem\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\MisSystem\ZOZNAMUZIVATELOV_DAJZOZNAM_ttZoznamUzivatelovRow.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ConfigurationDlg.resx">
+      <DependentUpon>ConfigurationDlg.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="Resources\Brushes.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Resources\Colors\Brushes.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Resources\Colors\Colors.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Resources\Styles\Styles.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Resources\Styles\Window.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\BatchEditorView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\ConfigurationExekucieView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\ConfigurationView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\Images\TitleLogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\Images\ValidationError.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="X:\Projects\Konsolidacna\SpracovanieDoslejElektronickejPosty\RegistraturaWSDLsluzby\MISRegistratira.wsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\MisRegistratura\</RelPath>
+      <UpdateFromURL>X:\Projects\Konsolidacna\SpracovanieDoslejElektronickejPosty\RegistraturaWSDLsluzby\MISRegistratira.wsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Gradient_GScan_Konsolidacna_Plugin_MisRegistratura_MIS_Registratura_WSService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="X:\Projects\Konsolidacna\SpracovanieDoslejElektronickejPosty\RegistraturaWSDLsluzby\MISSystem.wsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\MisSystem\</RelPath>
+      <UpdateFromURL>X:\Projects\Konsolidacna\SpracovanieDoslejElektronickejPosty\RegistraturaWSDLsluzby\MISSystem.wsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Gradient_GScan_Konsolidacna_Plugin_MisSystem_MIS_System_WSService</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Images\Cancel.png" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="Externs\ar\GScan.Plugins.Assets.resources.dll" />
+    <Content Include="Externs\ar\GScanEnterprise.Assets.resources.dll" />
+    <Content Include="Externs\Aspose.Pdf.dll" />
+    <Content Include="Externs\Aspose.Pdf.xml" />
+    <Content Include="Externs\CreateColorMultiTiff.exe" />
+    <Content Include="Externs\cs-CZ\GRADIENT.Licence.resources.dll" />
+    <Content Include="Externs\cs-CZ\GScan.Plugins.Assets.resources.dll" />
+    <Content Include="Externs\cs-CZ\GScanEnterprise.Assets.resources.dll" />
+    <Content Include="Externs\cs\Gradient.GBU.Client.resources.dll" />
+    <Content Include="Externs\cs\GScanEnterprise.Assets.resources.dll" />
+    <Content Include="Externs\cs\GViewer.resources.dll" />
+    <Content Include="Externs\DevExpress.Data.v11.2.dll" />
+    <Content Include="Externs\de\GRADIENT.Licence.resources.dll" />
+    <Content Include="Externs\de\GScan.Plugins.Assets.resources.dll" />
+    <Content Include="Externs\de\GScanEnterprise.Assets.resources.dll" />
+    <Content Include="Externs\de\System.Windows.Interactivity.resources.dll" />
+    <Content Include="Externs\DocumentAssembly.dll" />
+    <Content Include="Externs\en\Gradient.GBU.Client.resources.dll" />
+    <Content Include="Externs\en\GViewer.resources.dll" />
+    <Content Include="Externs\en\System.Windows.Interactivity.resources.dll" />
+    <Content Include="Externs\es\GRADIENT.Licence.resources.dll" />
+    <Content Include="Externs\es\GScan.Plugins.Assets.resources.dll" />
+    <Content Include="Externs\es\GScanEnterprise.Assets.resources.dll" />
+    <Content Include="Externs\es\System.Windows.Interactivity.resources.dll" />
+    <Content Include="Externs\ExtendedImagingTool.dll" />
+    <Content Include="Externs\ExtendedImagingTool.pdb" />
+    <Content Include="Externs\fr\GRADIENT.Licence.resources.dll" />
+    <Content Include="Externs\fr\GScan.Plugins.Assets.resources.dll" />
+    <Content Include="Externs\fr\GScanEnterprise.Assets.resources.dll" />
+    <Content Include="Externs\fr\System.Windows.Interactivity.resources.dll" />
+    <Content Include="Externs\Gradient.Accessories.dll" />
+    <Content Include="Externs\Gradient.Classification.dll" />
+    <Content Include="Externs\Gradient.CloudStorageLibrary.dll" />
+    <Content Include="Externs\Gradient.CloudStorageLibrary.pdb" />
+    <Content Include="Externs\Gradient.Common.dll" />
+    <Content Include="Externs\Gradient.DocumentTemplateMatching.dll" />
+    <Content Include="Externs\Gradient.GBU.Client.dll" />
+    <Content Include="Externs\Gradient.GBU.Client.pdb" />
+    <Content Include="Externs\Gradient.GBU.DataContracts.dll" />
+    <Content Include="Externs\Gradient.GBU.DataContracts.pdb" />
+    <Content Include="Externs\Gradient.General.Logging.dll" />
+    <Content Include="Externs\Gradient.General.Logging.pdb" />
+    <Content Include="Externs\Gradient.General.Logging.xml" />
+    <Content Include="Externs\Gradient.General.SecuritySupportProviderInterface.dll" />
+    <Content Include="Externs\Gradient.General.SecuritySupportProviderInterface.pdb" />
+    <Content Include="Externs\Gradient.General.SecuritySupportProviderInterface.xml" />
+    <Content Include="Externs\Gradient.General.Utilities.Configuration.dll" />
+    <Content Include="Externs\Gradient.General.Utilities.Configuration.pdb" />
+    <Content Include="Externs\Gradient.General.Utilities.Configuration.xml" />
+    <Content Include="Externs\Gradient.General.Utilities.Cryptography.dll" />
+    <Content Include="Externs\Gradient.General.Utilities.Cryptography.pdb" />
+    <Content Include="Externs\Gradient.General.Utilities.Cryptography.xml" />
+    <Content Include="Externs\Gradient.General.Utilities.Database.dll" />
+    <Content Include="Externs\Gradient.General.Utilities.Database.pdb" />
+    <Content Include="Externs\Gradient.General.Utilities.Database.Structure.dll" />
+    <Content Include="Externs\Gradient.General.Utilities.Database.Structure.pdb" />
+    <Content Include="Externs\Gradient.General.Utilities.Database.Structure.xml" />
+    <Content Include="Externs\Gradient.General.Utilities.Database.xml" />
+    <Content Include="Externs\Gradient.General.Utilities.Serialization.dll" />
+    <Content Include="Externs\Gradient.General.Utilities.Serialization.pdb" />
+    <Content Include="Externs\Gradient.General.Utilities.Serialization.xml" />
+    <Content Include="Externs\Gradient.GScan.Configurator.Controls.dll" />
+    <Content Include="Externs\Gradient.GScan.Configurator.Controls.pdb" />
+    <Content Include="Externs\Gradient.GScan.UniversalImportPlugin.dll" />
+    <Content Include="Externs\Gradient.GScan.UniversalImportPlugin.pdb" />
+    <Content Include="Externs\Gradient.GScanService.Client.dll" />
+    <Content Include="Externs\Gradient.GScanService.Verification.Data.dll" />
+    <Content Include="Externs\Gradient.GScanServiceData.DataContracts.dll" />
+    <Content Include="Externs\Gradient.GScanServiceData.dll" />
+    <Content Include="Externs\GRADIENT.IDCapture.Licence.Extension.dll" />
+    <Content Include="Externs\Gradient.Invoice.Validation.Plugin.dll" />
+    <Content Include="Externs\Gradient.Invoice.Validation.Plugin.pdb" />
+    <Content Include="Externs\GRADIENT.Licence.Data.dll" />
+    <Content Include="Externs\GRADIENT.Licence.dll" />
+    <Content Include="Externs\GRADIENT.LicenceServer.Client.dll" />
+    <Content Include="Externs\GRADIENT.LicenceServer.Extension.dll" />
+    <Content Include="Externs\Gradient.LocalitySensitiveHashing.dll" />
+    <Content Include="Externs\Gradient.MultiObjectsProcessor.dll" />
+    <Content Include="Externs\Gradient.MultiObjectsProcessor.pdb" />
+    <Content Include="Externs\Gradient.ObjectSerializer.dll" />
+    <Content Include="Externs\Gradient.ObjectSerializer.pdb" />
+    <Content Include="Externs\Gradient.OCR.Common.dll" />
+    <Content Include="Externs\Gradient.OCR.Data.dll" />
+    <Content Include="Externs\Gradient.OCR.Engine.dll" />
+    <Content Include="Externs\Gradient.OCR.EngineWrapper.dll" />
+    <Content Include="Externs\Gradient.OCR.FreeText.dll" />
+    <Content Include="Externs\Gradient.OCR.TableDetection.dll" />
+    <Content Include="Externs\Gradient.OCR.WCF.dll" />
+    <Content Include="Externs\Gradient.UserManagement.Client.dll" />
+    <Content Include="Externs\Gradient.UserManagement.Client.pdb" />
+    <Content Include="Externs\Gradient.UserManagement.Client.xml" />
+    <Content Include="Externs\Gradient.UserManagement.Metadata.dll" />
+    <Content Include="Externs\Gradient.UserManagement.Metadata.pdb" />
+    <Content Include="Externs\Gradient.UserManagement.Metadata.xml" />
+    <Content Include="Externs\Gradient.UserManagement.Query.dll" />
+    <Content Include="Externs\Gradient.UserManagement.Query.pdb" />
+    <Content Include="Externs\Gradient.UserManagement.Query.xml" />
+    <Content Include="Externs\Gradient.UserManagement.Services.dll" />
+    <Content Include="Externs\Gradient.UserManagement.Services.pdb" />
+    <Content Include="Externs\GScan.Plugins.Assets.dll" />
+    <Content Include="Externs\GScan.Plugins.Assets.pdb" />
+    <Content Include="Externs\GScanEnterprise.Assets.dll" />
+    <Content Include="Externs\GScanEnterprise.Assets.pdb" />
+    <Content Include="Externs\GScanInterfaces.dll" />
+    <Content Include="Externs\GScanInterfaces.pdb" />
+    <Content Include="Externs\GScanService.UserManagement.Helper.dll" />
+    <Content Include="Externs\GscanServiceInterfaces1.dll" />
+    <Content Include="Externs\GscanServiceLogger.dll" />
+    <Content Include="Externs\GViewer.dll" />
+    <Content Include="Externs\GViewer.pdb" />
+    <Content Include="Externs\ImageControlLib.dll" />
+    <Content Include="Externs\img.dll" />
+    <Content Include="Externs\Indexer.GScanExtension.dll" />
+    <Content Include="Externs\Indexer.GScanExtension.Export.dll" />
+    <Content Include="Externs\Indexer.GScanExtension.Export.pdb" />
+    <Content Include="Externs\Indexer.GScanExtension.pdb" />
+    <Content Include="Externs\Indexer.OCRZone.Win32Hoster.dll" />
+    <Content Include="Externs\Indexer.OCRZone.Win32Hoster.pdb" />
+    <Content Include="Externs\Interop.FREngine.dll" />
+    <Content Include="Externs\it\GRADIENT.Licence.resources.dll" />
+    <Content Include="Externs\it\GScan.Plugins.Assets.resources.dll" />
+    <Content Include="Externs\it\GScanEnterprise.Assets.resources.dll" />
+    <Content Include="Externs\it\System.Windows.Interactivity.resources.dll" />
+    <Content Include="Externs\ja\System.Windows.Interactivity.resources.dll" />
+    <Content Include="Externs\ko\System.Windows.Interactivity.resources.dll" />
+    <Content Include="Externs\Lucene.Net.Analysis.Common.dll" />
+    <Content Include="Externs\Lucene.Net.dll" />
+    <Content Include="Externs\Microsoft.IdentityModel.Clients.ActiveDirectory.dll" />
+    <Content Include="Externs\Microsoft.IdentityModel.Clients.ActiveDirectory.xml" />
+    <Content Include="Externs\Numbers.dll" />
+    <Content Include="Externs\OMRRecognizer.dll" />
+    <Content Include="Externs\OMRRecognizer.pdb" />
+    <Content Include="Externs\pt\GRADIENT.Licence.resources.dll" />
+    <Content Include="Externs\pt\GScan.Plugins.Assets.resources.dll" />
+    <Content Include="Externs\pt\GScanEnterprise.Assets.resources.dll" />
+    <Content Include="Externs\ro\GViewer.resources.dll" />
+    <Content Include="Externs\ru-RU\GRADIENT.Licence.resources.dll" />
+    <Content Include="Externs\ru-RU\GScan.Plugins.Assets.resources.dll" />
+    <Content Include="Externs\ru-RU\GScanEnterprise.Assets.resources.dll" />
+    <Content Include="Externs\ru\GViewer.resources.dll" />
+    <Content Include="Externs\ScanToolSupport.dll" />
+    <Content Include="Externs\ScanToolSupport.pdb" />
+    <Content Include="Externs\sk-SK\GRADIENT.Licence.resources.dll" />
+    <Content Include="Externs\sk-SK\GScan.Plugins.Assets.resources.dll" />
+    <Content Include="Externs\sk-SK\GScanEnterprise.Assets.resources.dll" />
+    <Content Include="Externs\sk\Gradient.GScan.Configurator.Controls.resources.dll" />
+    <Content Include="Externs\sk\GViewer.resources.dll" />
+    <Content Include="Externs\sr\GViewer.resources.dll" />
+    <Content Include="Externs\System.Windows.Interactivity.dll" />
+    <Content Include="Externs\System.Windows.Interactivity.xml" />
+    <Content Include="Externs\uk\GRADIENT.Licence.resources.dll" />
+    <Content Include="Externs\uk\GScan.Plugins.Assets.resources.dll" />
+    <Content Include="Externs\uk\GScanEnterprise.Assets.resources.dll" />
+    <Content Include="Externs\ViewModelSupport.dll" />
+    <Content Include="Externs\ViewModelSupport.pdb" />
+    <Content Include="Externs\zh-Hans\System.Windows.Interactivity.resources.dll" />
+    <Content Include="Externs\zh-Hant\System.Windows.Interactivity.resources.dll" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(GradientMSBuildToolkitCSharpProjectTargets)" Condition="'$(GradientMSBuildToolkitCSharpProjectTargets)' != ''" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+  <Target Name="AfterBuild">
+    <!--<ItemGroup>
+      <FilesToCopy Include="$(TargetDir)*.dll" />
+      <FilesToCopy Include="$(TargetDir)*.pdb" />
+    </ItemGroup>
+    <Copy SourceFiles="@(FilesToCopy)" DestinationFiles="@(FilesToCopy -> 'C:\Program Files\GScan2.0\DocumentTypes\Interfaces\%(RecursiveDir)%(Filename)%(Extension)')" Condition="'$(SolutionBuild)' == 'True' AND %(Filename) != 'Dtk.BarReader' AND %(Filename) != 'GScanInterfaces' AND %(Filename) != 'ExtendedImagingTool' AND %(Filename) != 'Gradient.OCR.Common' AND %(Filename) != 'Gradient.OCR.Data' AND %(Filename) != 'Gradient.OCR.Engine' AND %(Filename) != 'Gradient.OCR.EngineWrapper' AND %(Filename) != 'Gradient.OCR.FreeText' AND %(Filename) != 'Gradient.OCR.WCF' AND %(Filename) != 'Gradient.GScan.Configurator.Controls'" />-->
+  </Target>
+</Project>

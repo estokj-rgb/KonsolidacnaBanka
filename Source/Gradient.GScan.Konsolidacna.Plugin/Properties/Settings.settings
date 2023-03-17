@@ -1,0 +1,12 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Gradient.GScan.Konsolidacna.Plugin.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="Gradient_GScan_Konsolidacna_Plugin_MisRegistratura_MIS_Registratura_WSService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://SKMISSOAP2TEST.SKDOMAIN.SK:8081/wsa/MIS</Value>
+    </Setting>
+    <Setting Name="Gradient_GScan_Konsolidacna_Plugin_MisSystem_MIS_System_WSService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://SKMISSOAP2TEST.SKDOMAIN.SK:8081/wsa/MIS</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

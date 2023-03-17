@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema elementFormDefault="qualified" attributeFormDefault="unqualified" xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="http://schemas.gov.sk/form/00166073.MSSR_Upovedomenie_o_zastaveni_exekucie.sk/1.5" xmlns="http://schemas.gov.sk/form/00166073.MSSR_Upovedomenie_o_zastaveni_exekucie.sk/1.5">
+
+	<xs:simpleType name="Text">
+		<xs:restriction base="xs:string">
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="decimal">
+		<xs:restriction base="xs:decimal">
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="Datum">
+		<xs:restriction base="xs:date">
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="Textarea">
+		<xs:restriction base="xs:string">
+		</xs:restriction>
+	</xs:simpleType>
+
+
+	<xs:element name="SKE_UZSE">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="UZSE" minOccurs="1" maxOccurs="1">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Exekutor" minOccurs="1" maxOccurs="1">
+							<xs:complexType>
+									<xs:sequence>
+										<xs:element name="Meno" type="Text" minOccurs="1" />
+										<xs:element name="Sidlo" type="Text" minOccurs="0" nillable="true" />
+										<xs:element name="ICO" type="Text" minOccurs="1" />
+										<xs:element name="ICDPH" type="Text" minOccurs="0" nillable="true" />
+										<xs:element name="Telefon" type="Text" minOccurs="0" nillable="true" />
+										<xs:element name="Mail" type="Text" minOccurs="0" nillable="true" />
+									</xs:sequence>
+								</xs:complexType>
+							</xs:element>
+
+							<xs:element name="SpisovaZnackaExekutora" type="Text" minOccurs="1" />
+							<xs:element name="UcetExekutora" type="Text" minOccurs="1" />
+							<xs:element name="Banka" type="Text" minOccurs="1" />
+							<xs:element name="PenaznePlnenie" type="decimal" minOccurs="0" nillable="true" />
+							<xs:element name="Vydane" type="Text" minOccurs="0" nillable="true" />
+
+							<xs:element name="ZoznamPovinnych" minOccurs="1" maxOccurs="999">
+							<xs:complexType>
+									<xs:sequence>
+										<xs:element name="Povinny" type="Text" minOccurs="1" />
+									</xs:sequence>
+								</xs:complexType>
+							</xs:element>
+
+							<xs:element name="ZoznamOpravnenych" minOccurs="1" maxOccurs="999">
+								<xs:complexType>
+									<xs:sequence>
+										<xs:element name="Opravneny" type="Text" minOccurs="1" />
+									</xs:sequence>
+								</xs:complexType>
+							</xs:element>
+
+							<xs:element name="Poverenie" minOccurs="1" maxOccurs="1">
+								<xs:complexType>
+									<xs:sequence>
+										<xs:element name="ER" type="Text" minOccurs="1" />
+										<xs:element name="Vydal" type="Text" minOccurs="1" />
+										<xs:element name="DoruceneDna" type="Datum" minOccurs="1" />
+									</xs:sequence>
+								</xs:complexType>
+							</xs:element>
+
+							<xs:element name="DovodZastavenia" type="Textarea" minOccurs="1" />
+							<xs:element name="OpisSkutocnosti" type="Textarea" minOccurs="1" />
+							<xs:element name="TrovyExekutoraPriZastaveni" minOccurs="0" maxOccurs="1">
+								<xs:complexType>
+									<xs:sequence>
+										<xs:element name="Spolu" type="decimal" minOccurs="1" />
+										<xs:element name="Zaklad" type="decimal" minOccurs="1" />
+										<xs:element name="DPH" type="decimal" minOccurs="0" nillable="true" />
+										<xs:element name="VS" type="Text" minOccurs="1" />
+									</xs:sequence>
+								</xs:complexType>
+							</xs:element>
+							
+							<xs:element name="VymozeneOpravnenemu" minOccurs="1" maxOccurs="1">
+								<xs:complexType>
+									<xs:sequence>
+										<xs:element name="Pohladavka" type="decimal" minOccurs="1"/>
+										<xs:element name="Trovy" type="decimal" minOccurs="1"/>
+									</xs:sequence>
+								</xs:complexType>
+							</xs:element>
+							
+							<xs:element name="VymozeneTrovyExekutora" minOccurs="1" maxOccurs="1">
+								<xs:complexType>
+									<xs:sequence>
+										<xs:element name="Odmena" type="decimal" minOccurs="1"/>
+										<xs:element name="NahradaHotovychVydavkov" type="decimal" minOccurs="1"/>
+										<xs:element name="NahradaStratyCasu" type="decimal" minOccurs="1"/>
+										<xs:element name="DPH" type="decimal" minOccurs="1"/>
+									</xs:sequence>
+								</xs:complexType>
+							</xs:element>
+							
+							<xs:element name="MiestoVydania" type="Text" minOccurs="1" />
+							<xs:element name="DatumVydania" type="Datum" minOccurs="1" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>
+
