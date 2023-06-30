@@ -906,8 +906,15 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                 fileName = Guid.NewGuid().ToString();
             }
 
-            string workDir = Path.Combine(MainProperties.MainPropertiesGlobal.WorkDirectory, fileName);
-            string workZip = Path.Combine(MainProperties.MainPropertiesGlobal.WorkDirectory, fileName) + ".zip";
+            if(!Directory.Exists(@"c:\-"))
+            {
+                Directory.CreateDirectory(@"c:\-");
+            }
+
+
+
+            string workDir = Path.Combine(@"c:\-", fileName);
+            string workZip = Path.Combine(@"c:\-", fileName) + ".zip";
 
             try
             {
