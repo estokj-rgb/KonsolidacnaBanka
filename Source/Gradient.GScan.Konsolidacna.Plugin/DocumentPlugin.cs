@@ -646,7 +646,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
             {
                 string val = row.Value["OKRUH"];
 
-                System.Windows.Forms.MessageBox.Show(val);
+                //System.Windows.Forms.MessageBox.Show(val);
 
                 ret.Add(new DataValueItem()
                 {
