@@ -1922,7 +1922,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
 
                 lastIndexer = indexer;
 
-                CreateOdberatelAddressItem(indexer);                
+                CreateOdberatelAddressItem(indexer);
 
                 if (docInfo.Confirmed)
                 {
@@ -1942,7 +1942,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                 }
 
                 bool postupcaGlobal = false;
-                
+
                 foreach (var documentInfo in batchInfo.Documents)
                 {
                     string xmlDataPath = DocumentObject.GetDataFilePath(documentInfo);
@@ -1956,7 +1956,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                         if (odPostupcuCheck3 != null && odPostupcuCheck3.Items != null && odPostupcuCheck3.Items.SelectedItem != null && odPostupcuCheck3.Items.SelectedItem.Id == "1")
                         {
                             postupcaGlobal = true;
-                                                        
+
                             returnValueFromInvoices = false;
                             break;
                         }
@@ -2472,7 +2472,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                         MapExToDlzniziByDodavatelID(indexer);
                     }
                 }
-                
+
 
                 bool odPOstupcuState = false;
 
@@ -2516,7 +2516,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                             string postupcaICO = postupca.TrimStart('0');
 
                             if (postupcaICO == senderID)
-                            {   
+                            {
                                 foreach (var documentInfo in batchInfo.Documents)
                                 {
                                     string recoPath = OCRObject.GetRecoResultDataFilePath(documentInfo);
@@ -2721,7 +2721,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                                         }
                                     }
                                 }
-                                
+
 
                                 break;
                             }
@@ -2729,14 +2729,14 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                     }
                 }
 
-                if(postupcaGlobal)
+                if (postupcaGlobal)
                 {
                     odPOstupcuState = true;
                 }
 
                 ComboBoxItemViewModel odPostupcuCheck = indexer["OdPostupcuCheck", null] as ComboBoxItemViewModel;
 
-                if( odPostupcuCheck != null )
+                if (odPostupcuCheck != null)
                 {
                     indexer.ControlItems.Remove(odPostupcuCheck);
                 }
@@ -4751,7 +4751,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                                 }
                             }
 
-                            if (dlznici != null && dlznici.Count == 1 && dlznici[0] != null && dlznici[0]["fopo"] != null )
+                            if (dlznici != null && dlznici.Count == 1 && dlznici[0] != null && dlznici[0]["fopo"] != null)
                             {
                                 string povinnyDruhOsoby = dlznici[0]["fopo"].ToUpper();
 
@@ -8612,6 +8612,90 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                     byICO = false;
                     byRc = false;
                     byDatumNarodenia = true;
+
+                    List<DataRow> dlzniciTemp = new List<DataRow>();
+
+                    if (!string.IsNullOrEmpty(menoDlznika))
+                    {
+                        string menoDlznikaTemp = TextSupport.RemoveDiacritics(menoDlznika.ToLower().Trim(), false);
+
+                        foreach (var dlznik in dlznici)
+                        {
+                            string searchText = dlznik["s_partner_nazov"];
+
+                            searchText = TextSupport.RemoveDiacritics(searchText.ToLower().Trim(), false);
+
+                            if (string.IsNullOrEmpty(searchText))
+                            {
+                                continue;
+                            }
+
+                            string[] parts = searchText.Split(new char[] { ' ' });
+
+                            string reverseString = string.Empty;
+
+                            foreach (var part in parts)
+                            {
+                                reverseString = part + ' ' + reverseString;
+                            }
+
+                            reverseString = TextSupport.RemoveDiacritics(reverseString.Trim().ToLower(), false);
+
+                            int diff = int.MaxValue;
+                            int reverseDiff = int.MaxValue;
+
+                            int maxDiff = 2;
+
+                            if (menoDlznika.Length > 8)
+                            {
+                                maxDiff = 3;
+                            }
+
+                            if (menoDlznika.Length > 15)
+                            {
+                                maxDiff = 4;
+                            }
+
+                            try
+                            {
+                                diff = PhrasesBrowser.CheckStringDifference(menoDlznikaTemp, searchText, maxDiff);
+                            }
+                            catch (Exception)
+                            {
+                                //throw new Exception("word: " + word + ", phraseWord: " + phraseWord + ", maxDiff: " + maxDiff.ToString(), ex);
+                            }
+
+                            try
+                            {
+                                reverseDiff = PhrasesBrowser.CheckStringDifference(menoDlznikaTemp, reverseString, maxDiff);
+                            }
+                            catch (Exception)
+                            {
+                                //throw new Exception("word: " + word + ", phraseWord: " + phraseWord + ", maxDiff: " + maxDiff.ToString(), ex);
+                            }
+
+                            if (diff >= 0 && diff <= maxDiff && diff <= Math.Ceiling(menoDlznikaTemp.Length / 2.0) && diff <= Math.Ceiling(searchText.Length / 2.0))
+                            {
+                                dlzniciTemp.Add(dlznik);
+                            }
+                            else
+                            {
+                                if (reverseDiff >= 0 && reverseDiff <= maxDiff && reverseDiff <= Math.Ceiling(menoDlznikaTemp.Length / 2.0) && reverseDiff <= Math.Ceiling(reverseString.Length / 2.0))
+                                {
+                                    dlzniciTemp.Add(dlznik);
+                                }
+                            }
+                        }
+                    }
+
+                    if( dlzniciTemp.Count == 1)
+                    {
+                        exactFound = true;
+
+                        dlznici.Clear();
+                        dlznici.Add(dlzniciTemp[0]);
+                        validated = true;
+                    }
                 }
             }
 
