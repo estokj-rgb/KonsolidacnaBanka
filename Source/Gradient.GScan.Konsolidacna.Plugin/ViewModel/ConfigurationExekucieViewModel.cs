@@ -716,7 +716,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin.ViewModel
 
             try
             {
-                if (data.ZnizenaDan <= 0)
+                if (data.GetZnizenaDan(null) <= 0)
                 {
                     GScanEnterprise.Assets.Dialogs.MyMessageBox.Show("Znížená daň, musí obsahovať hodnotu vyššiu ako 0!", GScanEnterprise.Assets.Strings.MainWindow.MainTitle, true);
                     return false;
@@ -730,7 +730,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin.ViewModel
 
             try
             {
-                if (data.ZvysenaDan <= 0)
+                if (data.GetZvysenaDan(null) <= 0)
                 {
                     GScanEnterprise.Assets.Dialogs.MyMessageBox.Show("Zvýšená daň, musí obsahovať hodnotu vyššiu ako 0!", GScanEnterprise.Assets.Strings.MainWindow.MainTitle, true);
                     return false;

@@ -1018,11 +1018,11 @@ namespace Gradient.GScan.Konsolidacna.Plugin
 
                 if (button.FieldName == "InvoiceButtons_10")
                 {
-                    vatRate = 10;
+                    vatRate = 5;
                 }
                 if (button.FieldName == "InvoiceButtons_20")
                 {
-                    vatRate = 20;
+                    vatRate = 23;
                 }
                 if (invoiceItems != null)
                 {
@@ -1101,11 +1101,11 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                 }
                 if (button.FieldName == "InvoiceButtons_10" && button.IndexerControl != null)
                 {
-                    SetVatSummaryLine(button, button.IndexerControl["TotalSum", string.Empty] as TextBoxItemViewModel, 10);
+                    SetVatSummaryLine(button, button.IndexerControl["TotalSum", string.Empty] as TextBoxItemViewModel, 5);
                 }
                 if (button.FieldName == "InvoiceButtons_20" && button.IndexerControl != null)
                 {
-                    SetVatSummaryLine(button, button.IndexerControl["TotalSum", string.Empty] as TextBoxItemViewModel, 20);
+                    SetVatSummaryLine(button, button.IndexerControl["TotalSum", string.Empty] as TextBoxItemViewModel, 23);
                 }
             }
         }
@@ -2848,22 +2848,22 @@ namespace Gradient.GScan.Konsolidacna.Plugin
 
                     btns.Columns.Add(new ButtonItemViewModel()
                     {
-                        ButtonImageDataBase64String = @"iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAdUlEQVR42u3TQQ7AIAgEQP3/o+2VGGUXxHpZjiAwabW3x9EFEEAAAQQA9QHOoro9s6x7ANu4GoLqcHlUPeciwG3cAlDLTwE2l1peAWD6fgPsfoMLqgJEL2gpIPtE/U9DDmHyaYAdFFnO9NKA6yGAAAII8BzwARI/LyHXSlX3AAAAAElFTkSuQmCC",
+                        ButtonImageDataBase64String = @"iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAASBJREFUWEft1rEuBVEQBuDv9p5Eq9GpJRQSpVCLUkGjp/AICpVGIkGp8QBaD6DxAh6ASfYkY92z18qNbc5JttnMnPn/f/6Z3ZmJz2zi+hqApkBToCkwpMA27tOiOsVFZXFdYx9vWMd7FxfvXwfyqotoBY+4xMPXs4Y77OClByKAHmMLR1jFQZdzhj181DZuTYEoeIXNHpvbDlC+LwDsdkVPEoBgPy/+G5YagMyqoK/J2VcgCjxhIfsIHAMgs+sr2vfA+W/YLxNABhTtC/aHuMEGnjuP/PDCGAUWOjo5P3ofp3ijmrsME85jH87PE1FtXw3AmDHMALLz83SMViAuDdRhpnKGFlHElN6XuS8k/uSBf/tTax+jpkBToCnQFJhcgU+XvkwhaO1g7AAAAABJRU5ErkJggg==",
                         ButtonLabel = "Prepočítať sumy podľa DPH 0 %",
                         FieldName = "InvoiceButtons_0"
                     });
 
                     btns.Columns.Add(new ButtonItemViewModel()
                     {
-                        ButtonImageDataBase64String = @"iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAf0lEQVR42u3VQRKAIAgFULj/oWlbKMFvRFt8dw4DvDRV5fBQAggggAAC3NwSmL3kVuJDDwWS74kzaBaffqC6ALIyFtSoAKFGKwDh1q4E+JVMm3cApFhvCyDahkdOF6D8f3QAoCOKXESfznkV4O8BSQqh+DD3d28BAQQQQMD2cQE6xjohPuRmtAAAAABJRU5ErkJggg==",
-                        ButtonLabel = "Prepočítať sumy podľa DPH 10 %",
+                        ButtonImageDataBase64String = @"iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAASVJREFUWEft1iFOxEAUh/HfehQOwQWwGBRcAFAIBAFNkAgwKAx4LkBCsgYFJBgMeCwHwHABgoaXTJNJYbrths2aqWxnOl+/938vHZnzNZrz+SpANVANVANdBrZwlw2qL6zj9Y/hdY19vGMNH2lN3H/DZWngdQGcpE3Fzel5gB5jE0dYwQFWcYY9fE4DEPS3Py+6nzCuA2AnHRrQDUCv/SUDC7jBeUF5ztQ2EM+e+nx9LCwBLOERi1hOp5121LKdgYue9ooAUb8X7GYl6KU0q/0hxtjAc8rIrywMmQN5fbti0YDGmiYbxW4YChAv7eqKPPl5RxThSwARrKusp/uGMi9T3h1TGWgPou0JLdnu+4B++M8MzOTvbUgGKkA1UA1UA9XATAx8AxpLQCFZCeU6AAAAAElFTkSuQmCC",
+                        ButtonLabel = "Prepočítať sumy podľa DPH 5 %",
                         FieldName = "InvoiceButtons_10"
                     });
 
                     btns.Columns.Add(new ButtonItemViewModel()
                     {
-                        ButtonImageDataBase64String = @"iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAhklEQVR42u2VwQ7AIAhD5f8/2t0WsgEtc5k7lJNihQcatbHZTAACEIAABODGk4SbQIPWvcbs6kjmI/BHGrR+i10dAQNVaRj9pwBhR94G8D6YvALoJusUAgGoy0MCZF08fUySpwDU/VipZqVb8B1oBSG7SAFElgXqJE/3/uovEIAABCCALXYAR5c8IZCikU4AAAAASUVORK5CYII=",
-                        ButtonLabel = "Prepočítať sumy podľa DPH 20 %",
+                        ButtonImageDataBase64String = @"iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAXRJREFUWEftla9KhUEQxX+3ij6AxQewajAJgkVQQTAoiD6ANoMWuwab1aBFm6CCRRBMFqsPYPEFLmbvgZ3LOOx+WOQrs3Dh8u38Oefsmd0BPa9Bz/1JAKlAKpAKeAXmgFdgolxOx8BZ+T8NvAEzlb14lx0Bp8A3sAi8lwB9nwX2fIIBsAYHwMPoZ2C2gBfgEXgqgGKsr6e8S2BllDMPHAKrwBRwA2wDXzUAay54WAKugA+ngs9r7QnACbADLLma+yXZFB3XaplwMrCOLO+ADSev7UcFNgEdZZW9kloApMhtOEPFi/kucB3P0iGMHlhusW8BUPN7YL34ofZgCojWL0NVAuUXYy9jCvwnsGBeiAoY+q7m6iOQF75Q41lXPa1n5w35YTwNHsBfmxsAc7iZNmLw7P1EeHMODYAfO42hX2bIc3ckXRNiucZezvfTUVXAzBVZ2GUUL6IuE6qGZ29zbz06PdA4yv/7nI9RKpAKpAKpQO8K/ADKXFQhjV8wewAAAABJRU5ErkJggg==",
+                        ButtonLabel = "Prepočítať sumy podľa DPH 23 %",
                         FieldName = "InvoiceButtons_20"
                     });
 
@@ -6079,6 +6079,8 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                     // try to search data in lines
                     Rectangle lineZoneToSearch = new Rectangle(0, line.Item1.Y, 10, line.Item1.Height); // zaujima ma iba vyska
 
+                    DateTimeItemViewModel vatDate = indexer["VATDate", null] as DateTimeItemViewModel;
+
                     // get numeric items in this lines
                     if (pageMapping.ContainsKey(line.Item6))
                     {
@@ -6107,8 +6109,8 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                                 });
 
                                 decimal nulovaDan = 0;
-                                decimal znizenaDan = ExekucieBatchPlugin.ConfigurationDataStatic.ZnizenaDan;
-                                decimal zvysenaDan = ExekucieBatchPlugin.ConfigurationDataStatic.ZvysenaDan;
+                                decimal znizenaDan = ExekucieBatchPlugin.ConfigurationDataStatic.GetZnizenaDan(vatDate?.Date);
+                                decimal zvysenaDan = ExekucieBatchPlugin.ConfigurationDataStatic.GetZvysenaDan(vatDate?.Date);
 
                                 List<RecognizedSum> vatRates = new List<RecognizedSum>();
                                 RecognizedSum zeroRate = null;
@@ -9688,6 +9690,8 @@ namespace Gradient.GScan.Konsolidacna.Plugin
             if (zakladZaD != null && zakladZnD != null && zakladBez != null && dPH_ZaD != null && dPH_ZnD != null &&
                 vatSummary != null)
             {
+                DateTimeItemViewModel vatDate = indexer["VATDate", null] as DateTimeItemViewModel;
+
                 Tuple<decimal, decimal, decimal, decimal> sumItem0 = null;
                 Tuple<decimal, decimal, decimal, decimal> sumItemZnizenaDan = null;
                 Tuple<decimal, decimal, decimal, decimal> sumItemZvysenaDan = null;
@@ -9742,7 +9746,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                                     sumItem0 = new Tuple<decimal, decimal, decimal, decimal>(sumWithoutVAT, vATRate, vATAmount, partialAmount);
                                 }
 
-                                if (vATRate == ExekucieBatchPlugin.ConfigurationDataStatic.ZnizenaDan)
+                                if (vATRate == ExekucieBatchPlugin.ConfigurationDataStatic.GetZnizenaDan(vatDate?.Date))
                                 {
                                     if (sumItemZnizenaDan != null)
                                     {
@@ -9752,7 +9756,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                                     sumItemZnizenaDan = new Tuple<decimal, decimal, decimal, decimal>(sumWithoutVAT, vATRate, vATAmount, partialAmount);
                                 }
 
-                                if (vATRate == ExekucieBatchPlugin.ConfigurationDataStatic.ZvysenaDan)
+                                if (vATRate == ExekucieBatchPlugin.ConfigurationDataStatic.GetZvysenaDan(vatDate?.Date))
                                 {
                                     if (sumItemZvysenaDan != null)
                                     {

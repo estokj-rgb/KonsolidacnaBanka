@@ -41,6 +41,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin.Registratura
             }
             else
             {
+                webObj.PreAuthenticate = true;
                 webObj.Credentials = new NetworkCredential(LogonName, Password, Domain);
             }
 
@@ -59,6 +60,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin.Registratura
             }
             else
             {
+                webObj.PreAuthenticate = true;
                 webObj.Credentials = new NetworkCredential(LogonName, Password, Domain);
             }
 

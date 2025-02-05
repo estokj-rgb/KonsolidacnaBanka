@@ -19,6 +19,7 @@ using Gradient.GScan.Konsolidacna.Plugin.MisSystem;
 using Gradient.GScan.Konsolidacna.Plugin.Registratura;
 using System.Collections;
 using System.Text.RegularExpressions;
+using System.Windows;
 
 namespace Gradient.GScan.Konsolidacna.Plugin
 {
@@ -1686,6 +1687,8 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                     DecimalItem dPH_ZaD = export.Value["DPH_ZaD"] as DecimalItem;
                     DecimalItem dPH_ZnD = export.Value["DPH_ZnD"] as DecimalItem;
 
+                    DateItem vatDate = export.Value["VATDate"] as DateItem;
+
                     zakladZaD.Value = 0;
                     zakladZnD.Value = 0;
                     zakladBez.Value = 0;
@@ -1703,7 +1706,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                         found = true;
                     }
 
-                    if (vatRateCol.Value.HasValue && vatRateCol.Value == ConfigurationDataStatic.ZnizenaDan)
+                    if (vatRateCol.Value.HasValue && vatRateCol.Value == ConfigurationDataStatic.GetZnizenaDan(vatDate?.Value))
                     {
                         zakladZnD.Value = withoutVatCol.Value;
                         dPH_ZnD.Value = vatCol.Value;
@@ -1714,7 +1717,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                         found = true;
                     }
 
-                    if (vatRateCol.Value.HasValue && vatRateCol.Value == ConfigurationDataStatic.ZvysenaDan)
+                    if (vatRateCol.Value.HasValue && vatRateCol.Value == ConfigurationDataStatic.GetZvysenaDan(vatDate?.Value))
                     {
                         zakladZaD.Value = withoutVatCol.Value;
                         dPH_ZaD.Value = vatCol.Value;
@@ -1876,6 +1879,8 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                     DecimalItem dPH_ZaD = export.Value["DPH_ZaD"] as DecimalItem;
                     DecimalItem dPH_ZnD = export.Value["DPH_ZnD"] as DecimalItem;
 
+                    DateItem vatDate = export.Value["VATDate"] as DateItem;
+
                     zakladZaD.Value = 0;
                     zakladZnD.Value = 0;
                     zakladBez.Value = 0;
@@ -1895,7 +1900,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                             found = true;
                         }
 
-                        if (vatRateCol.Value.HasValue && vatRateCol.Value == ConfigurationDataStatic.ZnizenaDan)
+                        if (vatRateCol.Value.HasValue && vatRateCol.Value == ConfigurationDataStatic.GetZnizenaDan(vatDate?.Value))
                         {
                             zakladZnD.Value += withoutVatCol.Value;
                             dPH_ZnD.Value += vatCol.Value;
@@ -1903,7 +1908,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                             found = true;
                         }
 
-                        if (vatRateCol.Value.HasValue && vatRateCol.Value == ConfigurationDataStatic.ZvysenaDan)
+                        if (vatRateCol.Value.HasValue && vatRateCol.Value == ConfigurationDataStatic.GetZvysenaDan(vatDate?.Value))
                         {
                             zakladZaD.Value += withoutVatCol.Value;
                             dPH_ZaD.Value += vatCol.Value;
@@ -1935,6 +1940,8 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                     DecimalItem dPH_ZaD = export.Value["DPH_ZaD"] as DecimalItem;
                     DecimalItem dPH_ZnD = export.Value["DPH_ZnD"] as DecimalItem;
 
+                    DateItem vatDate = export.Value["VATDate"] as DateItem;
+
                     zakladZaD.Value = 0;
                     zakladZnD.Value = 0;
                     zakladBez.Value = 0;
@@ -1952,7 +1959,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                         found = true;
                     }
 
-                    if (vatRateCol.Value.HasValue && vatRateCol.Value == ConfigurationDataStatic.ZnizenaDan)
+                    if (vatRateCol.Value.HasValue && vatRateCol.Value == ConfigurationDataStatic.GetZnizenaDan(vatDate?.Value))
                     {
                         zakladZnD.Value = withoutVatCol.Value;
                         dPH_ZnD.Value = vatCol.Value;
@@ -1963,7 +1970,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                         found = true;
                     }
 
-                    if (vatRateCol.Value.HasValue && vatRateCol.Value == ConfigurationDataStatic.ZvysenaDan)
+                    if (vatRateCol.Value.HasValue && vatRateCol.Value == ConfigurationDataStatic.GetZvysenaDan(vatDate ?.Value))
                     {
                         zakladZaD.Value = withoutVatCol.Value;
                         dPH_ZaD.Value = vatCol.Value;

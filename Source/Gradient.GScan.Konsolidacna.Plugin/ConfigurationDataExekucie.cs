@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics.Eventing.Reader;
 using System.Globalization;
 using System.Linq;
 using System.Text;
@@ -9,6 +10,8 @@ namespace Gradient.GScan.Konsolidacna.Plugin
 {
     public class ConfigurationDataExekucie
     {
+        readonly DateTime oldVatRatesDate = new DateTime(2025, 1, 1, 0, 0, 0);
+
         public string InvoicePluginConfigurationString { get; set; }
         public string LookupDBServerAndPortName { get; set; }
         public bool LookupDBServerAndPortNameValidated { get; set; }
@@ -50,7 +53,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
 
         public string AdresaSocialnaPoistovna { get; set; }
 
-        public string VybraniPostupcovia { get; set; }        
+        public string VybraniPostupcovia { get; set; }
 
         public int InvoiceSubDocTypeID { get; set; }
         public int RefundaciaSubDocTypeID { get; set; }
@@ -64,11 +67,15 @@ namespace Gradient.GScan.Konsolidacna.Plugin
 
         //public int IDSprava { get; set; }
 
-        public decimal ZnizenaDan
+        public decimal GetZnizenaDan(DateTime? vatDate)
         {
-            get
+            if (!vatDate.HasValue || vatDate.Value >= oldVatRatesDate )
             {
                 return decimal.Parse(ZnizenaDanString.Replace(",", "."), NumberStyles.AllowDecimalPoint, CultureInfo.InvariantCulture);
+            }
+            else
+            {
+                return 10;
             }
         }
 
@@ -96,11 +103,15 @@ namespace Gradient.GScan.Konsolidacna.Plugin
         }
 
 
-        public decimal ZvysenaDan
+        public decimal GetZvysenaDan(DateTime? vatDate)
         {
-            get
+            if (!vatDate.HasValue || vatDate.Value >= oldVatRatesDate)
             {
                 return decimal.Parse(ZvysenaDanString.Replace(",", "."), NumberStyles.AllowDecimalPoint, CultureInfo.InvariantCulture);
+            }
+            else
+            {
+                return 20;
             }
         }
 
