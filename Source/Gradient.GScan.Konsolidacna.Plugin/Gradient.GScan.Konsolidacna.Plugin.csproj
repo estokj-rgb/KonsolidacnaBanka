@@ -23,6 +23,8 @@
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=.</PathMap>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -32,6 +34,8 @@
     <DefineConstants>TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=.</PathMap>
   </PropertyGroup>
   <PropertyGroup>
     <StartupObject />
@@ -123,6 +127,10 @@
       <SpecificVersion>False</SpecificVersion>
       <HintPath>Externs\GScanInterfaces.dll</HintPath>
     </Reference>
+    <Reference Include="Aspose.Pdf, Version=7.0.0.0, Culture=neutral, PublicKeyToken=47b2d0fcacdd3eb6, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Externs\Aspose.Pdf.dll</HintPath>
+    </Reference>
     <Reference Include="Indexer.GScanExtension, Version=3.5.0.0, Culture=neutral, PublicKeyToken=52fa04a277708b7a, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>Externs\Indexer.GScanExtension.dll</HintPath>
@@ -197,6 +205,8 @@
     </Compile>
     <Compile Include="Registratura\RegistraturaSVC.cs" />
     <Compile Include="RZData.cs" />
+    <Compile Include="UBLInvoiceData.cs" />
+    <Compile Include="UBLInvoicePdfGenerator.cs" />
     <Compile Include="UPXMLData.cs" />
     <Compile Include="VendorData.cs" />
     <Compile Include="ViewModel\ConfigurationExekucieViewModel.cs" />

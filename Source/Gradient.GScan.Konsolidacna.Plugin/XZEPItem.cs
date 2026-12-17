@@ -73,6 +73,21 @@ namespace Gradient.GScan.Konsolidacna.Plugin
 
         public XZEPAttachment XmlAttachment { get; set; }
 
+        /// <summary>
+        /// Ak správa obsahuje validnú UBL 2.1 prílohu: "Invoice" alebo "CreditNote", inak prázdne.
+        /// </summary>
+        public string UblDocumentType { get; set; }
+
+        /// <summary>
+        /// Údaje z UBL faktúry / dobropisu (null, ak správa UBL neobsahuje). Plní sa aj pri getOnlyCountOfStreams.
+        /// </summary>
+        public UBLInvoiceData UblInvoice { get; set; }
+
+        /// <summary>
+        /// Id streamu (PDF vizualizácie) vytvoreného z UBL faktúry / dobropisu; prázdne, ak správa UBL neobsahuje.
+        /// </summary>
+        public string UblStreamId { get; set; }
+
         public XZEPItem()
         {
             Id = string.Empty;
@@ -87,6 +102,8 @@ namespace Gradient.GScan.Konsolidacna.Plugin
             MainMessageFormName = string.Empty;
 
             XmlAttachment = null;
+            UblDocumentType = string.Empty;
+            UblStreamId = string.Empty;
 
             XZEP = true;
             RefundacieMVSR = false;

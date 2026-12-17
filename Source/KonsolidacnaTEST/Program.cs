@@ -539,7 +539,11 @@ namespace KonsolidacnaTEST
                 RawWorkDirectory = @"C:\---\Konsol\InputDocs"
             };
 
-            string[] files = Directory.GetFiles(@"C:\---\Konsol\In", "*.xml");
+            string[] files = Directory.GetFiles(args.Length > 0 ? args[0] : @"C:\---\Konsol\In", "*.xml");
+
+            // UBL e-faktúry: súhrn + rozpis DPH podľa konfigurácie (zvýšená 23 %, znížená 5 %)
+            StringBuilder ublReport = new StringBuilder();
+            ublReport.AppendLine("Subor;Typ;Cislo;Dodavatel;ICO;Sadzby;ZakladZaD;DphZaD;ZakladZnD;DphZnD;ZakladBez;SumaSDPH;Polozky;NeznameSadzby");
 
             foreach (var filePath in files)
             {
@@ -567,6 +571,7 @@ namespace KonsolidacnaTEST
                 {
                     for (int i = 0; i < item.Streams.Count; i++)
                     {
+                        Console.WriteLine("STREAM " + Path.GetFileName(filePath) + " | " + item.Streams[i].FileName + " | IgnoreTemplateOCR=" + (!string.IsNullOrEmpty(item.UblStreamId) && item.Streams[i].Id == item.UblStreamId));
                         System.IO.File.WriteAllBytes(
                             Path.Combine(@"C:\---\Konsol\Out", item.Streams[i].FileName), item.Streams[i].BinaryData);
 
@@ -597,7 +602,38 @@ namespace KonsolidacnaTEST
 
                     //xmlNode.SetAttribute("InputMetadata", metadataStr);
                 }
+
+                if (item.UblInvoice != null)
+                {
+                    UBLInvoiceData d = item.UblInvoice;
+
+                    ObjectSerializer.Save<UBLInvoiceData>(Path.Combine(@"C:\---\Konsol\Out", Path.GetFileNameWithoutExtension(filePath) + ".ubl.dat.xml"), d);
+
+                    UBLVatBreakdown vat = UBLVatBreakdown.Compute(d, 23m, 5m);
+                    Func<decimal, string> f = v => v.ToString("0.00", CultureInfo.InvariantCulture);
+
+                    ublReport.AppendLine(string.Join(";", new string[]
+                    {
+                        Path.GetFileName(filePath),
+                        d.DocumentType,
+                        d.CisloFaktury,
+                        d.Dodavatel.Nazov,
+                        d.Dodavatel.ICO,
+                        string.Join("|", d.RekapitulaciaDPH.Select(t => f(t.Sadzba))),
+                        f(vat.ZakladZaD), f(vat.DphZaD), f(vat.ZakladZnD), f(vat.DphZnD), f(vat.ZakladBez),
+                        f(d.SumaSDPH),
+                        d.Polozky.Count.ToString(),
+                        string.Join("|", vat.UnknownRates.Select(r => f(r)))
+                    }));
+                }
+                else
+                {
+                    ublReport.AppendLine(Path.GetFileName(filePath) + ";(nie je UBL)");
+                }
             }
+
+            File.WriteAllText(@"C:\---\Konsol\Out\UBLReport.csv", ublReport.ToString(), Encoding.UTF8);
+            Console.WriteLine(ublReport.ToString());
         }
     }
 }

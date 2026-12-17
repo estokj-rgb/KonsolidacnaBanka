@@ -1351,6 +1351,126 @@ namespace Gradient.GScan.Konsolidacna.Plugin
             return string.Empty;
         }
 
+        #region UBL 2.1 (e-faktúra)
+
+        private const string UblInvoiceNs = "urn:oasis:names:specification:ubl:schema:xsd:Invoice-2";
+        private const string UblCreditNoteNs = "urn:oasis:names:specification:ubl:schema:xsd:CreditNote-2";
+
+        private static XmlSchemaSet ublSchemaSet = null;
+        private static readonly object ublSchemaLock = new object();
+
+        /// <summary>
+        /// Vráti "Invoice" / "CreditNote", ak je koreňový element UBL faktúra / dobropis, inak prázdny string.
+        /// </summary>
+        public static string GetUblDocumentType(byte[] xmlBinaryData)
+        {
+            try
+            {
+                using (MemoryStream ms = new MemoryStream(xmlBinaryData))
+                using (XmlReader reader = XmlReader.Create(ms))
+                {
+                    reader.MoveToContent();
+
+                    if (reader.LocalName == "Invoice" && reader.NamespaceURI == UblInvoiceNs)
+                        return "Invoice";
+
+                    if (reader.LocalName == "CreditNote" && reader.NamespaceURI == UblCreditNoteNs)
+                        return "CreditNote";
+                }
+            }
+            catch (Exception)
+            {
+            }
+
+            return string.Empty;
+        }
+
+        /// <summary>
+        /// Schémy sa načítavajú zo súborov (UZSE_schemas\UBL\maindoc + common), aby sa vyriešili relatívne xsd:import.
+        /// Podpriečinok UBL nečíta LoadUZSESchemas (GetFiles nie je rekurzívne).
+        /// </summary>
+        private static XmlSchemaSet GetUblSchemaSet()
+        {
+            if (ublSchemaSet == null)
+            {
+                lock (ublSchemaLock)
+                {
+                    if (ublSchemaSet == null)
+                    {
+                        System.Reflection.Assembly assembly = typeof(ImporterXZEP).Assembly;
+                        string ublRoot = Path.Combine(Path.GetDirectoryName(assembly.Location), "UZSE_schemas", "UBL");
+                        string maindoc = Path.Combine(ublRoot, "maindoc");
+                        string common = Path.Combine(ublRoot, "common");
+
+                        XmlSchemaSet set = new XmlSchemaSet();
+                        set.XmlResolver = new XmlUrlResolver();
+
+                        // xmldsig schéma obsahuje <!DOCTYPE>; pri automatickom importe ju .NET odmietne
+                        // (DTD zakázané) -> treba ju pridať vopred s DtdProcessing.Parse.
+                        XmlReaderSettings dtdSettings = new XmlReaderSettings
+                        {
+                            DtdProcessing = DtdProcessing.Parse,
+                            XmlResolver = new XmlUrlResolver()
+                        };
+
+                        using (XmlReader dsig = XmlReader.Create(Path.Combine(common, "UBL-xmldsig-core-schema-2.1.xsd"), dtdSettings))
+                        {
+                            set.Add("http://www.w3.org/2000/09/xmldsig#", dsig);
+                        }
+
+                        set.Add(UblInvoiceNs, Path.Combine(maindoc, "UBL-Invoice-2.1.xsd"));
+                        set.Add(UblCreditNoteNs, Path.Combine(maindoc, "UBL-CreditNote-2.1.xsd"));
+                        set.Compile();
+
+                        ublSchemaSet = set;
+                    }
+                }
+            }
+
+            return ublSchemaSet;
+        }
+
+        /// <summary>
+        /// Validuje UBL 2.1 faktúru / dobropis proti XSD. Vráti "Invoice" / "CreditNote" pri úspechu, inak prázdny string.
+        /// </summary>
+        public static string ValidateUbl(byte[] xmlBinaryData)
+        {
+            string docType = GetUblDocumentType(xmlBinaryData);
+
+            if (string.IsNullOrEmpty(docType))
+                return string.Empty;
+
+            try
+            {
+                XmlReaderSettings settings = new XmlReaderSettings
+                {
+                    ValidationType = ValidationType.Schema,
+                    Schemas = GetUblSchemaSet()
+                };
+
+                bool valid = true;
+                settings.ValidationEventHandler += (o, e) =>
+                {
+                    if (e.Severity == XmlSeverityType.Error)
+                        valid = false;
+                };
+
+                using (MemoryStream ms = new MemoryStream(xmlBinaryData))
+                using (XmlReader reader = XmlReader.Create(ms, settings))
+                {
+                    while (reader.Read()) { }
+                }
+
+                return valid ? docType : string.Empty;
+            }
+            catch (Exception)
+            {
+                return string.Empty;
+            }
+        }
+
+        #endregion
+
         static Dictionary<string, XmlSchema> uzseSchemas = null;
 
         private static XmlSchema GetSchema(string schemaId)
@@ -1397,6 +1517,14 @@ namespace Gradient.GScan.Konsolidacna.Plugin
 
             XmlDocument doc = new XmlDocument();
             doc.Load(bodyMessage);
+
+            // samostatná UBL e-faktúra / dobropis (napr. z prístupového bodu Peppol) – bez obálky SKTalk
+            if (doc.DocumentElement != null &&
+                (doc.DocumentElement.NamespaceURI == UblInvoiceNs || doc.DocumentElement.NamespaceURI == UblCreditNoteNs))
+            {
+                AddStandaloneUblStream(zepItem, getOnlyCountOfStreams, bodyMessage);
+                return;
+            }
 
             List<XmlNode> mainObjects = SelectNodes(doc, "Object");
 
@@ -1818,6 +1946,14 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                         }
                         else
                         {
+                            // UBL 2.1 e-faktúra / dobropis v prílohe
+                            string ublType = ValidateUbl(binaryData);
+
+                            if (!string.IsNullOrEmpty(ublType))
+                            {
+                                zepItem.UblDocumentType = ublType;
+                            }
+
                             using (MemoryStream memStream = new MemoryStream(binaryData))
                             {
                                 try
@@ -1832,6 +1968,15 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                                     //XmlNode root = doc.SelectSingleNode("//UZ:SKE_UZSE/UZ:UZSE", ns);
 
                                     XmlElement el = docTemp.SelectSingleNode("//Main:SKTalkMessage/Main:Header/Main:SenderInfo/Main:Identity/Assert:Assertions/Assert:SubjectID", ns) as XmlElement;
+
+                                    if (el == null)
+                                    {
+                                        XmlNamespaceManager nsOuter = new XmlNamespaceManager(doc.NameTable);
+                                        nsOuter.AddNamespace("Main", @"http://gov.sk/SKTalkMessage");
+                                        nsOuter.AddNamespace("MC", @"http://schemas.gov.sk/core/MessageContainer/1.0");
+
+                                        el = doc.SelectSingleNode("//Main:SKTalkMessage/Main:Body/MC:MessageContainer/MC:SenderId", nsOuter) as XmlElement;
+                                    }
 
                                     if (el != null && !string.IsNullOrEmpty(el.InnerText))
                                     {
@@ -1866,7 +2011,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
 
 
                     if (/*!getOnlyCountOfStreams &&*/
-                        mainObjects[i].Attributes["MimeType"] != null && mainObjects[i].Attributes["MimeType"].Value == "application/x-eform-xml" &&
+                        mainObjects[i].Attributes["MimeType"] != null && (mainObjects[i].Attributes["MimeType"].Value == "application/x-eform-xml" || mainObjects[i].Attributes["MimeType"].Value == "application/xml") &&
                         mainObjects[i].Attributes["Encoding"] != null && mainObjects[i].Attributes["Encoding"].Value == "Base64" &&
                         mainObjects[i].Attributes["Class"] != null && mainObjects[i].Attributes["Class"].Value == "ATTACHMENT" &&
                         mainObjects[i].Attributes["Name"] != null && !string.IsNullOrEmpty(mainObjects[i].Attributes["Name"].Value))
@@ -1886,6 +2031,46 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                                 Id = schemaId,
                                 Name = mainObjects[i].Attributes["Name"].Value
                             };
+                        }
+                        else
+                        {
+                            // UBL 2.1 faktúra / dobropis -> PDF vizualizácia do Streams + údaje do zepItem.UblInvoice
+                            // (XmlAttachment je vyhradený pre UZSE upovedomenie)
+                            string ublType = ValidateUbl(binaryData);
+
+                            if (!string.IsNullOrEmpty(ublType))
+                            {
+                                zepItem.UblDocumentType = ublType;
+                                zepItem.UblInvoice = UBLInvoiceData.Parse(binaryData);
+
+                                string fileName = Path.GetFileNameWithoutExtension(mainObjects[i].Attributes["Name"].Value) + ".pdf";
+                                string objectId = mainObjects[i].Attributes["Id"] != null ? mainObjects[i].Attributes["Id"].Value : Path.GetFileNameWithoutExtension(fileName);
+
+                                zepItem.UblStreamId = objectId;
+
+                                if (getOnlyCountOfStreams)
+                                {
+                                    zepItem.Streams.Add(new XZEPAttachment()
+                                    {
+                                        FileName = fileName,
+                                        Id = objectId,
+                                        Name = mainObjects[i].Attributes["Name"].Value
+                                    });
+                                }
+                                else
+                                {
+                                    zepItem.Streams.Add(new XZEPAttachment()
+                                    {
+                                        FileName = fileName,
+                                        BinaryData = UBLInvoicePdfGenerator.Generate(zepItem.UblInvoice, mainObjects[i].Attributes["Name"].Value),
+                                        Id = objectId,
+                                        Name = mainObjects[i].Attributes["Name"].Value
+                                    });
+                                }
+
+                                // prílohy vložené priamo v UBL (PDF / obrázky) – pripoja sa za faktúru v MergePdfAttachmentsIntoUblStream
+                                AddUblEmbeddedAttachments(zepItem, binaryData, objectId);
+                            }
                         }
                     }
 
@@ -1976,6 +2161,9 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                 //}
             }
 
+            // UBL e-faktúra: PDF prílohy správy (napr. dodací list) pripojiť za vizualizáciu faktúry -> jeden dokument
+            MergePdfAttachmentsIntoUblStream(zepItem, getOnlyCountOfStreams);
+
             if ((zepItem.XmlAttachment != null && zepItem.XmlAttachment.BinaryData != null) && (zepItem.Streams == null || zepItem.Streams.Count == 0))
             {
                 XZEPAttachment attachment = new XZEPAttachment()
@@ -2006,6 +2194,298 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                 zepItem.Streams.Add(attachment);
             }
             //return outputStreams;
+        }
+
+        /// <summary>
+        /// Ak správa obsahuje UBL e-faktúru, ostatné PDF prílohy správy (napr. dodací list) sa pripoja ako ďalšie strany
+        /// za PDF vizualizáciu faktúry a z Streams sa odstránia – v GScane vznikne jeden dokument (faktúra + prílohy).
+        /// Pri getOnlyCountOfStreams sa iba odstránia (počet streamov musí sedieť s plným načítaním).
+        /// Ak spojenie zlyhá (napr. zaheslované PDF), prílohy ostanú samostatnými dokumentmi ako doteraz.
+        /// </summary>
+        static void MergePdfAttachmentsIntoUblStream(XZEPItem zepItem, bool getOnlyCountOfStreams)
+        {
+            if (zepItem == null || string.IsNullOrEmpty(zepItem.UblStreamId) || zepItem.Streams == null)
+            {
+                return;
+            }
+
+            XZEPAttachment ublStream = zepItem.Streams.FirstOrDefault(s => s.Id == zepItem.UblStreamId);
+
+            if (ublStream == null)
+            {
+                return;
+            }
+
+            // PDF a obrázkové prílohy (v poradí ako v správe)
+            List<XZEPAttachment> attachments = zepItem.Streams
+                .Where(s => s != ublStream && (IsPdfAttachment(s) || IsImageAttachment(s)))
+                .ToList();
+
+            if (attachments.Count == 0)
+            {
+                return;
+            }
+
+            if (getOnlyCountOfStreams)
+            {
+                zepItem.Streams.RemoveAll(s => attachments.Contains(s));
+                return;
+            }
+
+            if (ublStream.BinaryData == null || attachments.Any(s => s.BinaryData == null))
+            {
+                return;
+            }
+
+            try
+            {
+                Aspose.Pdf.Document target = new Aspose.Pdf.Document(new MemoryStream(ublStream.BinaryData));
+
+                foreach (XZEPAttachment attachment in attachments)
+                {
+                    byte[] pdf = IsPdfAttachment(attachment) ? attachment.BinaryData : ConvertImageToPdf(attachment.BinaryData);
+
+                    Aspose.Pdf.Document source = new Aspose.Pdf.Document(new MemoryStream(pdf));
+
+                    target.Pages.Add(source.Pages);
+                }
+
+                using (MemoryStream output = new MemoryStream())
+                {
+                    target.Save(output);
+                    ublStream.BinaryData = output.ToArray();
+                }
+
+                zepItem.Streams.RemoveAll(s => attachments.Contains(s));
+            }
+            catch (Exception ex)
+            {
+                MainProperties.FormatMessageTextToLog(
+                    "UBL faktúra: prílohy " + string.Join(", ", attachments.Select(s => s.Name)) + " sa nepodarilo pripojiť k faktúre, ostávajú samostatnými dokumentmi. " + ex.ToString(),
+                    true, true, null, MainProperties.MainPropertiesGlobal.RawLogDirectory, string.Empty, false);
+            }
+        }
+
+        /// <summary>
+        /// Samostatný UBL súbor (koreň Invoice / CreditNote): po kontrole schémy -> jeden stream s PDF vizualizáciou
+        /// + prílohy vložené v UBL. Ak súbor neprejde kontrolou, nepridá sa nič (súbor skončí v NotProcessedFiles).
+        /// </summary>
+        static void AddStandaloneUblStream(XZEPItem zepItem, bool getOnlyCountOfStreams, string filePath)
+        {
+            byte[] binaryData = File.ReadAllBytes(filePath);
+
+            string ublType = ValidateUbl(binaryData);
+
+            if (string.IsNullOrEmpty(ublType))
+            {
+                MainProperties.FormatMessageTextToLog(
+                    "UBL faktúra: súbor " + filePath + " nezodpovedá schéme UBL 2.1 (faktúra / dobropis), nespracuje sa.",
+                    true, true, null, MainProperties.MainPropertiesGlobal.RawLogDirectory, string.Empty, false);
+                return;
+            }
+
+            string name = Path.GetFileName(filePath);
+            string objectId = Path.GetFileNameWithoutExtension(filePath);
+            string fileName = objectId + ".pdf";
+
+            zepItem.UblDocumentType = ublType;
+            zepItem.UblInvoice = UBLInvoiceData.Parse(binaryData);
+            zepItem.UblStreamId = objectId;
+
+            // odosielateľ = dodávateľ (pri správe z e-schránky sa berie z obálky SKTalk)
+            if (zepItem.UblInvoice != null && zepItem.UblInvoice.Dodavatel != null && !string.IsNullOrEmpty(zepItem.UblInvoice.Dodavatel.ICO))
+            {
+                zepItem.GovSubjectID = zepItem.UblInvoice.Dodavatel.ICO;
+            }
+
+            zepItem.Streams.Add(new XZEPAttachment()
+            {
+                FileName = fileName,
+                BinaryData = getOnlyCountOfStreams ? null : UBLInvoicePdfGenerator.Generate(zepItem.UblInvoice, name),
+                Id = objectId,
+                Name = name
+            });
+
+            AddUblEmbeddedAttachments(zepItem, binaryData, objectId);
+
+            MergePdfAttachmentsIntoUblStream(zepItem, getOnlyCountOfStreams);
+        }
+
+        /// <summary>
+        /// Prílohy vložené v UBL (cac:AdditionalDocumentReference/cac:Attachment/cbc:EmbeddedDocumentBinaryObject) – PDF a obrázky
+        /// sa pridajú ako streamy; MergePdfAttachmentsIntoUblStream ich potom pripojí za vizualizáciu faktúry.
+        /// Dáta sa dekódujú vždy (aj pri počítaní streamov), aby počet sedel v oboch režimoch.
+        /// </summary>
+        static void AddUblEmbeddedAttachments(XZEPItem zepItem, byte[] ublBinaryData, string ublObjectId)
+        {
+            try
+            {
+                XmlDocument ubl = new XmlDocument();
+
+                using (MemoryStream ms = new MemoryStream(ublBinaryData))
+                {
+                    ubl.Load(ms);
+                }
+
+                XmlNamespaceManager ns = new XmlNamespaceManager(ubl.NameTable);
+                ns.AddNamespace("cac", "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2");
+                ns.AddNamespace("cbc", "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2");
+
+                XmlNodeList objects = ubl.DocumentElement.SelectNodes("cac:AdditionalDocumentReference/cac:Attachment/cbc:EmbeddedDocumentBinaryObject", ns);
+
+                int index = 0;
+
+                foreach (XmlNode obj in objects)
+                {
+                    index++;
+
+                    string mime = obj.Attributes["mimeCode"] != null ? obj.Attributes["mimeCode"].Value.ToLower() : string.Empty;
+                    string fileName = obj.Attributes["filename"] != null ? obj.Attributes["filename"].Value : string.Empty;
+
+                    string ext = !string.IsNullOrEmpty(fileName) ? Path.GetExtension(fileName).ToLower() : string.Empty;
+
+                    if (string.IsNullOrEmpty(ext))
+                    {
+                        ext = mime == "application/pdf" ? ".pdf" :
+                              mime == "image/png" ? ".png" :
+                              mime == "image/jpeg" ? ".jpg" :
+                              mime == "image/tiff" ? ".tif" :
+                              mime == "image/gif" ? ".gif" :
+                              mime == "image/bmp" ? ".bmp" : string.Empty;
+                    }
+
+                    if (ext == ".jpeg")
+                    {
+                        ext = ".jpg";
+                    }
+
+                    if (ext == ".tiff")
+                    {
+                        ext = ".tif";
+                    }
+
+                    if (ext != ".pdf" && ext != ".png" && ext != ".jpg" && ext != ".tif" && ext != ".gif" && ext != ".bmp")
+                    {
+                        continue;
+                    }
+
+                    byte[] data;
+
+                    try
+                    {
+                        data = Convert.FromBase64String(obj.InnerText.Trim());
+                    }
+                    catch (FormatException)
+                    {
+                        continue;
+                    }
+
+                    string baseName = !string.IsNullOrEmpty(fileName) ? Path.GetFileNameWithoutExtension(fileName) : "priloha" + index;
+
+                    zepItem.Streams.Add(new XZEPAttachment()
+                    {
+                        FileName = baseName + ext,
+                        BinaryData = data,
+                        Id = ublObjectId + "_embedded" + index,
+                        Name = baseName + ext
+                    });
+                }
+            }
+            catch (Exception ex)
+            {
+                MainProperties.FormatMessageTextToLog("UBL faktúra: prílohy vložené v UBL sa nepodarilo načítať. " + ex.ToString(),
+                    true, true, null, MainProperties.MainPropertiesGlobal.RawLogDirectory, string.Empty, false);
+            }
+        }
+
+        static bool IsPdfAttachment(XZEPAttachment s)
+        {
+            return !string.IsNullOrEmpty(s.FileName) && s.FileName.EndsWith(".pdf", StringComparison.OrdinalIgnoreCase);
+        }
+
+        static bool IsImageAttachment(XZEPAttachment s)
+        {
+            if (string.IsNullOrEmpty(s.FileName))
+            {
+                return false;
+            }
+
+            string ext = Path.GetExtension(s.FileName).ToLower();
+
+            return ext == ".jpg" || ext == ".png" || ext == ".tif" || ext == ".bmp" || ext == ".gif";
+        }
+
+        /// <summary>
+        /// Obrázok (aj viacstranový TIFF) -> PDF, každá strana obrázka na samostatnú stranu A4
+        /// (na výšku / na šírku podľa obrázka), obrázok zmenšený na stranu so zachovaním pomeru strán.
+        /// </summary>
+        static byte[] ConvertImageToPdf(byte[] imageData)
+        {
+            const double a4Short = 595;
+            const double a4Long = 842;
+            const double margin = 20;
+
+            List<byte[]> frames = new List<byte[]>();
+            List<System.Drawing.SizeF> sizes = new List<System.Drawing.SizeF>();
+
+            using (MemoryStream imageStream = new MemoryStream(imageData))
+            using (System.Drawing.Image image = System.Drawing.Image.FromStream(imageStream))
+            {
+                int frameCount = image.GetFrameCount(System.Drawing.Imaging.FrameDimension.Page);
+
+                for (int f = 0; f < frameCount; f++)
+                {
+                    image.SelectActiveFrame(System.Drawing.Imaging.FrameDimension.Page, f);
+
+                    // veľkosť v bodoch (1/72") podľa DPI obrázka; bez DPI sa berie 96
+                    float dpiX = image.HorizontalResolution > 1 ? image.HorizontalResolution : 96f;
+                    float dpiY = image.VerticalResolution > 1 ? image.VerticalResolution : 96f;
+                    sizes.Add(new System.Drawing.SizeF(image.Width * 72f / dpiX, image.Height * 72f / dpiY));
+
+                    using (MemoryStream frame = new MemoryStream())
+                    {
+                        image.Save(frame, System.Drawing.Imaging.ImageFormat.Png);
+                        frames.Add(frame.ToArray());
+                    }
+                }
+            }
+
+            Aspose.Pdf.Document doc = new Aspose.Pdf.Document();
+
+            for (int f = 0; f < frames.Count; f++)
+            {
+                bool landscape = sizes[f].Width > sizes[f].Height;
+                Aspose.Pdf.Page page = doc.Pages.Add();
+                page.SetPageSize(landscape ? a4Long : a4Short, landscape ? a4Short : a4Long);
+            }
+
+            using (MemoryStream output = new MemoryStream())
+            {
+                Aspose.Pdf.Facades.PdfFileMend mend = new Aspose.Pdf.Facades.PdfFileMend(doc, output);
+
+                for (int f = 0; f < frames.Count; f++)
+                {
+                    bool landscape = sizes[f].Width > sizes[f].Height;
+                    double pageW = landscape ? a4Long : a4Short;
+                    double pageH = landscape ? a4Short : a4Long;
+
+                    // zmenšiť (nie zväčšiť) na stranu, vycentrovať
+                    double scale = Math.Min(1.0, Math.Min((pageW - 2 * margin) / sizes[f].Width, (pageH - 2 * margin) / sizes[f].Height));
+                    double w = sizes[f].Width * scale;
+                    double h = sizes[f].Height * scale;
+                    double llx = (pageW - w) / 2;
+                    double lly = (pageH - h) / 2;
+
+                    using (MemoryStream frameStream = new MemoryStream(frames[f]))
+                    {
+                        mend.AddImage(frameStream, f + 1, (float)llx, (float)lly, (float)(llx + w), (float)(lly + h));
+                    }
+                }
+
+                mend.Close();
+
+                return output.ToArray();
+            }
         }
 
         static List<XmlNode> SelectNodes(XmlNode node, string nodeName)
@@ -2466,6 +2946,26 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                         }
                     }
 
+                    // UBL e-faktúra / dobropis
+                    if (item.UblInvoice != null)
+                    {
+                        AddUblInvoiceMetadata(metadata, item.UblInvoice);
+
+                        // PDF vizualizácia e-faktúry: všetky údaje sú z XML -> OCR šablóny netreba (rovnako ako pri XML upovedomení).
+                        // Ostatné prílohy správy (napr. dodací list) sa spracujú bežne cez OCR.
+                        if (!string.IsNullOrEmpty(item.UblStreamId) && item.Streams[streamIndex].Id == item.UblStreamId && metadata["IgnoreTemplateOCR"] == null)
+                        {
+                            metadata.Metadata.Add(new ScanObjectMetadaObject()
+                            {
+                                Id = "IgnoreTemplateOCR",
+                                MetadataType = MetadataType.Bool,
+                                Name = "IgnoreTemplateOCR",
+                                Title = "IgnoreTemplateOCR",
+                                Value = (bool)true
+                            });
+                        }
+                    }
+
                     if (!string.IsNullOrEmpty(fileLocation.Path))
                     {
                         try
@@ -2549,6 +3049,64 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                     }
                 }
             }
+        }
+
+        /// <summary>
+        /// Doplní metadáta z UBL faktúry: celý objekt serializovaný v "UBLInvoiceData" + jednotlivé polia "UBL*".
+        /// Metadáta sa pridávajú dynamicky (len pre UBL správy), konfigurovaná sada metadát sa nemení.
+        /// </summary>
+        public static void AddUblInvoiceMetadata(ScanObjectInputMetadata metadata, UBLInvoiceData d)
+        {
+            SetMetadata(metadata, "UBLInvoiceData", MetadataType.String, ObjectSerializer.ObjectSerializer.Save<UBLInvoiceData>(d).InnerXml);
+
+            SetMetadata(metadata, "UBLDocumentType", MetadataType.String, d.DocumentType);
+            SetMetadata(metadata, "UBLCisloFaktury", MetadataType.String, d.CisloFaktury);
+            SetMetadata(metadata, "UBLTypDokladu", MetadataType.String, d.TypDokladu);
+            SetMetadata(metadata, "UBLDatumVystavenia", MetadataType.Date, d.DatumVystavenia);
+            SetMetadata(metadata, "UBLDatumDodania", MetadataType.Date, d.DatumDodania);
+            SetMetadata(metadata, "UBLDatumSplatnosti", MetadataType.Date, d.DatumSplatnosti);
+            SetMetadata(metadata, "UBLMena", MetadataType.String, d.Mena);
+
+            SetMetadata(metadata, "UBLDodavatelNazov", MetadataType.String, d.Dodavatel.Nazov);
+            SetMetadata(metadata, "UBLDodavatelICO", MetadataType.String, d.Dodavatel.ICO);
+            SetMetadata(metadata, "UBLDodavatelDIC", MetadataType.String, d.Dodavatel.DIC);
+            SetMetadata(metadata, "UBLDodavatelICDPH", MetadataType.String, d.Dodavatel.ICDPH);
+
+            SetMetadata(metadata, "UBLOdberatelNazov", MetadataType.String, d.Odberatel.Nazov);
+            SetMetadata(metadata, "UBLOdberatelICO", MetadataType.String, d.Odberatel.ICO);
+            SetMetadata(metadata, "UBLOdberatelDIC", MetadataType.String, d.Odberatel.DIC);
+            SetMetadata(metadata, "UBLOdberatelICDPH", MetadataType.String, d.Odberatel.ICDPH);
+
+            SetMetadata(metadata, "UBLIBAN", MetadataType.String, d.IBAN);
+            SetMetadata(metadata, "UBLVariabilnySymbol", MetadataType.String, d.VariabilnySymbol);
+
+            SetMetadata(metadata, "UBLSumaBezDPH", MetadataType.Double, (double)d.SumaBezDPH);
+            SetMetadata(metadata, "UBLSumaDPH", MetadataType.Double, (double)d.SumaDPH);
+            SetMetadata(metadata, "UBLSumaSDPH", MetadataType.Double, (double)d.SumaSDPH);
+            SetMetadata(metadata, "UBLSumaNaUhradu", MetadataType.Double, (double)d.SumaNaUhradu);
+        }
+
+        private static void SetMetadata(ScanObjectInputMetadata metadata, string id, MetadataType type, object value)
+        {
+            if (value is string)
+            {
+                value = ConvertStringToValidUTF16((string)value);
+            }
+
+            if (metadata[id] != null)
+            {
+                metadata[id].Value = value;
+                return;
+            }
+
+            metadata.Metadata.Add(new ScanObjectMetadaObject()
+            {
+                Id = id,
+                MetadataType = type,
+                Name = id,
+                Title = id,
+                Value = value
+            });
         }
 
         static public UPXMLData TransformXMLUpovedomenieToMetadata(string schemaId, byte[] binaryData)
@@ -2884,7 +3442,7 @@ namespace Gradient.GScan.Konsolidacna.Plugin
             return string.Empty;
         }
 
-        private string ConvertStringToValidUTF16(string v)
+        private static string ConvertStringToValidUTF16(string v)
         {
             if (string.IsNullOrEmpty(v))
             {

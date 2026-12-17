@@ -620,6 +620,21 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                                             true,
                                             out dlznici, out duplicit, out byRc, out byDatumNarodenia, out byICO, out validated);
 
+                                    // náhradné hľadanie: ak pôvodné hľadanie nevrátilo nič (napr. krátka EX značka patrí konaniam viacerých exekútorov),
+                                    // skúsiť EX + exekútor podľa dodávateľa – rovnako ako pri načítaní dokumentu (MapExToDlzniziByDodavatelID).
+                                    // Pri jednom výsledku sa dlžník vyberie, pri viacerých sa ponúknu na výber.
+                                    if (dlznici == null || dlznici.Count == 0)
+                                    {
+                                        List<DataRow> dlzniciByEx = GetDlzniciByEX(exekutorIDByDodavatel, ex);
+
+                                        if (dlzniciByEx != null && dlzniciByEx.Count > 0)
+                                        {
+                                            dlznici = dlzniciByEx;
+                                            validated = dlzniciByEx.Count == 1;
+                                            duplicit = dlzniciByEx.Count > 1;
+                                        }
+                                    }
+
                                     //if (!validated || duplicit || dlznici == null || dlznici.Count > 1)
                                     //{
                                     //    List<DataRow> dlzniciByEx = GetDlzniciByEX(exekutorIDByDodavatel, ex);
@@ -1825,6 +1840,9 @@ namespace Gradient.GScan.Konsolidacna.Plugin
 
             try
             {
+                // UBL e-faktúra: profil vyberá GScan podľa OCR šablóny, vygenerované PDF žiadnej nezodpovedá -> prepnúť na "Invoices"
+                TrySwitchToInvoicesProfileForUbl(indexer, docInfo, batchInfo);
+
                 CheckBoxItemViewModel sendToPodatelnaCheck = indexer["SendToPodatelnaCheck", null] as CheckBoxItemViewModel;
 
                 if (sendToPodatelnaCheck == null)
@@ -2164,6 +2182,8 @@ namespace Gradient.GScan.Konsolidacna.Plugin
 
                             if (BatchObjectWithExport.GeyserModeGlobal &&
                                 indexer.Name != "upovedomenie" &&
+                                // UBL e-faktúra má tiež IgnoreTemplateOCR, ale patrí do profilu Invoices
+                                (metadata == null || metadata["UBLInvoiceData"] == null || metadata["UBLInvoiceData"].Value == null || string.IsNullOrEmpty(metadata["UBLInvoiceData"].Value.ToString())) &&
                                 (metadata != null && metadata["IgnoreTemplateOCR"] != null &&
                                 metadata["IgnoreTemplateOCR"].Value != null &&
                                 metadata["IgnoreTemplateOCR"].Value.ToString().ToLower() == "true"))
@@ -2195,6 +2215,22 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                             if (indexer.Name == "upovedomenie")
                             {
                                 TryTransformUpovedomenieFromXml(indexer, metadata);
+                            }
+
+                            // UBL e-faktúra / dobropis -> predvyplnenie indexera (pred SearchDodavatel, aby sa dodávateľ dohľadal podľa IBAN/IČO z XML)
+                            if (indexer.Name == "Invoices")
+                            {
+                                TryTransformUblInvoiceFromXml(indexer, metadata);
+
+                                // UpdateInvoiceItems (vyššie) kontroloval spisovú značku ešte pred načítaním UBL;
+                                // ak ju e-faktúra obsahuje, hláška o chýbajúcej značke už neplatí
+                                TextBoxItemViewModel ublEx = indexer["SpisovaZnackaEX", null] as TextBoxItemViewModel;
+                                TextBoxItemViewModel ublEr = indexer["SpisovaZnackaEREk", null] as TextBoxItemViewModel;
+
+                                if ((ublEx != null && !string.IsNullOrEmpty(ublEx.TextValue)) || (ublEr != null && !string.IsNullOrEmpty(ublEr.TextValue)))
+                                {
+                                    errorMessage.Replace("Nebola  nájdená žiadna spisová značka!" + Environment.NewLine, string.Empty);
+                                }
                             }
                         }
                     }
@@ -2784,6 +2820,12 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                         datumVydaniaBest.PageFileNameWithoutExtension = datumVydania.PageFileNameWithoutExtension;
                         datumVydaniaBest.Date = datumVydania.Date;
                     }
+                }
+
+                // UBL e-faktúra: upozornenia (neznáma sadzba DPH, nesprávny odberateľ) do zoznamu chýb pod indexerom
+                if (indexer.Name == "Invoices")
+                {
+                    AppendUblWarnings(indexer, errorMessage);
                 }
 
                 if (indexer.Name == "Invoices" /*|| indexer.Name == "Refundacie"*/)
@@ -3910,6 +3952,849 @@ namespace Gradient.GScan.Konsolidacna.Plugin
                 }
 
             }), DispatcherPriority.ApplicationIdle);
+        }
+
+        /// <summary>
+        /// Predvyplní indexer "Invoices" z UBL e-faktúry (metadáta "UBLInvoiceData" z ImporterXZEP).
+        /// Hodnoty z XML majú prednosť pred OCR. Prevedie sa iba raz – pri opätovnom otvorení dokumentu
+        /// sa už neprepisujú opravy operátora (príznak v skrytom poli "UBLSource").
+        /// </summary>
+        private static void TryTransformUblInvoiceFromXml(IndexerViewModel indexer, ScanObjectInputMetadata metadata)
+        {
+            try
+            {
+                if (metadata == null || metadata["UBLInvoiceData"] == null || metadata["UBLInvoiceData"].Value == null)
+                {
+                    return;
+                }
+
+                string ublXmlStr = metadata["UBLInvoiceData"].Value.ToString();
+
+                if (string.IsNullOrEmpty(ublXmlStr))
+                {
+                    return;
+                }
+
+                TextBoxItemViewModel ublSource = GetOrCreateHiddenText(indexer, "UBLSource");
+
+                if (ublSource.TextValue == "1")
+                {
+                    // už prevedené pri predchádzajúcom otvorení
+                    return;
+                }
+
+                XmlDocument xmlDoc = new XmlDocument();
+                xmlDoc.LoadXml(ublXmlStr);
+
+                UBLInvoiceData d = ObjectSerializer.ObjectSerializer.Load<UBLInvoiceData>(xmlDoc);
+
+                if (d == null)
+                {
+                    return;
+                }
+
+                CheckBoxItemViewModel fromXml = indexer["XMLSource", null] as CheckBoxItemViewModel;
+
+                if (fromXml != null)
+                {
+                    fromXml.IsChecked = true;
+                }
+
+                // --- hlavička
+                SetUblText(indexer, "Invoicenumber", d.CisloFaktury);
+                SetUblText(indexer, "VariabileSymbol", d.VariabilnySymbol);
+                SetUblText(indexer, "IBAN", d.IBAN);
+
+                SetUblText(indexer, "ICODodavatel", d.Dodavatel.ICO);
+                SetUblText(indexer, "DICDodavatel", d.Dodavatel.DIC);
+                SetUblText(indexer, "ICDPHDodavatel", d.Dodavatel.ICDPH);
+
+                // odberateľ musí byť Slovenská konsolidačná – nezhodné polia ostanú prázdne, operátor dostane upozornenie
+                GetOrCreateHiddenText(indexer, "UBLOdberatelWarning").TextValue = SetUblOdberatel(indexer, d.Odberatel);
+
+                // názov dodávateľa – len ak ho OCR nenašlo (pole slúži aj na dohľadanie v SearchDodavatel)
+                SetUblDodavatelName(indexer, d.Dodavatel.Nazov);
+
+                // adresa dodávateľa – tabuľka AdresaDodavatela sa inak vytvára až neskôr z OCR (CreateDodavatelAddressItem)
+                SetUblDodavatelAddress(indexer, d.Dodavatel);
+
+                DateTime? vatDateValue = d.DatumDodania ?? d.DatumVystavenia;
+
+                DateTimeItemViewModel vatDate = indexer["VATDate", null] as DateTimeItemViewModel;
+
+                if (vatDate != null && vatDateValue.HasValue)
+                {
+                    vatDate.Date = vatDateValue;
+                }
+
+                // dátum vystavenia / splatnosti – názvy polí sa hľadajú podľa FieldName / Label profilu
+                SetUblDate(indexer, d.DatumVystavenia, "dátum vystavenia", "vystaven", "issue", "invoicedate");
+                SetUblDate(indexer, d.DatumSplatnosti, "dátum splatnosti", "splatn", "duedate", "due", "maturity");
+
+                SetUblText(indexer, "TotalSum", UblAmount(d.SumaSDPH));
+                SetUblText(indexer, "DPH", UblAmount(d.SumaDPH));
+
+                // --- základy a DPH podľa sadzieb (zvýšená / znížená podľa konfigurácie – ZvysenaDanString / ZnizenaDanString, 0 %)
+                decimal znizenaDan = ExekucieBatchPlugin.ConfigurationDataStatic.GetZnizenaDan(vatDateValue);
+                decimal zvysenaDan = ExekucieBatchPlugin.ConfigurationDataStatic.GetZvysenaDan(vatDateValue);
+
+                UBLVatBreakdown vatBreakdown = UBLVatBreakdown.Compute(d, zvysenaDan, znizenaDan);
+
+                foreach (var rate in vatBreakdown.UnknownRates)
+                {
+                    MainProperties.FormatMessageTextToLog("UBL faktúra " + d.CisloFaktury + ": neznáma sadzba DPH " + UblRate(rate) + " %", true, true, null, MainProperties.MainPropertiesGlobal.LogDirectory, Environment.UserName, false);
+                }
+
+                // sadzby mimo konfigurácie (napr. 19 %) – uložené v skrytom poli, operátor dostane upozornenie pri otvorení dokumentu
+                GetOrCreateHiddenText(indexer, "UBLUnknownVatRates").TextValue = string.Join(";", vatBreakdown.UnknownRates.Select(r => UblRate(r)));
+
+                SetUblText(indexer, "ZakladZaD", UblAmount(vatBreakdown.ZakladZaD));
+                SetUblText(indexer, "DPH_ZaD", UblAmount(vatBreakdown.DphZaD));
+                SetUblText(indexer, "ZakladZnD", UblAmount(vatBreakdown.ZakladZnD));
+                SetUblText(indexer, "DPH_ZnD", UblAmount(vatBreakdown.DphZnD));
+                SetUblText(indexer, "ZakladBez", UblAmount(vatBreakdown.ZakladBez));
+
+                // --- rekapitulácia DPH (VATSummary)
+                LineItemViewModel vatSummary = indexer["VATSummary", string.Empty] as LineItemViewModel;
+
+                if (vatSummary != null && d.RekapitulaciaDPH.Count > 0)
+                {
+                    ResetUblTable(vatSummary, d.RekapitulaciaDPH.Count);
+
+                    for (int i = 0; i < d.RekapitulaciaDPH.Count; i++)
+                    {
+                        UBLTaxSubtotal t = d.RekapitulaciaDPH[i];
+                        SelectableItemCollection<ParentItemViewModel> row = vatSummary.GetLine(i);
+
+                        SetUblCell(row, "SumWithoutVAT", UblAmount(t.Zaklad));
+                        SetUblCell(row, "VATRate", UblRate(t.Sadzba));
+                        SetUblCell(row, "VATAmount", UblAmount(t.DPH));
+                        SetUblCell(row, "PartialAmount", UblAmount(t.Zaklad + t.DPH));
+                    }
+
+                    vatSummary.UpdateLineAndRowIndex();
+                }
+
+                // --- riadky faktúry (InvoiceLineItems) – jeden riadok za každú položku UBL
+                LineItemViewModel invoiceItems = indexer["InvoiceLineItems", string.Empty] as LineItemViewModel;
+
+                // spisová značka EX / ER z poznámky hlavičky – exekútori ju uvádzajú tam, nie v položkách.
+                // Použije sa iba, ak je v hlavičke jediná (pri viacerých konaniach na faktúre by sa nedala priradiť položkám).
+                string headerText = (d.Poznamka + " " + d.PlatobnePodmienky).Trim();
+                List<string> headerEx = FindUblSpisoveZnacky(headerText, true);
+                List<string> headerEr = FindUblSpisoveZnacky(headerText, false);
+                string headerExSingle = headerEx.Count == 1 ? headerEx[0] : string.Empty;
+                string headerErSingle = headerEr.Count == 1 ? headerEr[0] : string.Empty;
+                string firstEx = string.Empty;
+                string firstEr = string.Empty;
+
+                // povinný z poznámky hlavičky („… voči pov. Meno Priezvisko, nar. 1987“)
+                string povinny = FindUblPovinny(headerText);
+
+                if (invoiceItems != null && d.Polozky.Count > 0)
+                {
+                    ResetUblTable(invoiceItems, d.Polozky.Count);
+
+                    for (int i = 0; i < d.Polozky.Count; i++)
+                    {
+                        UBLInvoiceLine line = d.Polozky[i];
+                        SelectableItemCollection<ParentItemViewModel> row = invoiceItems.GetLine(i);
+
+                        decimal vat = Math.Round(line.SumaBezDPH * line.SadzbaDPH / 100m, 2, MidpointRounding.AwayFromZero);
+
+                        SetUblCell(row, "WithoutVATCol", UblAmount(line.SumaBezDPH));
+                        SetUblCell(row, "VATRateCol", UblRate(line.SadzbaDPH));
+                        SetUblCell(row, "VAT", UblAmount(vat));
+                        SetUblCell(row, "SumWithVATCol", UblAmount(line.SumaBezDPH + vat));
+
+                        // spisová značka EX / ER z názvu alebo popisu položky, inak z poznámky hlavičky
+                        string lineText = (line.Nazov + " " + line.Popis).Trim();
+
+                        List<string> lineEx = FindUblSpisoveZnacky(lineText, true);
+                        string ex = lineEx.Count > 0 ? lineEx[0] : headerExSingle;
+
+                        if (!string.IsNullOrEmpty(ex))
+                        {
+                            SetUblCell(row, "ExCol", ex);
+
+                            if (firstEx.Length == 0)
+                            {
+                                firstEx = ex;
+                            }
+                        }
+
+                        // meno povinného z hlavičky do stĺpca „Hľadať text“ – len pre riadky, ktoré nemajú vlastnú EX značku
+                        // (povinný z hlavičky patrí ku konaniu z hlavičky). Pri dohľadaní podľa EX (MapExToDlzniziByDodavatelID)
+                        // sa podľa neho vyberie správny dlžník a operátor ho vidí aj pri ručnom hľadaní.
+                        if (!string.IsNullOrEmpty(povinny) && lineEx.Count == 0)
+                        {
+                            SetUblCellIfEmpty(row, "SearchTextDlznikCol", povinny);
+                        }
+
+                        List<string> lineEr = FindUblSpisoveZnacky(lineText, false);
+                        string er = lineEr.Count > 0 ? lineEr[0] : headerErSingle;
+
+                        if (!string.IsNullOrEmpty(er))
+                        {
+                            SetUblCell(row, "ErCol", er);
+
+                            if (firstEr.Length == 0)
+                            {
+                                firstEr = er;
+                            }
+                        }
+                    }
+
+                    invoiceItems.UpdateLineAndRowIndex();
+                }
+
+                // skryté polia spisovej značky (podľa nich sa pri exporte a kontrole určuje, či faktúra patrí ku konaniu)
+                if (firstEx.Length == 0)
+                {
+                    firstEx = headerExSingle;
+                }
+
+                if (firstEr.Length == 0)
+                {
+                    firstEr = headerErSingle;
+                }
+
+                SetUblTextIfEmpty(indexer, "SpisovaZnackaEX", firstEx);
+                SetUblTextIfEmpty(indexer, "SpisovaZnackaEREk", firstEr);
+
+                if (headerEx.Count > 1 || headerEr.Count > 1)
+                {
+                    GetOrCreateHiddenText(indexer, "UBLSpisoveZnackyWarning").TextValue =
+                        "V poznámke faktúry je viac spisových značiek (" + string.Join(", ", headerEx.Concat(headerEr)) + ") – priraďte ich k položkám ručne!";
+                }
+
+                // meno dlžníka – podľa neho a podľa EX sa potom v OnLoad dohľadá dlžník (SearchDlznik, MapExToDlzniziByDodavatelID)
+                if (!string.IsNullOrEmpty(povinny))
+                {
+                    SetUblTextIfEmpty(indexer, "NazovDlznika", povinny);
+                }
+
+                // poznámka: poznámka hlavičky a platobné podmienky (každý riadok zvlášť),
+                // potom každá položka na samostatnom riadku – názov a popis oddelené medzerou (ako text položiek z OCR šablóny)
+                TextBoxItemViewModel poznamka = indexer["Poznamka", null] as TextBoxItemViewModel;
+
+                if (poznamka != null && string.IsNullOrWhiteSpace(poznamka.TextValue))
+                {
+                    List<string> lines = new List<string>();
+
+                    foreach (string text in new string[] { d.Poznamka, d.PlatobnePodmienky })
+                    {
+                        foreach (string l in (text ?? string.Empty).Split(new char[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries))
+                        {
+                            string t = l.Trim().TrimEnd(';').Trim();
+
+                            if (t.Length > 0 && !lines.Contains(t))
+                            {
+                                lines.Add(t);
+                            }
+                        }
+                    }
+
+                    lines.AddRange(d.Polozky
+                        .Select(p =>
+                        {
+                            string nazov = (p.Nazov ?? string.Empty).Trim();
+                            string popis = (p.Popis ?? string.Empty).Trim();
+                            return (popis == nazov ? nazov : nazov + " " + popis).Trim();
+                        })
+                        .Where(n => n.Length > 0));
+
+                    poznamka.TextValue = string.Join(Environment.NewLine, lines);
+                }
+
+                ublSource.TextValue = "1";
+            }
+            catch (Exception ex)
+            {
+                MainProperties.FormatMessageTextToLog("UBL faktúra: " + ex.ToString(), true, true, null, MainProperties.MainPropertiesGlobal.LogDirectory, Environment.UserName, false);
+            }
+        }
+
+        /// <summary>Nastaví počet riadkov tabuľky na rowsCount (prvý riadok sa ponechá, ostatné sa zmažú / pridajú).</summary>
+        /// <summary>
+        /// Ak dokument pochádza z UBL e-faktúry (metadáta "UBLInvoiceData") a ešte nebol prevedený,
+        /// prepne indexer na profil "Invoices" (rovnako ako sa XML upovedomenie prepína na "upovedomenie").
+        /// </summary>
+        private static void TrySwitchToInvoicesProfileForUbl(IndexerViewModel indexer, DocumentInfo docInfo, FullBatchInfo batchInfo)
+        {
+            try
+            {
+                if (indexer.Name == "Invoices" || currentConfiguration == null || currentConfiguration.Profiles == null)
+                {
+                    return;
+                }
+
+                // už prevedené pri predchádzajúcom otvorení (operátor mohol profil zmeniť ručne)
+                TextBoxItemViewModel ublSource = indexer["UBLSource", null] as TextBoxItemViewModel;
+
+                if (ublSource != null && ublSource.TextValue == "1")
+                {
+                    return;
+                }
+
+                if (docInfo == null || docInfo.Pages == null || docInfo.Pages.Count == 0 || docInfo.Pages[0].ExtendedNode == null)
+                {
+                    return;
+                }
+
+                XmlNode extData = docInfo.Pages[0].ExtendedNode;
+
+                if (extData.Attributes["InputMetadata"] == null || string.IsNullOrEmpty(extData.Attributes["InputMetadata"].Value))
+                {
+                    return;
+                }
+
+                XmlDocument xmlDoc = new XmlDocument();
+                xmlDoc.LoadXml(extData.Attributes["InputMetadata"].Value);
+
+                ScanObjectInputMetadata metadata = ObjectSerializer.ObjectSerializer.Load<ScanObjectInputMetadata>(xmlDoc);
+
+                if (metadata == null || metadata["UBLInvoiceData"] == null || metadata["UBLInvoiceData"].Value == null ||
+                    string.IsNullOrEmpty(metadata["UBLInvoiceData"].Value.ToString()))
+                {
+                    return;
+                }
+
+                foreach (var profile in currentConfiguration.Profiles)
+                {
+                    if (profile.Name == "Invoices")
+                    {
+                        indexer.ControlItems.Clear();
+
+                        IndexerViewModel profileToCopy = ObjectSerializer.ObjectSerializer.DeepClone<IndexerViewModel>(profile);
+
+                        indexer.ControlItems.AddRange(profileToCopy.ControlItems);
+
+                        indexer.Name = profile.Name;
+                        indexer.GuidID = profile.GuidID;
+                        indexer.Header = profile.Header;
+
+                        if (batchInfo != null)
+                        {
+                            DocumentObject.UpdateDefaultValuesForProfile(indexer, new List<StickyObject>(), docInfo, currentConfiguration, docInfo.BatchName, batchInfo.BatchTypeFileName);
+                        }
+
+                        return;
+                    }
+                }
+
+                MainProperties.FormatMessageTextToLog("UBL faktúra: v konfigurácii chýba profil 'Invoices'", true, true, null, MainProperties.MainPropertiesGlobal.LogDirectory, Environment.UserName, false);
+            }
+            catch (Exception ex)
+            {
+                MainProperties.FormatMessageTextToLog("UBL faktúra (prepnutie profilu): " + ex.ToString(), true, true, null, MainProperties.MainPropertiesGlobal.LogDirectory, Environment.UserName, false);
+            }
+        }
+
+        private static TextBoxItemViewModel GetOrCreateHiddenText(IndexerViewModel indexer, string fieldName)
+        {
+            TextBoxItemViewModel item = indexer[fieldName, null] as TextBoxItemViewModel;
+
+            if (item == null)
+            {
+                item = new TextBoxItemViewModel()
+                {
+                    FieldName = fieldName,
+                    Label = fieldName,
+                    Hidden = true,
+                    MinimalWidth = 40,
+                    MaxWidth = 40,
+                    MaxLength = 1024,
+                    AllwaysColumnAutoWidth = true
+                };
+
+                indexer.ControlItems.Add(item);
+            }
+
+            return item;
+        }
+
+        /// <summary>
+        /// Upozornenia z UBL e-faktúry do zoznamu chýb pod indexerom (vizuálna kontrola):
+        /// - sadzba DPH, ktorá nie je v konfigurácii (nedostane sa do polí podľa sadzieb ani do exportu),
+        /// - odberateľ nezodpovedá Slovenskej konsolidačnej (nezhodné polia ostali prázdne).
+        /// Texty sú uložené v skrytých poliach, takže sa zobrazia aj pri ďalšom otvorení dokumentu.
+        /// </summary>
+        private static void AppendUblWarnings(IndexerViewModel indexer, StringBuilder errorMessage)
+        {
+            try
+            {
+                TextBoxItemViewModel unknownRates = indexer["UBLUnknownVatRates", null] as TextBoxItemViewModel;
+
+                if (unknownRates != null && !string.IsNullOrEmpty(unknownRates.TextValue))
+                {
+                    string rates = string.Join(" %, ", unknownRates.TextValue.Split(new char[] { ';' }, StringSplitOptions.RemoveEmptyEntries)) + " %";
+
+                    errorMessage.AppendLine("Sadzba DPH " + rates + " nie je nastavená v konfigurácii – jej základ a DPH nie sú v poliach podľa sadzieb ani v exporte!");
+                }
+
+                TextBoxItemViewModel spisoveZnackyWarning = indexer["UBLSpisoveZnackyWarning", null] as TextBoxItemViewModel;
+
+                if (spisoveZnackyWarning != null && !string.IsNullOrEmpty(spisoveZnackyWarning.TextValue))
+                {
+                    errorMessage.AppendLine(spisoveZnackyWarning.TextValue);
+                }
+
+                TextBoxItemViewModel odberatelWarning = indexer["UBLOdberatelWarning", null] as TextBoxItemViewModel;
+
+                if (odberatelWarning != null && !string.IsNullOrEmpty(odberatelWarning.TextValue))
+                {
+                    foreach (string line in odberatelWarning.TextValue.Split(new char[] { '\n' }, StringSplitOptions.RemoveEmptyEntries))
+                    {
+                        errorMessage.AppendLine("Odberateľ – " + line.Trim() + "!");
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MainProperties.FormatMessageTextToLog("UBL faktúra: " + ex.ToString(), true, true, null, MainProperties.MainPropertiesGlobal.LogDirectory, Environment.UserName, false);
+            }
+        }
+
+        private const string UblOdberatelNazov = "slovenska konsolidacna";
+        private const string UblOdberatelICO = "35776005";
+        private const string UblOdberatelDIC = "2021483585";
+        private const string UblOdberatelICDPH = "SK2021483585";
+        private const string UblOdberatelUlica = "Cintorínska 21";
+        private const string UblOdberatelPSC = "814 99";
+        private const string UblOdberatelMesto = "Bratislava";
+
+        /// <summary>
+        /// Odberateľ z e-faktúry: meno (MenoOdberatelaOCR), IČO, DIČ, IČ DPH sa vyplnia len ak zodpovedajú Slovenskej konsolidačnej
+        /// (názov bez ohľadu na diakritiku a veľkosť písmen). Nezhodné polia ostanú prázdne. Vráti text nezhôd (prázdny = OK).
+        /// </summary>
+        private static string SetUblOdberatel(IndexerViewModel indexer, UBLParty odberatel)
+        {
+            List<string> errors = new List<string>();
+
+            string nazov = (odberatel == null || odberatel.Nazov == null) ? string.Empty : odberatel.Nazov.Trim();
+            string nazovNorm = System.Text.RegularExpressions.Regex.Replace(TextSupport.RemoveDiacritics(nazov.ToLower(), false), @"\s+", " ");
+
+            TextBoxItemViewModel nameItem = FindUblOdberatelNameItem(indexer);
+
+            if (nazovNorm.Contains(UblOdberatelNazov))
+            {
+                if (nameItem != null)
+                {
+                    nameItem.TextValue = nazov;
+                }
+            }
+            else
+            {
+                errors.Add("Názov: " + (string.IsNullOrEmpty(nazov) ? "chýba" : "\"" + nazov + "\"") + " (očakáva sa Slovenská konsolidačná)");
+
+                if (nameItem != null)
+                {
+                    nameItem.TextValue = string.Empty;
+                }
+            }
+
+            string ico = OnlyDigits(odberatel == null ? null : odberatel.ICO);
+            string dic = OnlyDigits(odberatel == null ? null : odberatel.DIC);
+            string icdph = (odberatel == null || odberatel.ICDPH == null) ? string.Empty : odberatel.ICDPH.Replace(" ", "").Trim().ToUpper();
+
+            SetUblCheckedText(indexer, "ICOOdberatela", "IČO", ico, UblOdberatelICO, errors);
+            SetUblCheckedText(indexer, "DICOdberatela", "DIČ", dic, UblOdberatelDIC, errors);
+            SetUblCheckedText(indexer, "ICDPHOdberatela", "IČ DPH", icdph, UblOdberatelICDPH, errors);
+
+            SetUblOdberatelAddress(indexer, odberatel, errors);
+
+            return string.Join("\n", errors);
+        }
+
+        /// <summary>
+        /// Adresa odberateľa (tabuľka AdresaOdberatelaTable): vyplní sa len ak zodpovedá adrese Cintorínska 21, 814 99 Bratislava
+        /// (bez ohľadu na diakritiku, veľkosť písmen a medzery). Nezhodné časti ostanú prázdne.
+        /// </summary>
+        private static void SetUblOdberatelAddress(IndexerViewModel indexer, UBLParty odberatel, List<string> errors)
+        {
+            string ulica = (odberatel == null || odberatel.Ulica == null) ? string.Empty : odberatel.Ulica.Trim();
+            string psc = (odberatel == null || odberatel.PSC == null) ? string.Empty : odberatel.PSC.Trim();
+            string mesto = (odberatel == null || odberatel.Mesto == null) ? string.Empty : odberatel.Mesto.Trim();
+
+            bool ulicaOk = NormalizeUblText(ulica) == NormalizeUblText(UblOdberatelUlica);
+            bool pscOk = OnlyDigits(psc) == OnlyDigits(UblOdberatelPSC);
+            // mesto môže byť s mestskou časťou / číslom pošty („Bratislava 1 - Staré Mesto“, „Bratislava I“) – PSČ sa kontroluje samostatne
+            bool mestoOk = NormalizeUblText(mesto).StartsWith(NormalizeUblText(UblOdberatelMesto));
+
+            if (!ulicaOk)
+            {
+                errors.Add("Ulica: " + (string.IsNullOrEmpty(ulica) ? "chýba" : "\"" + ulica + "\"") + " (očakáva sa " + UblOdberatelUlica + ")");
+            }
+
+            if (!pscOk)
+            {
+                errors.Add("PSČ: " + (string.IsNullOrEmpty(psc) ? "chýba" : psc) + " (očakáva sa " + UblOdberatelPSC + ")");
+            }
+
+            if (!mestoOk)
+            {
+                errors.Add("Mesto: " + (string.IsNullOrEmpty(mesto) ? "chýba" : "\"" + mesto + "\"") + " (očakáva sa " + UblOdberatelMesto + ")");
+            }
+
+            CreateOdberatelAddressItem(indexer);
+
+            LineItemViewModel address = indexer["AdresaOdberatelaTable", null] as LineItemViewModel;
+
+            if (address == null || address.RowsCount <= 0)
+            {
+                MainProperties.FormatMessageTextToLog("UBL faktúra: v profile chýba adresa odberateľa (AdresaOdberatelaTable / AdresaOdberatela), adresa nebola vyplnená.", true, true, null, MainProperties.MainPropertiesGlobal.LogDirectory, Environment.UserName, false);
+                return;
+            }
+
+            SelectableItemCollection<ParentItemViewModel> row = address.GetLine(0);
+
+            if (row == null)
+            {
+                return;
+            }
+
+            SetUblCell(row, "UlicaOdberatela", ulicaOk ? UblOdberatelUlica : string.Empty);
+            SetUblCell(row, "PSCOdberatela", pscOk ? UblOdberatelPSC : string.Empty);
+            SetUblCell(row, "MestoOdberatela", mestoOk ? UblOdberatelMesto : string.Empty);
+        }
+
+        private static string NormalizeUblText(string value)
+        {
+            if (string.IsNullOrEmpty(value))
+            {
+                return string.Empty;
+            }
+
+            return new string(TextSupport.RemoveDiacritics(value.ToLower(), false).Where(char.IsLetterOrDigit).ToArray());
+        }
+
+        private static void SetUblCheckedText(IndexerViewModel indexer, string fieldName, string description, string value, string expected, List<string> errors)
+        {
+            bool ok = value == expected;
+
+            if (!ok)
+            {
+                errors.Add(description + ": " + (string.IsNullOrEmpty(value) ? "chýba" : value) + " (očakáva sa " + expected + ")");
+            }
+
+            TextBoxItemViewModel item = indexer[fieldName, null] as TextBoxItemViewModel;
+
+            if (item != null)
+            {
+                item.TextValue = ok ? value : string.Empty;
+            }
+        }
+
+        private static TextBoxItemViewModel FindUblOdberatelNameItem(IndexerViewModel indexer)
+        {
+            TextBoxItemViewModel nameItem = indexer["MenoOdberatelaOCR", null] as TextBoxItemViewModel;
+
+            if (nameItem == null)
+            {
+                nameItem = indexer.ControlItems.OfType<TextBoxItemViewModel>()
+                    .FirstOrDefault(i => TextSupport.RemoveDiacritics((i.Label ?? string.Empty).ToLower(), false).Contains("meno odberat"));
+            }
+
+            if (nameItem == null)
+            {
+                string fields = string.Join(", ", indexer.ControlItems.OfType<TextBoxItemViewModel>()
+                    .Where(i => TextSupport.RemoveDiacritics(((i.FieldName ?? string.Empty) + " " + (i.Label ?? string.Empty)).ToLower(), false).Contains("odberat"))
+                    .Select(i => i.FieldName + " (" + i.Label + ")"));
+
+                MainProperties.FormatMessageTextToLog("UBL faktúra: nenájdené pole pre meno odberateľa. Polia odberateľa: " + fields, true, true, null, MainProperties.MainPropertiesGlobal.LogDirectory, Environment.UserName, false);
+            }
+
+            return nameItem;
+        }
+
+        private static string OnlyDigits(string value)
+        {
+            return string.IsNullOrEmpty(value) ? string.Empty : new string(value.Where(char.IsDigit).ToArray());
+        }
+
+        private static void ResetUblTable(LineItemViewModel table, int rowsCount)
+        {
+            if (table.RowsCount == 0)
+            {
+                table.InsertRow(0, table.AddNewLine());
+            }
+
+            while (table.RowsCount > 1)
+            {
+                table.DeleteLine(1);
+            }
+
+            table.UpdateTableLineWithDefaults(table.GetLine(0));
+
+            while (table.RowsCount < rowsCount)
+            {
+                table.InsertRow(table.RowsCount, table.AddNewLine());
+            }
+
+            table.UpdateLineAndRowIndex();
+        }
+
+        /// <summary>Nastaví text poľa, len ak pole existuje a je prázdne (nič neprepíše).</summary>
+        private static void SetUblTextIfEmpty(IndexerViewModel indexer, string fieldName, string value)
+        {
+            if (string.IsNullOrEmpty(value))
+            {
+                return;
+            }
+
+            TextBoxItemViewModel item = indexer[fieldName, null] as TextBoxItemViewModel;
+
+            if (item != null && string.IsNullOrWhiteSpace(item.TextValue))
+            {
+                item.TextValue = value;
+            }
+        }
+
+        /// <summary>
+        /// Všetky rôzne spisové značky EX (ex = true) alebo ER v texte – rovnaké regulárne výrazy ako pri OCR / upovedomení.
+        /// Text sa delí na časti podľa oddeľovačov, aby sa našlo aj viac značiek. Výsledok je bez medzier, veľkými písmenami
+        /// (rovnaký tvar, aký dostane stĺpec ExCol / ErCol pri OCR).
+        /// </summary>
+        private static List<string> FindUblSpisoveZnacky(string text, bool ex)
+        {
+            List<string> ret = new List<string>();
+
+            foreach (string p in (text ?? string.Empty).Split(new char[] { ';', ',', '\r', '\n', '(', ')' }, StringSplitOptions.RemoveEmptyEntries))
+            {
+                string part = p;
+
+                // ValidateSpisovaZnacka* vráti iba jednu (najdlhšiu) značku -> nájdenú odstrániť a hľadať ďalej
+                for (int guard = 0; guard < 20; guard++)
+                {
+                    string found = ex ? ImporterXZEP.ValidateSpisovaZnackaEX(part) : ImporterXZEP.ValidateSpisovaZnackaER(part);
+
+                    if (string.IsNullOrEmpty(found))
+                    {
+                        break;
+                    }
+
+                    part = part.Replace(found, " ");
+
+                    found = found.Replace(" ", string.Empty).ToUpper();
+
+                    if (!ret.Contains(found))
+                    {
+                        ret.Add(found);
+                    }
+                }
+            }
+
+            return ret;
+        }
+
+        /// <summary>
+        /// Meno povinného z textu exekútora, napr. „… voči pov. Meno Priezvisko, nar. 1987“ alebo „povinný: Meno Priezvisko“.
+        /// Vráti prázdny reťazec, ak sa nenájde.
+        /// </summary>
+        private static string FindUblPovinny(string text)
+        {
+            if (string.IsNullOrEmpty(text))
+            {
+                return string.Empty;
+            }
+
+            System.Text.RegularExpressions.Match m = System.Text.RegularExpressions.Regex.Match(
+                text,
+                @"\bpov(?:\.|inn[ýyáa]\b|inn(?:ého|eho|ej|ému|emu|ou|ým|ym)\b)\s*:?\s*(?<meno>[^,;\r\n]+?)\s*(?=,|;|\r|\n|$|\s+nar\.|\s+r\.\s*č|\s+IČO)",
+                System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+
+            if (!m.Success)
+            {
+                return string.Empty;
+            }
+
+            string meno = m.Groups["meno"].Value.Trim().TrimEnd('.', '-').Trim();
+
+            if (meno.Length < 3 || meno.Length > 100 || !meno.Any(char.IsLetter))
+            {
+                return string.Empty;
+            }
+
+            return meno;
+        }
+
+        private static void SetUblText(IndexerViewModel indexer, string fieldName, string value)
+        {
+            if (string.IsNullOrEmpty(value))
+            {
+                return;
+            }
+
+            TextBoxItemViewModel item = indexer[fieldName, null] as TextBoxItemViewModel;
+
+            if (item != null)
+            {
+                item.TextValue = value;
+            }
+        }
+
+        /// <summary>
+        /// Nastaví dátum do prvého poľa (DateTime alebo TextBox), ktorého FieldName alebo Label obsahuje niektoré z kľúčových slov.
+        /// VATDate sa preskakuje (nastavuje sa samostatne). Ak sa pole nenájde, do logu sa zapíšu dátumové polia profilu.
+        /// </summary>
+        private static void SetUblDate(IndexerViewModel indexer, DateTime? value, string description, params string[] keywords)
+        {
+            if (!value.HasValue)
+            {
+                return;
+            }
+
+            foreach (var item in indexer.ControlItems)
+            {
+                if (item == null || item.FieldName == "VATDate" || !(item is DateTimeItemViewModel || item is TextBoxItemViewModel))
+                {
+                    continue;
+                }
+
+                string name = ((item.FieldName ?? string.Empty) + " " + (item.Label ?? string.Empty)).ToLower();
+
+                if (!keywords.Any(k => name.Contains(k)))
+                {
+                    continue;
+                }
+
+                if (item is DateTimeItemViewModel)
+                {
+                    ((DateTimeItemViewModel)item).Date = value;
+                }
+                else
+                {
+                    ((TextBoxItemViewModel)item).TextValue = value.Value.ToString("dd.MM.yyyy");
+                }
+
+                return;
+            }
+
+            string dateFields = string.Join(", ", indexer.ControlItems.OfType<DateTimeItemViewModel>().Select(i => i.FieldName + " (" + i.Label + ")"));
+
+            MainProperties.FormatMessageTextToLog("UBL faktúra: nenájdené pole pre " + description + ". Dátumové polia profilu: " + dateFields, true, true, null, MainProperties.MainPropertiesGlobal.LogDirectory, Environment.UserName, false);
+        }
+
+        /// <summary>
+        /// Názov dodávateľa z e-faktúry do poľa "Meno dodávateľa (OCR)" (FieldName "Exekutor", príp. podľa popisu poľa).
+        /// </summary>
+        private static void SetUblDodavatelName(IndexerViewModel indexer, string nazov)
+        {
+            if (string.IsNullOrWhiteSpace(nazov))
+            {
+                return;
+            }
+
+            // "Exekutor" slúži na dohľadanie dodávateľa v SearchDodavatel (podľa mena)
+            TextBoxItemViewModel exekutorItem = indexer["Exekutor", null] as TextBoxItemViewModel;
+
+            if (exekutorItem != null && string.IsNullOrWhiteSpace(exekutorItem.TextValue))
+            {
+                exekutorItem.TextValue = nazov.Trim();
+            }
+
+            TextBoxItemViewModel nameItem = indexer["MenoDodavatelaOCR", null] as TextBoxItemViewModel;
+
+            if (nameItem == null)
+            {
+                nameItem = indexer.ControlItems.OfType<TextBoxItemViewModel>()
+                    .FirstOrDefault(i => (i.Label ?? string.Empty).ToLower().Contains("meno dodáv"));
+            }
+
+            if (nameItem == null)
+            {
+                string fields = string.Join(", ", indexer.ControlItems.OfType<TextBoxItemViewModel>()
+                    .Where(i => ((i.FieldName ?? string.Empty) + " " + (i.Label ?? string.Empty)).ToLower().Contains("dodav"))
+                    .Select(i => i.FieldName + " (" + i.Label + ")"));
+
+                MainProperties.FormatMessageTextToLog("UBL faktúra: nenájdené pole pre meno dodávateľa. Polia dodávateľa: " + fields, true, true, null, MainProperties.MainPropertiesGlobal.LogDirectory, Environment.UserName, false);
+                return;
+            }
+
+            if (string.IsNullOrWhiteSpace(nameItem.TextValue))
+            {
+                nameItem.TextValue = nazov.Trim();
+            }
+        }
+
+        /// <summary>
+        /// Adresa dodávateľa z e-faktúry do tabuľky AdresaDodavatela (Ulica, PSC, Mesto, Stat).
+        /// </summary>
+        private static void SetUblDodavatelAddress(IndexerViewModel indexer, UBLParty dodavatel)
+        {
+            if (dodavatel == null)
+            {
+                return;
+            }
+
+            CreateDodavatelAddressItem(indexer);
+
+            LineItemViewModel address = indexer["AdresaDodavatela", null] as LineItemViewModel;
+
+            if (address == null || address.RowsCount <= 0)
+            {
+                MainProperties.FormatMessageTextToLog("UBL faktúra: v profile chýba adresa dodávateľa (AdresaDodavatela / AdresaDodavatelaOCR), adresa nebola vyplnená.", true, true, null, MainProperties.MainPropertiesGlobal.LogDirectory, Environment.UserName, false);
+                return;
+            }
+
+            SelectableItemCollection<ParentItemViewModel> row = address.GetLine(0);
+
+            if (row == null)
+            {
+                return;
+            }
+
+            SetUblCellIfValue(row, "Ulica", dodavatel.Ulica);
+            SetUblCellIfValue(row, "PSC", dodavatel.PSC);
+            SetUblCellIfValue(row, "Mesto", dodavatel.Mesto);
+            SetUblCellIfValue(row, "Stat", dodavatel.Krajina);
+        }
+
+        private static void SetUblCellIfValue(SelectableItemCollection<ParentItemViewModel> row, string fieldName, string value)
+        {
+            if (!string.IsNullOrWhiteSpace(value))
+            {
+                SetUblCell(row, fieldName, value.Trim());
+            }
+        }
+
+        private static void SetUblCellIfEmpty(SelectableItemCollection<ParentItemViewModel> row, string fieldName, string value)
+        {
+            foreach (var cell in row)
+            {
+                if (cell != null && cell.FieldName == fieldName && cell is TextBoxItemViewModel)
+                {
+                    if (string.IsNullOrWhiteSpace(((TextBoxItemViewModel)cell).TextValue))
+                    {
+                        ((TextBoxItemViewModel)cell).TextValue = value;
+                    }
+
+                    return;
+                }
+            }
+        }
+
+        private static void SetUblCell(SelectableItemCollection<ParentItemViewModel> row, string fieldName, string value)
+        {
+            foreach (var cell in row)
+            {
+                if (cell != null && cell.FieldName == fieldName && cell is TextBoxItemViewModel)
+                {
+                    ((TextBoxItemViewModel)cell).TextValue = value;
+                    return;
+                }
+            }
+        }
+
+        private static string UblAmount(decimal value)
+        {
+            return value.ToString("0.00");
+        }
+
+        private static string UblRate(decimal value)
+        {
+            return value.ToString("0.##");
         }
 
         private static void TryTransformUpovedomenieFromXml(IndexerViewModel indexer, ScanObjectInputMetadata metadata)
